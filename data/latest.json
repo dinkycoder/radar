@@ -1,14 +1,64 @@
 {
- "generated_at": "2026-11-27T19:52:02Z",
- "errors": [],
+ "generated_at": "2026-11-28T18:45:20Z",
+ "errors": [
+  {
+   "source": "openalex",
+   "error": "HTTPFailure: HTTP 429 from api.openalex.org: {\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request has no API key, so it counts against the free daily budget shared by everyone on your network's IP address, and that budget "
+  }
+ ],
  "counts": {
-  "peer_reviewed": 70,
-  "preprint": 122,
+  "peer_reviewed": 69,
+  "preprint": 123,
   "institutional": 6,
-  "news": 253,
+  "news": 259,
   "regulatory": 8
  },
  "items": [
+  {
+   "id": "e754d706d8df6ae70c447df610e41ecd3ecba862",
+   "title": "Visa Puts AI Agent Identity at Center of Machine Payments",
+   "authors": [],
+   "venue": "TOKENPOST",
+   "tier": "news",
+   "published": "2026-11-28",
+   "retrieved": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZXFfQWFLQXM5NXF1blFhMTJmbUJ3TTdkNGZ1TzZ5M0J2dFB3Q0ZXbFktSjJGRnVtMkNoYVFRWmRrNV9Tc0lacFJ4SjJhYzU3NlF2RUhNdUdfblk?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 8.5,
+   "matched": [
+    "machine-to-machine payments",
+    "agent identity",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "e1fa2d69f30e668e038bfcfbb44ad346230be3fd",
+   "title": "Fresh-start: the record of the Claude Code leak mirror, the DMCA, and the x402 C",
+   "authors": [
+    "hamuyela"
+   ],
+   "venue": "Hacker News · github.com",
+   "tier": "news",
+   "published": "2026-11-28",
+   "retrieved": "2026-11-28",
+   "url": "https://github.com/nirholas/fresh-start",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "x402"
+   ],
+   "source": "hacker_news"
+  },
   {
    "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
    "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
@@ -128,7 +178,7 @@
    "id": "b01ca777e30fa3a75782db88ee8224ed99693ced",
    "title": "Mastercard Extends Ripple Partnership Into AI Agent Payments",
    "authors": [],
-   "venue": "www.tokenpost.com",
+   "venue": "TOKENPOST",
    "tier": "news",
    "published": "2026-11-27",
    "retrieved": "2026-11-27",
@@ -169,14 +219,34 @@
    "source": "google_news"
   },
   {
-   "id": "35a5d6709747e5bd23702a98f087842ab2c5bc22",
-   "title": "Singapore-based Debia partners with Mastercard to pilot agentic commerce",
+   "id": "277fb589b9e6a48ddf448d84cb57f6c8afe465a7",
+   "title": "TrueLayer and Papa Johns Pit Pay by Bank Against Cards in Agentic Commerce",
    "authors": [],
-   "venue": "Electronic Payments International",
+   "venue": "PYMNTS.com",
    "tier": "news",
    "published": "2026-11-27",
-   "retrieved": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSnhSWjJVSzBvTmJRYkJLSjV1Rm13eFJhdm5DbkRrOGMzd1JXR3hLM2gzUTBIT1g5aDFudElIdzNTV0gyclVMU1E4bjlGdHpqTzlWbTRyazZJd3NzcDAyUzdTLTYzWW5EZDlGTWZSVVdIVUdPMVJmTUpsQ0pBb0J0SjRBNXc2TkJhWmNRLTdrYTBqbUJBS0N2akg5SVRQY1UxWlFnTENFX0lrMUxKaEN3US0xS1JMaXpDT29fVTFycmU0SUxz?oc=5",
+   "retrieved": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNalJCOGx0bGdpc0tjN3JLQVN0dVhZVlBJcE1SbDVLQjNXU0xlOXdkZ29qb2tjLU1aMU54UkFHU0ViQ0hYSEFTSUprRjFxLWRfTTFVY2RuR1N1RVZKYTFGS0xPZ2NQclh2NW1lVDYzNjZnLWJjZkdkMVJqQXY1emFsWDNmQ3FldFRaZ2h3QXk0ajlYTnJGaXdIMk4yWVZ3ZGpFaTV1aHM4cDU3WF9abXZGMUZ6VjdESW1SM25aUFZrNDdudw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "fd09a07bd04f0a80b22e9d044b43aa095794ca6a",
+   "title": "Joe Weisenthal: Crypto sees under $200,000 in Black Friday agentic commerce",
+   "authors": [],
+   "venue": "Traders Union",
+   "tier": "news",
+   "published": "2026-11-27",
+   "retrieved": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd3cwWU5nLXNfZ2ctNGpsaE1CZ1RVM2hyV2ZEN2MwTzRZTUpGdnE3WWxCVnBOUzl1MC1vcVd5Z0l3aTVYQkdzSXE4STdjbmtyLTYzWkNMNkNTajFjM1Y4cXFFdWFwYk1qc3k3dGVJMUdrZkVCZm0yWUZLWWhOdWpDb3VLb3ktSlU5YllEOHByQQ?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -510,6 +580,46 @@
    "source": "google_news"
   },
   {
+   "id": "7c561fc324f7b74ebea3bc6794aede9b4c22683c",
+   "title": "True Fit Introduces Fit Intelligence Layer for Agentic Commerce",
+   "authors": [],
+   "venue": "WWD",
+   "tier": "news",
+   "published": "2026-11-26",
+   "retrieved": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3F1ZzdmSFh6QmZLN21kNVJ5TW14STAtdWFjSFo3eGstbmRoZEtxMXg0WGZYOGYxdlJsU3E5Y24xWnBiUTlfc3RDMzFHdDBGQ2Rrek9XdUJxT2RETFBGeWZCdS1kU0xVbktjN2pyV3Q2WFBVc2RhcGFLalBzYzNmcEZXYTFuXzlLSjEtWU12VUhhSEM3V2xMYzdRX2lFLU1SSGwwanROeERTRk5kYnpV?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "02e672a458153d4f903bc102003e3c268e890271",
+   "title": "Singapore-based Debia partners with Mastercard to pilot agentic commerce",
+   "authors": [],
+   "venue": "Yahoo Finance",
+   "tier": "news",
+   "published": "2026-11-26",
+   "retrieved": "2026-11-26",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNjBBVGpicmxBQ1Zwa190WWZOOFBfYWh4S2ZHMG1uSEpaVG1wSVlNNWc2b256RDF6UTUycW1OMDBQZi0wR0JNRlBhemY3cUJLOHVRZjBxZExVUURfU3M4SjJmYUpSajljNjcycWZES0pqQjItVWlSQ0FIdVhPM1h2LVlJVEFvZkQ2RXdzS2ZWSTg?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "b110510bd4b8f4e9ed5860637018d0935342d169",
    "title": "Shufti Features Know Your Agent, Patented Age Verification,",
    "authors": [],
@@ -618,6 +728,27 @@
    "published": "2026-11-26",
    "retrieved": "2026-11-20",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejFjSEU5NWg4UzRreHRXUkRvemVWVy02Vi12bkF3YTVBSTdJVUx1aXdkTzk3VXRjQTd0YmJuUWtwU1Y2RUNwQWxrNHJUR3dRODhNSzV6UXJLTmJrUEFfRkptXzZDR2tSWEZ5MW1vZUhWVmpmWm5IOEpCVmpaLWxUeGI1enk4Vk5yemJ3aHJENm44dlJXcWRJR1FzckRtcEFMVjd1Z1JmbkVEdktYVTE0?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "8e4ba1b6c49d048b778c30130a0aa8dca09148f0",
+   "title": "Korea plans AI security investments and agent payment rules",
+   "authors": [],
+   "venue": "Chosunbiz",
+   "tier": "news",
+   "published": "2026-11-26",
+   "retrieved": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTTcwM2hZeFY5Q2ppcHF6czNnTjVEVzk4QThodGhTRUFYdUNnVW5va1NCclBxOGhwa2M1ZXExTXp2aW5UUmZjUFMyN1hob0FISU5haXpsOVNPRzBvUmdQeXdtU1hNazZpd2xORFdsYTdhY1U1RzVWOEZZZ3ZYNXd3MtIBlAFBVV95cUxNSV9KTWlGdzRlaTA5MkNrbmIyejdUSDNlcGNiUS02WVp5aVBnSVBrbDdJQnJaUDBhdVJFTnpDVXFVQmJySjFJOGFqdnVDRGpUUHl2ZWJialRyRmd1Yk5xWHFEd0E0NDlSREo2Znh2dEw3ZVNwWFNNQ3dGRTFzZF9zYlhDWmtzZjBLTEFBWVAtV24wQ0dH?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -1163,7 +1294,7 @@
    "source": "google_news"
   },
   {
-   "id": "a78f9682f669d14d8d9ec23d112d1e909d4533bd",
+   "id": "b7940f3d51e83d52037bf4366068c8f4196d0d2b",
    "title": "AgentBank: Banking on Blockchain Agentic Payments",
    "authors": [
     "Yuexin Xiang",
@@ -1177,11 +1308,11 @@
     "Qin Wang",
     "Burkhard Stiller"
    ],
-   "venue": "arXiv",
+   "venue": "arXiv cs.CR",
    "tier": "preprint",
    "published": "2026-11-24",
    "retrieved": "2026-11-25",
-   "url": "https://doi.org/10.48550/arxiv.2611.32389",
+   "url": "https://arxiv.org/abs/2611.32389",
    "pdf_url": "https://arxiv.org/pdf/2611.32389",
    "html_url": null,
    "embeddable": true,
@@ -1196,7 +1327,7 @@
     "AI agent",
     "payments"
    ],
-   "source": "openalex"
+   "source": "arxiv"
   },
   {
    "id": "acc946b3d09bae12b2bab5defb4ddb1ac066c213",
@@ -2518,14 +2649,14 @@
    "source": "google_news"
   },
   {
-   "id": "c836dd335904464c8a6a6c80d1b028f2db33356e",
+   "id": "786c9275304ec431346f2e725805a13cca7c010e",
    "title": "mEinstein Outlines Framework for Evaluating Consumer Intent in Agentic Commerce",
    "authors": [],
-   "venue": "EIN Presswire",
+   "venue": "Courier-Post",
    "tier": "news",
    "published": "2026-11-22",
    "retrieved": "2026-11-22",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZTc2dldhMDRNcjhTdHA3Y3NMNW1EYW9YYk5VOXMwNE9URmx0OExNeFhLWDRVYXlqQ283VVc2Zm5OMjhTcW1EMURUZGgxajVMdzZzVFBTdDZrTENPYlZXbW5GSjRjU2FDZ0hRWERuNGZsdXZYZzhRb0hqUUJMNURIVktWcTVsY2l6ZEhlUmRaQlNHNzFhYzdtdGlSM2NlLW5RS2FkZEp6U3Zuc3dvRWZJUTIxOWp4LVU3Sk1HckFFNkN6TzVn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcXVhQmk4ellVVC0wZkhkYXBnSTNfb2dxX3VPT3FXVnZHZnplNzdJTmxpLXVyQzk2Q0ZYeWlWM2llWGJIb3ZHelhFam83SE5EWHVzU280M2JpTkJkMHVQbXJSdW9CRER0enNQWERWU0xTY20xOXNqTVRjVF9EcnN6eUd5S3o2anc0NFBVZGJZaVQzSThfTFZiQXF0cmVEMWVRekI4azNvbW1TUEZOM0xzYkZtV0U2bmJfQUJpQlExdFR6Y0haeUFUUEM0WTBiUXdDRkJ1eHZkSXM?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -2729,18 +2860,18 @@
    "source": "google_news"
   },
   {
-   "id": "1a515c21b6ff7006fa70eee3723a879f4a7af323",
+   "id": "bd5507d18abbe4b40fd40dc2f07ea16fead11413",
    "title": "Agent Money Benchmark: Can AI Agents Be Trusted to Spend Money?",
    "authors": [
     "Zhe Chen",
     "Emma Hsieh",
     "Vicky Fu"
    ],
-   "venue": "arXiv",
+   "venue": "arXiv cs.AI",
    "tier": "preprint",
    "published": "2026-11-21",
    "retrieved": "2026-11-24",
-   "url": "https://doi.org/10.48550/arxiv.2611.28610",
+   "url": "https://arxiv.org/abs/2611.28610",
    "pdf_url": "https://arxiv.org/pdf/2611.28610",
    "html_url": null,
    "embeddable": true,
@@ -2752,7 +2883,7 @@
     "AI agent",
     "payments"
    ],
-   "source": "openalex"
+   "source": "arxiv"
   },
   {
    "id": "ef516c146519c53d8089494b5568a910f1a75164",
@@ -3682,7 +3813,7 @@
    "source": "openalex"
   },
   {
-   "id": "23f21afc41522c4dc5d34793e1180baa3c6838c1",
+   "id": "6eb774c68c86c32037fbef021e9838a8bd54e272",
    "title": "Signed but Unbound: The Authority Gap Between Agent Commerce Mandates and Crypto Wallet Signatures",
    "authors": [
     "Shengwei You",
@@ -3690,11 +3821,11 @@
     "Andrey Kuehlkamp",
     "Jarek Nabrzyski"
    ],
-   "venue": "arXiv",
+   "venue": "arXiv cs.CR",
    "tier": "preprint",
    "published": "2026-11-19",
    "retrieved": "2026-11-20",
-   "url": "https://doi.org/10.48550/arxiv.2611.25821",
+   "url": "https://arxiv.org/abs/2611.25821",
    "pdf_url": "https://arxiv.org/pdf/2611.25821",
    "html_url": null,
    "embeddable": true,
@@ -3706,7 +3837,7 @@
     "stablecoin",
     "payments"
    ],
-   "source": "openalex"
+   "source": "arxiv"
   },
   {
    "id": "03ca1b410b1b919676d60a31797cb8ab3cef4029",
@@ -4773,7 +4904,7 @@
    "source": "google_news"
   },
   {
-   "id": "0ae15b94ef21e10460efdfbe926b1d2add197b97",
+   "id": "70127455e8b4aefd2c4605fa92cf26a5bfa687e7",
    "title": "Signed, Valid, and Unauthorized: Authority Closure at the Trust Boundary Between Agent Commerce Protocols and Crypto Wallets",
    "authors": [
     "Shengwei You",
@@ -4781,11 +4912,11 @@
     "Andrey Kuehlkamp",
     "Jarek Nabrzyski"
    ],
-   "venue": "arXiv",
+   "venue": "arXiv cs.CR",
    "tier": "preprint",
    "published": "2026-11-18",
    "retrieved": "2026-11-20",
-   "url": "https://doi.org/10.48550/arxiv.2611.24989",
+   "url": "https://arxiv.org/abs/2611.24989",
    "pdf_url": "https://arxiv.org/pdf/2611.24989",
    "html_url": null,
    "embeddable": true,
@@ -4798,7 +4929,7 @@
     "stablecoin",
     "payments"
    ],
-   "source": "openalex"
+   "source": "arxiv"
   },
   {
    "id": "ba6634d8d8e56f1aec0d5caea1d0ccb26ae8d64f",
@@ -5437,21 +5568,21 @@
    "source": "openalex"
   },
   {
-   "id": "81f05b85a84fe29f5ee1d4614c749a168e05d3b9",
+   "id": "0681539bee272ec0d8f7808c36a5e6e019ef84bc",
    "title": "ChainIT Transaction Truth: Stablecoins, Web3 Wallets, and Multi-Rail Commerce. A Zero-Trust Control Plane for Verified Identity, Organizational Authority, Runtime Compliance, Secure Wallet Execution, and Immutable Settlement Evidence",
    "authors": [
     "Eric Tacl",
     "Matthew Koepp",
     "Tim Hines",
     "Russell Lessard",
-    "Patrick Jason",
+    "Jason Patrick",
     "Jeremy Blackburn"
    ],
-   "venue": "arXiv",
+   "venue": "arXiv cs.CR",
    "tier": "preprint",
    "published": "2026-11-18",
    "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.48550/arxiv.2611.24659",
+   "url": "https://arxiv.org/abs/2611.24659",
    "pdf_url": "https://arxiv.org/pdf/2611.24659",
    "html_url": null,
    "embeddable": true,
@@ -5462,7 +5593,7 @@
     "stablecoin",
     "payments"
    ],
-   "source": "openalex"
+   "source": "arxiv"
   },
   {
    "id": "4e9ea0151b44cf01e88883eb05ac0b61333fa667",
@@ -6361,17 +6492,17 @@
    "source": "google_news"
   },
   {
-   "id": "dbd94685de2115fbc75f71eff98f94ec4f04cdc8",
+   "id": "4e56e7aa62b78d4abcaa23a6a45262df3b282123",
    "title": "Bajillion: Cryptographic Clearing for Micropayments",
    "authors": [
     "Patrick O'Grady",
     "Guru-Vamsi Policharla"
    ],
-   "venue": "arXiv",
+   "venue": "arXiv cs.CR",
    "tier": "preprint",
    "published": "2026-11-16",
    "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.48550/arxiv.2611.21883",
+   "url": "https://arxiv.org/abs/2611.21883",
    "pdf_url": "https://arxiv.org/pdf/2611.21883",
    "html_url": null,
    "embeddable": true,
@@ -6383,7 +6514,7 @@
     "AI agent",
     "payments"
    ],
-   "source": "openalex"
+   "source": "arxiv"
   },
   {
    "id": "a173dc18f590bb306408e2413a9fb7e954e93345",
@@ -8692,6 +8823,32 @@
    "source": "hacker_news"
   },
   {
+   "id": "e2e2fa70f189244e4f61cb6420fc7d67a9e6d114",
+   "title": "Securing Agentic Commerce Through Behavior-Aware Fraud Detection and Cybersecurity for Trusted AI-Agent Payment Authorization",
+   "authors": [
+    "Kayode L. Ogunsusi"
+   ],
+   "venue": "arXiv cs.AI",
+   "tier": "preprint",
+   "published": "2026-10-20",
+   "retrieved": "2026-11-28",
+   "url": "https://arxiv.org/abs/2610.27483",
+   "pdf_url": "https://arxiv.org/pdf/2610.27483",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "The growing use of autonomous artificial intelligence agents in digital commerce creates new security concerns involving agent impersonation, unauthorized payments, compromised agents, and misuse of delegated authority. This research introduces the Autonomous Commerce Agent Guard System (ACAGS), a cybersecurity framework combining supervised machine learning, behavioral analytics, agent-specific authorization controls, and explainable AI. The framework was evaluated using synthetic financial transaction data augmented with simulated agent characteristics and five adversarial scenarios. XGBoost was selected following comparisons with alternative classifiers. Across ten experimental runs, behavioral features improved mean F1-score from 52.12% to 67.49%, with agent-specific features increasing performance to 69.46%. The framework achieved detection rates of 99.77% for abnormal agent behavior, 99.73% for impersonation, and 100% for malicious delegation and authorization-scope violations. Compromised-agent detection reached 72.27%. ACAGS also supported APPROVE, REVIEW, and REJECT authorization outcomes, with SHAP explanations providing model interpretability. The results demonstrate the potential of combining behavioral intelligence and delegated authorization controls to strengthen simulated agentic-commerce payment security, while highlighting the need for validation using real-world transactions.",
+   "score": 13.0,
+   "matched": [
+    "agentic commerce",
+    "agent payments",
+    "delegated authority",
+    "AI agent",
+    "payments"
+   ],
+   "source": "arxiv"
+  },
+  {
    "id": "ae089b2c8189821f533a1b51045fb016bfa8e6e6",
    "title": "Proof-Carrying Contracts: Commitments AI Agents Cannot Break",
    "authors": [
@@ -10306,30 +10463,6 @@
     "stablecoin"
    ],
    "source": "institutional"
-  },
-  {
-   "id": "b14a3cfc05ae529d3096d775a70de523d1f5b000",
-   "title": "Do Stablecoin Depegs Matter for Equities? Insights from NIFTY Volatility Modelling",
-   "authors": [
-    "Krishna Gopal",
-    "Prasanth Pai"
-   ],
-   "venue": "Journal of Commerce, Economics & Computer Science",
-   "tier": "peer_reviewed",
-   "published": "2026-08-29",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.62823/jcecs/12.03.9277",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": "Stablecoins constitute the principal settlement instrument of cryptocurrency markets, raising the question of whether a broken peg conveys information to equity markets beyond the crypto sector. Building on multiple studies that have modelled cryptocurrency volatility spillovers into equity markets, this study focuses specifically on whether depegging events represent a distinct transmission channel of risk and information by addressing that question in the Indian context. Employing 1,478 daily observations on the NIFTY 50 index between 31 December 2018 and 31 December 2024, a continuous measure of downside peg deviation is constructed for Tether and USD Coin. As cryptocurrency markets trade continuously whereas the National Stock Exchange does not, the measure records the maximum deviation over the calendar interval since the preceding NSE close and enters the specification with a one-day lag. Conditional volatility is modelled using an exponential GARCH (EGARCH) specification under a Student's t density, which is preferred to symmetric GARCH and threshold GARCH on the Akaike, Schwarz and Hannan-Quinn criteria. The asymmetry parameter is negative and significant at the 1% level (γ = -0.107 and -0.124), indicating that adverse innovations raise Indian equity volatility by more than favourable innovations of equal magnitude, while persistence is high but stationary (β = 0.964 and 0.942). Depeg intensity is statistically insignificant in the baseline specification (p = .380) and reverses sign upon inclusion of a dummy variable for the March-April 2020 market disruption (p = .789). Lagged Bitcoin returns, by contrast, significantly predict next-day NIFTY 50 returns (p < .001). Transmission from cryptocurrency markets to Indian equities therefore operated through returns rather than through stablecoin-specific volatility.",
-   "score": 4.5,
-   "matched": [
-    "stablecoin",
-    "payments"
-   ],
-   "source": "crossref"
   }
  ]
 }
