@@ -1,19 +1,173 @@
 {
- "generated_at": "2026-11-28T18:45:20Z",
- "errors": [
-  {
-   "source": "openalex",
-   "error": "HTTPFailure: HTTP 429 from api.openalex.org: {\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request has no API key, so it counts against the free daily budget shared by everyone on your network's IP address, and that budget "
-  }
- ],
+ "generated_at": "2026-11-29T19:05:46Z",
+ "errors": [],
  "counts": {
-  "peer_reviewed": 69,
-  "preprint": 123,
-  "institutional": 6,
-  "news": 259,
+  "peer_reviewed": 72,
+  "preprint": 134,
+  "institutional": 5,
+  "news": 265,
   "regulatory": 8
  },
  "items": [
+  {
+   "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
+   "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
+   "authors": [
+    "Sarkawt Ali Ahmed Al-Dawoodii",
+    "Veronika Svatošová"
+   ],
+   "venue": "Journal of Business Sectors",
+   "tier": "peer_reviewed",
+   "published": "2026-11-29",
+   "retrieved": "2026-11-20",
+   "url": "https://doi.org/10.62222/krva3141",
+   "pdf_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_df3f9250b1544c17b28297665d9182b0.pdf",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Research background: Artificial intelligence is shifting online shopping from recommendation-based assistance towards delegated search, comparison, configuration, and, in emerging cases, transaction execution. For SMEs, this transition may expand market access while simultaneously creating new forms of algorithmic gatekeeping and platform dependence. Purpose of the article: This integrative review develops a theory-informed explanation of how agentic commerce may affect SME competitiveness. Competitiveness is conceptualised as the joint ability to capture agent-mediated demand while preserving strategic option value, customer access, and bargaining autonomy over time. Methods: Seventeen documented OpenAlex title-and-abstract queries were used to identify English-language journal articles published between 2015 and July 2026. Following deduplication and eligibility screening, 117 Scopus- and/or Web of Science-indexed articles were reviewed in full, comprising 82 consumer-agent studies and 35 SME-platform studies. A concept-centric synthesis was conducted using dynamic capabilities and resource dependence as the principal theoretical lenses. The review does not claim exhaustive coverage or pooled causal effects, as the discovery process relied on a single source and only one record was identified through direct merchant-bridge queries. Claims were therefore calibrated according to evidential directness, convergence across research designs, and proximity to the outcome of interest. Findings & Value added: The synthesis identifies five core themes: assistance-to-delegation, machine legibility, trust transfer, empowerment–dependence, and offering/governance contingency. The proposed framework distinguishes foundational capabilities—product-data legibility, interface and transaction readiness, and verifiable trust evidence—from higher-order sensing, seizing, and reconfiguring capabilities. These mechanisms operate through eligibility and visibility, trust transfer, delegation depth, and dependency exposure. The evidence is moderate for consumer trust mechanisms and established forms of platform dependence, but remains limited for execution-capable agents, direct SME outcomes, and comparative boundary effects. Six propositions are developed to provide a testable rather than validated causal framework. The findings are relevant to SME managers, platform and AI-agent designers, policymakers, and researchers seeking to understand how firms can capture agent-mediated demand without surrendering strategic option value.",
+   "score": 8.0,
+   "matched": [
+    "agentic commerce",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "56f1419b2a573578341d3a152a6d3f7332c4c34f",
+   "title": "Multi-Agent Orchestration for Agentic Commerce: Coordinating Shopping, Payment, Rewards, and Fraud Agents in Real-Time Financial Transactions",
+   "authors": [
+    "Muralidharan Lakshmanan"
+   ],
+   "venue": "Journal of Electrical and Electronics Research",
+   "tier": "peer_reviewed",
+   "published": "2026-11-29",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.64820/aepjeer.32.21.26.122026",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Agentic commerce is shifting the process of digital commerce buying away from a set of stand-alone recommenders and towards orchestrated autonomous services that can identify items, approve payment, earn rewards and manage transaction risk all in one real-time interaction. This study suggests a multi-agent orchestration system where shopping, payment, rewards and fraud agents are linked together via a central coordinator and their functional boundaries are kept clear. The study created a synthetic data set of 127 transaction cases with varying customer use cases, merchant contexts, paymentterms, reward opportunities and fraud review signals for the evaluation. The dataset has been designed for experimentation and re-experimentation and does not include any personal information from other sources. Data preparation of transaction records, coordination of scenario execution and organization of experimental outputs and result graphs were done using Python, pandas were used for structured data handling and Matplotlib for the result graphs. The decision flow continuity, reliability of authorization, alignment of incentives, fraud control, consistency of response and readiness of audit are the key assessment points. Results show that by having a coordinated agent that takes care of managing the order of messages, the shared context, the policy checks and exception handling, it is more effective than letting independent services operate without being aware of each other across transactions. The architecture is suitable for financial commerce platforms that need quick decisions and secure automated responses, improved accountability, and customer experience throughout the entire purchasing process.",
+   "score": 7.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "fd158a2e1305916de4d2b5bfbc4f21599da56c53",
+   "title": "Mastercard Maps Two Payment Flows for Agentic Commerce",
+   "authors": [],
+   "venue": "Wisevoter",
+   "tier": "news",
+   "published": "2026-11-29",
+   "retrieved": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ1haSm1ya1hRV2JZbDdETGdZRDZMcDhTSHVrQnAwMXpyVmJUaHUxNjM2QkE0MVZjWG1tWVhURnJXT2VUZ0IwdWQ0TXFDX2dSQTdBd0owYjRJbXNMRzBrTTM2MndmQmJFWTQxUXhHV0QzaFNSRzk3Vmh1Q3JpNm55dzdhM3FXRGRQUGVNeA?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "9e9d0e05b6e56a381aca46591d202726336a8a71",
+   "title": "Mastercard Executive Defines Two Complementary Flows for Agentic Payments",
+   "authors": [],
+   "venue": "www.tokenpost.com",
+   "tier": "news",
+   "published": "2026-11-29",
+   "retrieved": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PdmdUdGxnRHVjdmljTDk5UWVIbWJxX05mSHMtTEgtaXZNc1R6WFF3UEVQWmIwamtYdFI2WHFUdTFiTHF3NFF4dTd3SVhJZHdQMnZZTjBxS08?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
+   "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
+   "authors": [
+    "Kranthi Kumar Gunda",
+    "Geetha Arjunan"
+   ],
+   "venue": "International journal of intelligent engineering and systems",
+   "tier": "peer_reviewed",
+   "published": "2026-11-29",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Distributed Artificial Intelligence (AI) systems face challenges in agent identity verification, context integrity, traceability, and scalable blockchain anchoring without a continuously trusted central authority. This paper proposes PoCA-Mithril, a blockchain framework for verifiable agent communication. Proof-of-Context Attestation (PoCA) signs agent identity, context, timestamp, and safety metadata.A Mithril-Inspired Relay (MR) batches proofs via Merkle trees and a SHA-256 signature digest before Solidity smart-contract anchoring. Prototype (Python, Web3.py, decentralized identifiers, Ganache, web interface) averaged 1.2555, 1.9402, and 3.5815 ms for Elliptic Curve Digital Signature Algorithm (ECDSA) keypair generation, PoCA generation, and verification. Relay aggregation stays below 0.04 ms; five-proof batching cuts transactions 80%. It authenticates identity and context metadata, not complete response-content integrity. Persistent request-ID storage with database-enforced uniqueness rejects duplicates; restart and shared-database tests confirmed persistence. Five-process concurrency yielded one accepted claim, four duplicate rejections; multi-server verification remains unevaluated. An AgentDID-inspired baseline and 10,000-operation workloads characterize the local prototype, not distributed-blockchain performance. Response-content binding, model artifact, and runtime-execution verification remain future work.",
+   "score": 5.0,
+   "matched": [
+    "agent identity",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "d0637fb2a5fc7e64ce477067cfe82c8deceea4d2",
+   "title": "THE LEGAL NATURE OF ASSET-BACKED STABLECOINS IN THE CONTEXT OF THE NEW REGULATION OF DIGITAL CURRENCIES AND DIGITAL RIGHTS",
+   "authors": [
+    "Sergey V. Potapenko",
+    "Murad Sh. Magomednabiev"
+   ],
+   "venue": "Хозяйство и право",
+   "tier": "peer_reviewed",
+   "published": "2026-11-29",
+   "retrieved": "2026-11-20",
+   "url": "https://doi.org/10.18572/0134-2398-2026-12-9-18",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": "The article examines the legal nature of asset-backed stablecoins within the system of objects of civil rights in the context of the entry into force of Federal Law No. 282-FZ of August 4, 2026, On Digital Currencies and Digital Rights.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
+   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
+   "authors": [
+    "Mohammad Mahdi Khosravi",
+    "Mohammad Hossein Soheili"
+   ],
+   "venue": "Legal Studies in Digital Age",
+   "tier": "peer_reviewed",
+   "published": "2026-11-29",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.61838/kman.lsda.509",
+   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
   {
    "id": "e754d706d8df6ae70c447df610e41ecd3ecba862",
    "title": "Visa Puts AI Agent Identity at Center of Machine Payments",
@@ -33,6 +187,73 @@
     "machine-to-machine payments",
     "agent identity",
     "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "afbbf07f51490765bd8af810002fb48d1e0f86da",
+   "title": "Block Adds Bitcoin Lightning Payments to x402 for AI Agents",
+   "authors": [],
+   "venue": "CoinMarketCap",
+   "tier": "news",
+   "published": "2026-11-28",
+   "retrieved": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREN3UFlMelU1UjFFT1p5cldtVGJVZ1VRbjREODRnUFVUMGRSR1c4d2p1T3c3TFY4Z01LYVNNQlY1SGJBZHNESGFremNJbVZvS2p2cTk4Sm8tYktPbktXSkwxYklUU3lJc2gwUDQxRDRWWDlvOW9JbzhncG51Vm54WkZ1eERqTHhpWlcwaExXUkV2UGxqMEQ3Mll5ZHgzVVJPTnZn?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 7.5,
+   "matched": [
+    "x402",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "de08f6ac9afad3ec4aadfa1d5dfb90f98aeca97b",
+   "title": "What AI Agents Buy Online: Evidence from Retail Orders and Crypto Payments",
+   "authors": [
+    "Vladislav Ch Alexandrovich"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-11-28",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24624919",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Which purchases can be attributed to an AI agent, and what evidence establishes who authorized payment? We compare retail order records with crypto payment trackers and matched task and payment logs. In one panel of 31,686,372 Shopify orders, 25,313 were associated with AI assistants and 24,011 followed a referral link. In ten selected financial research runs, task records linked 33 USDC transfers to search and data services. These sources identify different stages of a purchase and do not establish a global autonomous spending rate. Author preprint, version 2.3. The full text is in Russian, with an English abstract on page 27. This edition updates the title of the same study. Original publication and version history: https://holder.io/research/agent-payment-autonomy/versions/v2.3/ Generative AI tools assisted with source collection, writing data-processing code, producing figures, and drafting and editing the manuscript.",
+   "score": 7.0,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "1ac4feb47f9724123165183d90e32575a91240ea",
+   "title": "SHOP - The operating system for independent commerce and for agentic checkout",
+   "authors": [],
+   "venue": "Simply Wall St",
+   "tier": "news",
+   "published": "2026-11-28",
+   "retrieved": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR1N0VU9GLXhzWUdNWG5adld5bWgtSnNHYzdlWG5fWDltQi1IUHQ0T0xuRnJMaTRaeU9OZ3AwQ21qdjFKTzNHanVwazFPNHZybXdDODJyY3Vabm90LTN4ZmNkMmgzOFQyb1laYlZPOUpncXhsUm1fSWQ0bElwNG1WWGx6SHZ0Zzg4dDVodGNfOFpNYy1CazFfVFByLUhZMzQwTUlxUlkyRGZ4ZmRmbTFIX3ZjZ01XNUhkNC1KXzFGQVRGNUlRR1lsdV9VbW5TcXBUSjlTZkNWdmRyUnh0VGlvM2VpcFVxQmpydHc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
     "payments"
    ],
    "source": "google_news"
@@ -60,26 +281,47 @@
    "source": "hacker_news"
   },
   {
-   "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
-   "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
-   "authors": [
-    "Sarkawt Ali Ahmed Al-Dawoodii",
-    "Veronika Svatošová"
-   ],
-   "venue": "Journal of Business Sectors",
-   "tier": "peer_reviewed",
-   "published": "2026-11-27",
-   "retrieved": "2026-11-20",
-   "url": "https://doi.org/10.62222/krva3141",
-   "pdf_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_df3f9250b1544c17b28297665d9182b0.pdf",
+   "id": "b6c0a5dfad81defc0c6c23006083121b128a3dd9",
+   "title": "Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges",
+   "authors": [],
+   "venue": "TMCnet",
+   "tier": "news",
+   "published": "2026-11-28",
+   "retrieved": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95Z1B4NmtNZGJDd3NKRU9YWWVHYWt6QUctZG9FVWtBTzdueGgzZzk4aFM1NnVnYkZQVnNpMEwtYlJmeFFTNlNmX3pFS25XazFIREFwQXgtUmUxNFkxUjJjQg?oc=5",
+   "pdf_url": null,
    "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "Research background: Artificial intelligence is shifting online shopping from recommendation-based assistance towards delegated search, comparison, configuration, and, in emerging cases, transaction execution. For SMEs, this transition may expand market access while simultaneously creating new forms of algorithmic gatekeeping and platform dependence. Purpose of the article: This integrative review develops a theory-informed explanation of how agentic commerce may affect SME competitiveness. Competitiveness is conceptualised as the joint ability to capture agent-mediated demand while preserving strategic option value, customer access, and bargaining autonomy over time. Methods: Seventeen documented OpenAlex title-and-abstract queries were used to identify English-language journal articles published between 2015 and July 2026. Following deduplication and eligibility screening, 117 Scopus- and/or Web of Science-indexed articles were reviewed in full, comprising 82 consumer-agent studies and 35 SME-platform studies. A concept-centric synthesis was conducted using dynamic capabilities and resource dependence as the principal theoretical lenses. The review does not claim exhaustive coverage or pooled causal effects, as the discovery process relied on a single source and only one record was identified through direct merchant-bridge queries. Claims were therefore calibrated according to evidential directness, convergence across research designs, and proximity to the outcome of interest. Findings & Value added: The synthesis identifies five core themes: assistance-to-delegation, machine legibility, trust transfer, empowerment–dependence, and offering/governance contingency. The proposed framework distinguishes foundational capabilities—product-data legibility, interface and transaction readiness, and verifiable trust evidence—from higher-order sensing, seizing, and reconfiguring capabilities. These mechanisms operate through eligibility and visibility, trust transfer, delegation depth, and dependency exposure. The evidence is moderate for consumer trust mechanisms and established forms of platform dependence, but remains limited for execution-capable agents, direct SME outcomes, and comparative boundary effects. Six propositions are developed to provide a testable rather than validated causal framework. The findings are relevant to SME managers, platform and AI-agent designers, policymakers, and researchers seeking to understand how firms can capture agent-mediated demand without surrendering strategic option value.",
-   "score": 8.0,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
    "matched": [
-    "agentic commerce",
-    "AI agent"
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "793a8ebc5731f09b014408a1f410b3a5caa25208",
+   "title": "Programmable Money in Three Layers",
+   "authors": [
+    "Jace Shim"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-11-27",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24580930",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "What makes a stablecoin payment programmable? A settlement asset provides value, a payment agreement specifies purpose, and an evidence process determines whether funds should be released. This working paper develops the value–purpose–evidence model from Target Money and proposes tests of when modularity reduces reconfiguration costs or payment errors. It compares the model with earlier research on programmable public vouchers and stablecoin reserve income. Keywords: programmable money, stablecoin settlement, purpose-bound money, conditional payments, off-chain evidence.",
+   "score": 10.0,
+   "matched": [
+    "stablecoin settlement",
+    "programmable payments",
+    "stablecoin",
+    "payments"
    ],
    "source": "openalex"
   },
@@ -96,7 +338,7 @@
    "published": "2026-11-27",
    "retrieved": "2026-11-27",
    "url": "https://doi.org/10.3389/frai.2026.1974220",
-   "pdf_url": null,
+   "pdf_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1974220/pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -106,27 +348,77 @@
     "agentic commerce",
     "AI agent"
    ],
-   "source": "crossref"
+   "source": "openalex"
   },
   {
-   "id": "56f1419b2a573578341d3a152a6d3f7332c4c34f",
-   "title": "Multi-Agent Orchestration for Agentic Commerce: Coordinating Shopping, Payment, Rewards, and Fraud Agents in Real-Time Financial Transactions",
+   "id": "58ecb58f94c6ed064b69a79e54c699529bbf6b3b",
+   "title": "When Should AI Agents Pay per API Call?",
    "authors": [
-    "Muralidharan Lakshmanan"
+    "Jace Shim"
    ],
-   "venue": "Journal of Electrical and Electronics Research",
-   "tier": "peer_reviewed",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
    "published": "2026-11-27",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.64820/aepjeer.32.21.26.122026",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24591068",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Agentic commerce is shifting the process of digital commerce buying away from a set of stand-alone recommenders and towards orchestrated autonomous services that can identify items, approve payment, earn rewards and manage transaction risk all in one real-time interaction. This study suggests a multi-agent orchestration system where shopping, payment, rewards and fraud agents are linked together via a central coordinator and their functional boundaries are kept clear. The study created a synthetic data set of 127 transaction cases with varying customer use cases, merchant contexts, paymentterms, reward opportunities and fraud review signals for the evaluation. The dataset has been designed for experimentation and re-experimentation and does not include any personal information from other sources. Data preparation of transaction records, coordination of scenario execution and organization of experimental outputs and result graphs were done using Python, pandas were used for structured data handling and Matplotlib for the result graphs. The decision flow continuity, reliability of authorization, alignment of incentives, fraud control, consistency of response and readiness of audit are the key assessment points. Results show that by having a coordinated agent that takes care of managing the order of messages, the shared context, the policy checks and exception handling, it is more effective than letting independent services operate without being aware of each other across transactions. The architecture is suitable for financial commerce platforms that need quick decisions and secure automated responses, improved accountability, and customer experience throughout the entire purchasing process.",
-   "score": 7.5,
+   "abstract": "This working paper compares stablecoin micropayments, capped batch settlement and subscriptions for AI agents purchasing API services. It separates authorization, metering, billing frequency and settlement, and gives a break-even rule for deciding when to aggregate payments.",
+   "score": 7.0,
    "matched": [
-    "agentic commerce",
+    "micropayments",
+    "stablecoin",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "8eb6069913cf04d0681041a58cdf7a49117ad8fc",
+   "title": "The Tax of Distrust",
+   "authors": [
+    "Jace Shim"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-11-27",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24581401",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "What is the tax of distrust in a payment system? This working paper measures the costs of verifying, enforcing and settling an exchange under uncertainty. It tracks audit and review costs, unresolved losses, payment fees, financing delays and eligible claims that are abandoned. It explains how conditional payment may move costs from a public agency to suppliers and separates the effect of the authorization policy from that of stablecoin settlement.",
+   "score": 7.0,
+   "matched": [
+    "stablecoin settlement",
+    "stablecoin",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "cd5d7c7e7e39d4079deb223cc13a5bc40092ef13",
+   "title": "Paying for Verified Carbon Reductions",
+   "authors": [
+    "Jace Shim"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-11-27",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24581581",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "How can a funder pay for verified carbon reductions if the emissions estimate later changes? This conceptual working paper distinguishes mitigation evidence, carbon credit rights, and stablecoin settlement. It proposes linking payment to a versioned record, defining a holdback for corrections, and handling duplicate claims and registry conflicts. An illustrative contract and empirical design show how to compare payment policies and settlement assets separately.",
+   "score": 7.0,
+   "matched": [
+    "stablecoin settlement",
+    "stablecoin",
     "payments"
    ],
    "source": "openalex"
@@ -382,34 +674,10 @@
    "source": "google_news"
   },
   {
-   "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
-   "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
-   "authors": [
-    "Kranthi Kumar Gunda",
-    "Geetha Arjunan"
-   ],
-   "venue": "International journal of intelligent engineering and systems",
-   "tier": "peer_reviewed",
-   "published": "2026-11-27",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.22266/ijies2026.1231.65",
-   "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "Distributed Artificial Intelligence (AI) systems face challenges in agent identity verification, context integrity, traceability, and scalable blockchain anchoring without a continuously trusted central authority.This paper proposes PoCA-Mithril, a blockchain framework for verifiable agent communication.Proof-of-Context Attestation (PoCA) signs agent identity, context, timestamp, and safety metadata.A Mithril-Inspired Relay (MR) batches proofs via Merkle trees and a SHA-256 signature digest before Solidity smart-contract anchoring.Prototype (Python, Web3.py, decentralized identifiers, Ganache, web interface) averaged 1.2555, 1.9402, and 3.5815 ms for Elliptic Curve Digital Signature Algorithm (ECDSA) keypair generation, PoCA generation, and verification.Relay aggregation stays below 0.04 ms; five-proof batching cuts transactions 80%.It authenticates identity and context metadata, not complete response-content integrity.Persistent request-ID storage with database-enforced uniqueness rejects duplicates; restart and shared-database tests confirmed persistence.Five-process concurrency yielded one accepted claim, four duplicate rejections; multi-server verification remains unevaluated.An AgentDID-inspired baseline and 10,000-operation workloads characterize the local prototype, not distributed-blockchain performance.Response-content binding, model artifact, and runtime-execution verification remain future work.",
-   "score": 5.0,
-   "matched": [
-    "agent identity",
-    "AI agent"
-   ],
-   "source": "openalex"
-  },
-  {
    "id": "311f784ba78de7f0da2cf519ebc7c38ef7f23fdc",
    "title": "Visa Separates AI Agent Identity From Payment In CLI Update",
    "authors": [],
-   "venue": "www.tokenpost.com",
+   "venue": "TOKENPOST",
    "tier": "news",
    "published": "2026-11-27",
    "retrieved": "2026-11-27",
@@ -442,33 +710,103 @@
    "html_url": null,
    "embeddable": false,
    "oa": false,
-   "abstract": null,
-   "score": 4.0,
+   "abstract": "Stablecoin activity is usually measured from transfer events, yet most events are legs of automated trading, lending and routing, and on-chain data carry no label identifying their purpose. This paper documents a label-free regularity: transfer amounts cluster at exact whole dollars. Across 225 million USDT, USDC and PYUSD transfers on Ethereum and 824 million USDT transfers on Tron in 2025, whole-dollar amounts are five orders of magnitude more frequent than a uniform benchmark implies, and a placebo-digit test shows that the mass sits at salient rather than arbitrary residues. On Ethereum, single-transfer transactions are 21.4 percentage points more likely to carry a whole-dollar amount than multi-transfer ones, robust to issuer × size × day fixed effects. The contrast depends on composition: transfers between externally owned accounts that avoid high-volume hubs are about half whole-dollar whatever the transaction structure, flows involving contracts or hubs are much less often round, and on Tron, where nearly all transfers are single, the contrast reverses. Round amounts do not consistently distinguish payment-related transfers: transfers into labelled payment-processor addresses are less often round than comparable transfers between externally owned accounts. The clustering is consistent with salient amount selection but does not identify who set an amount.",
+   "score": 4.5,
    "matched": [
-    "stablecoin"
+    "stablecoin",
+    "payments"
    ],
-   "source": "crossref"
+   "source": "openalex"
   },
   {
-   "id": "d0637fb2a5fc7e64ce477067cfe82c8deceea4d2",
-   "title": "THE LEGAL NATURE OF ASSET-BACKED STABLECOINS IN THE CONTEXT OF THE NEW REGULATION OF DIGITAL CURRENCIES AND DIGITAL RIGHTS",
+   "id": "ac1f22220c9957eb15cfc051db288fc73d315440",
+   "title": "Who Should Authorize Payment for Care?",
    "authors": [
-    "Sergey V. Potapenko",
-    "Murad Sh. Magomednabiev"
+    "Jace Shim"
    ],
-   "venue": "Хозяйство и право",
-   "tier": "peer_reviewed",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
    "published": "2026-11-27",
-   "retrieved": "2026-11-20",
-   "url": "https://doi.org/10.18572/0134-2398-2026-12-9-18",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24581091",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
-   "oa": false,
-   "abstract": "The article examines the legal nature of asset-backed stablecoins within the system of objects of civil rights in the context of the entry into force of Federal Law No. 282-FZ of August 4, 2026, On Digital Currencies and Digital Rights.",
+   "oa": true,
+   "abstract": "Who should authorize payment when a public agency funds care, a provider submits the claim, and a different person receives the service? This working paper develops the Agent–Purpose Binding Model from Target Money. It links each installment to evidence of service delivery, assigns responsibility for disputed claims, and proposes partial release of the verified portion where permitted. It distinguishes the care approval process from the use of a stablecoin as the settlement asset and sets out a pilot design.",
    "score": 4.0,
    "matched": [
-    "stablecoin"
+    "stablecoin",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "749d3e644de4a414819f8504aa9590ad1c42ba31",
+   "title": "Who Controls Stablecoin Payment Networks?",
+   "authors": [
+    "Jace Shim"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-11-27",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24578796",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": null,
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "7adb60725358bbe20baf6997fd5418a70b25f123",
+   "title": "When Should Freelancers Get Paid?",
+   "authors": [
+    "Jace Shim"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-11-27",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24581269",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "When should freelancers get paid for cross-border work? This working paper compares final payment and milestone escrow and measures how each design distributes unpaid-work exposure and locked client funds. It separates the effect of paying accepted milestones from the effect of using stablecoins to settle approved installments. It presents an illustrative accounting example and an empirical design that measures review delays, payment timing, conversion costs and disputes.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "4c5f7e112c6f0bf8db0af16e4be543274024688e",
+   "title": "The Stablecoin Reserve–Distribution Feedback Model",
+   "authors": [
+    "Jace Shim"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-11-27",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24577525",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Can interest earned on U.S. Treasury bills help fund the global expansion of dollar payments? This conceptual working paper proposes the Stablecoin Reserve–Distribution Feedback Model, developed from Dollar on Chain. Issuers of dollar-backed stablecoins can reinvest retained reserve income in payment integrations and distribution. When those integrations induce users and intermediaries to maintain larger working balances, net issuance and reserve income can rise, reinforcing the loop. The paper distinguishes the expansion of dollar payment access from incremental demand for U.S. Treasury bills. Issuer purchases can be offset when new issuance draws funding from investors already exposed to Treasury bills. The paper specifies conditions under which the feedback can operate or weaken, offers three testable propositions, and outlines an empirical research design.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "payments"
    ],
    "source": "openalex"
   },
@@ -492,6 +830,76 @@
     "AI agent"
    ],
    "source": "google_news"
+  },
+  {
+   "id": "e6aa4c6473093a69a69d85bec9db3698ee97a097",
+   "title": "From Prediction to Market Integrity: A Bibliometric and Systematic Review of Artificial Intelligence and Digital Assets in Capital Markets",
+   "authors": [
+    "Hassan Hamad Aldboush",
+    "Hanady Bataineh",
+    "Hadeel Yaseen",
+    "Nashat Ali Almasria"
+   ],
+   "venue": "FinTech",
+   "tier": "peer_reviewed",
+   "published": "2026-11-27",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.3390/fintech5040114",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Research on artificial intelligence (AI) and digital assets in capital markets has expanded rapidly, yet existing reviews either survey cryptocurrency research broadly or catalog forecasting techniques without assessing whether the evidence supports economically meaningful conclusions. This study combines performance analysis and science mapping of 445 Scopus-indexed publications from 2018 to 2026 with a systematic synthesis of the 88 most recent studies from 2025 and 2026. Publication output accelerated after 2020, reaching 159 records in 2025, and international collaboration was organized around China and the United States. Four thematic clusters were identified: cryptocurrency price prediction and time-series modeling; AI-driven algorithmic trading and portfolio optimization; blockchain, decentralized finance, and ecosystem integrity; and market sentiment and behavioral drivers. Nearly half of the records concern Bitcoin, whereas decentralized finance, stablecoins, tokenization, central bank digital currencies, and transaction costs each appear in fewer than three percent of titles and abstracts. The frontier synthesis indicates that gains from model complexity frequently disappear against naive benchmarks. Drawing on theories of market efficiency, information asymmetry, investor behavior, and institutional adoption, the Catalysts, Frictions, Infrastructure, and Achievements (CFIA) framework is proposed and translated into five testable propositions and a research agenda for researchers, investors, and regulators.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "966fb7b7ee95f46f2007983f37796aab1be69f29",
+   "title": "Can Small Merchants Join Without an Upfront Deposit?",
+   "authors": [
+    "Jace Shim"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-11-27",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24581884",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Can small merchants join a stablecoin payment network without posting an upfront deposit? This working paper distinguishes merchant entry costs, settlement liquidity, and loss allocation. It proposes a way to measure and fund payout timing gaps, assigns responsibility for losses, and outlines a pilot that evaluates merchant adoption and payout reliability.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "b50d612dc28f3d59be2cb14a246dab7baa1cba81",
+   "title": "Can Portable Reputation Improve Supplier Finance?",
+   "authors": [
+    "Jace Shim"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-11-27",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24581817",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Can portable reputation improve supplier finance? This working paper distinguishes verifiable records of past delivery from evidence that a specific receivable remains outstanding and is available for financing. It proposes an invoice-level workflow and a study design to assess verification time, SME working-capital access, financing costs and realized credit losses. Stablecoins are evaluated separately as a possible disbursement and repayment rail.",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
   },
   {
    "id": "18b846e15e1821785a609b65e0fc43e26e0c4c7b",
@@ -620,6 +1028,26 @@
    "source": "google_news"
   },
   {
+   "id": "759ea2b376b702bf0a956d9bb8e767116280ad46",
+   "title": "Shufti Features Know Your Agent, Patented Age Verification, and Document Intelligence in its Innovation Drop Fall Edition",
+   "authors": [],
+   "venue": "Yahoo Finance UK",
+   "tier": "news",
+   "published": "2026-11-26",
+   "retrieved": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ1VzY2ZzN28xWDFMY0hISTlqMllGZE1tTEdZb2RSbGZVQ3k5QlFsM3A0MkY5dFdRRFQ2cXBLY2ExbjY3LTExVklRUDB0YXlpMGFGd0NHc2ZKQnFTZGtFbWo3dXZsUDZMN2NxcWFqbHlWSElzU3lPYmc2ZlpfVWRLNlNIY1oxdmlVQURYVg?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "know your agent"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "b110510bd4b8f4e9ed5860637018d0935342d169",
    "title": "Shufti Features Know Your Agent, Patented Age Verification,",
    "authors": [],
@@ -700,14 +1128,14 @@
    "source": "google_news"
   },
   {
-   "id": "ab7b9c8af74e0bb82745399f0e94a0dc09d92a4e",
+   "id": "f07bab5d9c5cacc761e6b378199cead65cde78e7",
    "title": "Debia and Mastercard Sign MoU to Advance Agentic Commerce",
    "authors": [],
-   "venue": "TMCnet",
+   "venue": "PR Newswire",
    "tier": "news",
    "published": "2026-11-26",
    "retrieved": "2026-11-26",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zdXVTS0gzZmNCQTUxUVktd21MNFBlNExnZVM0SkZXNjdSWVdHOXJFdGxibmtTOGdPYkItR2dYSWRORDBmR0ZTRXhFOWNsaldIdVZsejY1SDVuNkpQeUw4Vw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLWFrQUt5VzRVSVAxNTFnSmlpWV80MGJWQ0RQcHZ5Yms1X2FFTEUwd0FGanB3LVdFcTBLN3ppZ2lBczJUem10cHQxSVBzNmtsYmtsZDRINV9oTHEzYUZQT1VIclBrS2RZamJmU1V5NXFYZ2F5QTZia1Z2MHJhLWNueXdrMHlFVDF0a0FfZmZWcjlPVVR2MUR5cFdSVkNCcVRXX2NHVnBzWUI2TjIyVkk2U01hWExXanNxcWc?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -793,7 +1221,7 @@
    "published": "2026-11-26",
    "retrieved": "2026-11-27",
    "url": "https://doi.org/10.66977/xsci.2611.004p",
-   "pdf_url": null,
+   "pdf_url": "https://xsci.com/preprint/doi/10.66977/xsci.2611.004p.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -869,6 +1297,30 @@
    "embeddable": false,
    "oa": true,
    "abstract": "Understanding Smart Contracts in Decentralized Finance(DeFi) Dr. Amit Shrivastava, Prof , CSE, SGI(sagar.amitshri@gmail.com) Rohit Shrivastava, Btech, CSE, BU, Bhopal (rohit9039089548@gmail.com) Prof. Ashish Sharma, Prof , CSE, SIRT-E (ashishsharma5530947@gmail.com) Meta Description Explore how smart contracts power Decentralized Finance (DeFi). Learn about automated market makers, lending protocols, real-world case studies (Uniswap, Aave, MakerDAO/Sky), key risks, and core terms in our complete guide. Abstract Decentralized Finance (DeFi) represents a structural paradigm shift in global financial architecture. By substituting traditional intermediaries—such as commercial banks, brokerages, and clearinghouses—with self-executing computer programs known as smart contracts, DeFi enables peer-to-peer financial services accessible to anyone with an internet connection. This paper examines the operational mechanics of smart contracts on public blockchains, detailing their deterministic execution, immutability, and composability. We explore core financial primitives powered by smart contracts, including Automated Market Makers (AMMs), over-collateralized lending protocols, decentralized stablecoin minting, and yield aggregation. Additionally, we analyze critical infrastructural components such as decentralized blockchain oracles, evaluate real-world protocol implementations (Aave, Uniswap, and MakerDAO/Sky), compare traditional finance with DeFi systems, weigh system-level benefits against emerging risks, and provide a comprehensive plain-English glossary of foundational terms. Introduction For centuries, global financial infrastructure has relied on centralized intermediaries to establish trust, settle transactions, enforce contracts, and maintain system ledger integrity. Institutions like retail banks, investment firms, central counterparties, and regulatory clearinghouses serve as trusted third parties. However, this centralized architecture imposes systemic frictions: operational delays, high transaction overhead, restricted geographic access, opaque risk exposure, and single points of failure. Decentralized Finance (DeFi) presents an alternative financial stack built directly on top of public, permissionless blockchain networks like Ethereum, Arbitrum, Optimism, and Solana. Instead of relying on human operators, legal enforcement, and proprietary institutional databases, DeFi relies on open-source code running on distributed ledgers. At the center of this paradigm shift is the smart contract—a software script programmed to execute automatically when predefined logic and parameters are satisfied. Through smart contracts, financial services such as borrowing, lending, trading, derivatives structuring, and insurance operate 24/7 without requiring central authority approval, credit checks, or manual settlement processes. What Is a Smart Contract? First conceptualized by computer scientist and cryptographer Nick Szabo in 1994, a smart contract was originally defined using the analogy of a mechanical vending machine. A user inputs hard currency and selects an item; the machine automatically evaluates the input, dispenses the product, and returns exact change without requiring a human clerk. In modern blockchain environments, a smart contract is an immutable program stored at a specific address on a public blockchain ledger. [ User Transaction ] ──> ( Smart Contract Logic ) ──> [ State Update / Asset Transfer ] │ [ Oracle Price Feed ] Key Architectural Characteristics Deterministic Execution: Smart contracts execute precisely as written. Given identical input parameters and state conditions, every node across the distributed network arrives at the exact same computational output (\"Code is Law\"). Immutability: Once deployed to a blockchain network, a smart contract's underlying bytecode cannot be altered, modified, or tampered with by any entity—including its original author—unless explicit upgrade pathways or governance keys were embedded prior to deployment. Autonomy & Transparency: Contracts execute without external manual intervention. Furthermore, the complete source code and state history are publicly audit-able by anyone on the network. Composability (\"Money Legos\"): Smart contracts interact seamlessly with one another. Developers can integrate multiple existing protocols to create novel, complex financial applications without requiring licensing agreements or permission from the underlying protocol creators. Core Applications of Smart Contracts in DeFi Smart contracts translate conventional banking products into open, permissionless, software-driven protocols. 1. Automated Market Makers (AMMs) & Decentralized Exchanges (DEXs) Traditional financial exchanges rely on central limit order books (CLOBs) matched by market makers. In contrast, DEXs utilize AMMs powered by smart contracts. Liquidity providers deposit token pairs into smart contract pools, and trading prices are set algorithmically based on asset ratios within the pool, eliminating the need for institutional market makers. 2. Over-Collateralized Lending and Borrowing Protocols DeFi lending protocols replace credit scores and loan applications with programmatic collateralization. Borrowers deposit digital assets into a smart contract pool and can borrow other digital assets up to a specific Loan-to-Value (LTV) threshold. If market fluctuations cause the collateral value to drop below the liquidation threshold, the smart contract automatically liquidates a portion of the collateral to repay the debt and protect pool solvency. 3. Decentralized Stablecoins & Algorithmic Currency Minting Stablecoins bridge public blockchains and stable units of account (such as the US Dollar). While centralized stablecoins rely on off-chain bank reserves, decentralized stablecoins use smart contracts to collateralize and mint tokens on-chain, keeping the currency pegged through dynamic interest rates and programmatic liquidation mechanisms. 4. Yield Aggregators & Automated Asset Management Yield aggregators employ smart contracts to maximize returns across various DeFi protocols. Users deposit funds into a central strategy contract (often called a vault), which automatically shifts capital between lending markets, liquidity pools, and staking protocols to capture optimal yields while auto-compounding rewards. Section 4: The Role of Oracles Blockchains are isolated, deterministic environments by design. A smart contract running inside the Ethereum Virtual Machine (EVM) cannot natively fetch external web data, internet API responses, or real-world asset prices. This structural limitation is known as the Oracle Problem. [ Real-World Data ] ──> ( Decentralized Oracle Network ) ──> [ Blockchain Smart Contract ] (e.g., Asset Price) (Validation & Aggregation) (Triggered Execution) Blockchain Oracles act as decentralized data bridges. They fetch, validate, aggregate, and relay off-chain real-world data to on-chain smart contracts. Why Oracles Are Critical Liquidation Triggers: A lending contract needs reliable real-time market pricing to calculate whether a borrower's collateral has fallen below the required threshold. Synthetic Assets & Derivatives: Asset platforms require accurate external pricing feeds for stocks, commodities, foreign exchange rates, and indices to settle contracts correctly. Cross-Chain Interoperability: Oracles facilitate cross-chain messaging, verifying actions taken on one blockchain network so contracts on another network can respond accordingly. To prevent malicious data manipulation and single points of failure, DeFi protocols rely on decentralized oracle networks (such as Chainlink) that aggregate pricing inputs across multiple independent node operators before updating the on-chain state. Real-World Case Studies The maturity of smart-contract architecture is best illustrated through three foundational protocols: Aave, Uniswap, and MakerDAO (now Sky). 1. Aave: Algorithmic Liquidity Markets & Flash Loans Aave operates as a decentralized, non-custodial liquidity market protocol. Users participate as suppliers or borrowers. Suppliers provide liquidity to the market to earn a passive income, while borrowers can borrow in an over-collateralized or uncollateralized manner. Aave introduced Flash Loans—uncollateralized loan transactions that allow users to borrow assets instantly without providing upfront collateral, provided the borrowed amount plus fees is returned within the exact same blockchain transaction block. If the capital is not returned before the transaction completes execution, the smart contract reverts the entire sequence of operations, restoring the state as if the loan never occurred. 2. Uniswap: Constant Product Automated Market Maker Uniswap revolutionized digital asset trading by popularizing the Constant Product Market Maker formula: (x * y = k) Where x represents the balance of Token A, y represents the balance of Token B, and k represents the total invariant liquidity of the pool. When a trader buys Token A from the pool, they add Token B, shifting the relative balances of the assets. The smart contract automatically recalculates price curves dynamically based on this balance shift, ensuring continuous pool liquidity at all volume levels. 3. MakerDAO (Sky): Decentralized Stablecoin Infrastructure MakerDAO (rebranded as Sky) pioneered decentralized debt positions. By locking over-collateralized deposits of crypto assets into smart contracts known as Vaults, users can mint DAI (now USDS), a decentralized stablecoin pegged to the US Dollar. The protocol uses smart-contract-enforced stability fees (interest rates) and automated liquidation auctions to keep the token pegged 1:1 with fiat currency without relying on traditional banking reserves.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "b982f831af4a94894fbf5fe119388d594a4acbb8",
+   "title": "Three Tokens, One Euro? Digital Euro, Stablecoins and Tokenised Deposits between Private Law and EU Regulation",
+   "authors": [
+    "Rosa Giovanna Barresi",
+    "Filippo Zatti"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-11-26",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.5281/zenodo.24581825",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Slides of the joint presentation given at the VI Italian–Norwegian Conference, organised by the Italian–Norwegian Institute of Research for Law and Economics (INRILE) and the UNIDROIT Nordic Law Centre (Rome, UNIDROIT, 26 November 2026). The presentation argues that tokenisation does not create new money: it changes the ledger on which money circulates. Part I (Barresi) sets out the public benchmark: the digital euro as public money with private distribution, its holding limits and waterfall mechanism, the tension between settlement finality and refund duties, and the comparison with e-money tokens under MiCAR. Part II (Zatti) examines tokenised deposits: what their classification as deposits settles and leaves open, the bearer and non-bearer models, the boundary with e-money tokens, the role of control under the UNIDROIT Principles, and the Eurosystem's Pontes as a case of all-or-none settlement across two ledgers. The conclusion asks whether the singleness of money is secured by private law or by access to central bank infrastructure. Authorship of the slides: slides 1–2 and 16–17, joint (Barresi and Zatti); Part I, slides 3–9, Barresi; Part II, slides 10–15, Zatti.",
    "score": 4.0,
    "matched": [
     "stablecoin",
@@ -1158,14 +1610,14 @@
    "source": "google_news"
   },
   {
-   "id": "e0f27e9920c87c2f23c7889fc297115b3c09c0be",
+   "id": "b5287080c4770a2215363410f4090e589400de21",
    "title": "Lianlian DigiTech Launches LianLian XCard, Closing the Loop Between AI Task Execution and Agentic Payments",
    "authors": [],
-   "venue": "The Manila Times",
+   "venue": "TradingView",
    "tier": "news",
    "published": "2026-11-25",
    "retrieved": "2026-11-25",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVDVGVVo2SXFtM1FQWUhyeGpfRzRiZlVKU3VPUFd5WUhkdF9SSWtoMEl4TU1QRjJqZ3d2cjZ4Z2xzd0JmWDhzUVJHY1ZUU2s1WGQyZ3JHaGdibUpSV1VBNFJRY0lKdm5DN0VMclNDWVZlWDNXR29UZ0s2SkpybUVwOXl1Q1pLVlAzdEttVnJNTzV6UUxaVVhzd0xHSHg5QjY4dFNVanFnXzNrbEEtY1VULVFGbHNha0JFS0N6YW54Mml2UnhqdmIzY08xRm1QNExEUUZOM3N1VWNRczJwdjNrMDJQdkdmeDJoaTV4eDdWZnBNTlBXajJ1X3R4WFJyTC1UQW43QzI4ZG9vaEdMMUHSAY4CQVVfeXFMT1Q1RlVaNklxbTNRUFlIcnhqX0c0YmZVSlN1T1BXeVlIZHRfUklraDBJeE1NUEYyamd3dnI2eGdsc3dCZlg4c1FSR2NWVFNrNVhkMmdyR2hnYm1KUldVQTRSUWNJSnZuQzdFTHJTQ1lWZVgzV0dvVGdLNkpKcm1FcDl5dUNaS1ZQM3RLbVZyTU81elFMWlVYc3dMR0h4OUI2OHRTVWpxZ18za2xBLWNVVC1RRmxzYWtCRUtDemFueDJpdlJ4anZiM2NPMUZtUDRMRFFGTjNzdVVjUXMycHYzazAyUHZHZngyaGk1eHg3VmZwTU5QV2oydV90eFhSckwtVEFuN0MyOGRvb2hHTDFB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSndhWDZETk1vQklaREI0Zlh6T1dfQVRSNzBJdm5CVmY3UXAtSTVGcmFET01jcG53UzJETWs3eTRsc2VyaDRycERfWHdmMW1EMWU3bldMcC1pWFdaODlXYTJ3TjdUSWdSX1MyWms5YTNCQ2lTOWNFT3pWdGtwblRCczAzWmVNTFJFXy1rLVRiWTM3UzN2S29vYkVBYUtFMndUMTJmSzhxVGYyMUtrYnRlaGNVdC1GSUhlOFU5bW5KNzVRWWJjeHVXckIwdzU1d3hPbUlILThNQVM3ejdnWFhnc1VLd1lKM2kwWFZScUEyejFEMjNFTDVoV29R?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -1214,7 +1666,7 @@
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Description: THE PROBLEM IN PLAIN WORDSAn AI agent can be locked inside a sandbox, watched by a proxy, and handed only short-lived credentials, and it can still cause a harmful real-world effect: send the payment, delete the records, call the external API. The sandbox decided where the agent may run. The proxy decided that a network connection may open. Neither decided whether this particular action, with these particular parameters, against this particular target, is still authorized at the moment it takes effect. CLEAR CONCEPTComputing or requesting an action is not authority to carry it out. Authority for a specific real-world effect should be checked at the point where the effect happens, bound to that exact operation, and consumed once. PROBLEM SPACE Sandbox confinement limits where code runs, but privileged host-side connectors, tool servers and hooks can sit outside that boundary. Credential brokers and token exchange hand an agent a capability that is often broader, longer-lived or more reusable than the single action intended (confused-deputy, replay and token-passthrough risk). Process lineage and sub-agent spawning let an action be issued by a child process or delegated agent whose authority is not re-checked against the original grant. Proxy-mediated network egress proves a connection was admitted, not that the downstream operation is still valid, unrevoked and within scope when it lands. In multi-agent systems, delegated operations and cross-domain gateways, authority passes between parties, so no single component sees the whole chain.This maps to excessive agency risks in AI security guidance (OWASP LLM06) and to the policy decision point / policy enforcement point model in zero-trust architecture (NIST SP 800-207). TECHNICAL SOLUTIONA gate at the destination side of an effect (the policy enforcement point nearest the effect) accepts an operation only if (a) it presents authority bound to the exact operation, parameters and target, (b) that authority is current, unrevoked and unused, and (c) its lineage back to the original grant is intact. Otherwise the operation is rejected, held or left in a non-effective state. Covered: credential mediation (the agent never holds a reusable bearer secret; a broker releases a scoped, single-use, non-bearer capability for one operation); process lineage (a child cannot exceed or replay the parent's grant); network egress (the proxy admits a connection and the downstream effect interface separately verifies the specific operation); downstream effect interfaces (atomic single-use consumption, so replays are refused); distributed authority (the same check across multi-agent systems, delegated operations and cross-domain gateways). The drafts state that their procedures are implementation examples and not evidence that any named vendor implements this architecture. INDUSTRY RELEVANCE (AI-GENERATED; NOT AN ENDORSEMENT, VALIDATION OR INFRINGEMENT STATEMENT)Produced with AI assistance from cited public vendor material. It maps products to where such a gate could sit. It does not say any company uses, infringes or has validated the approach. Cross-check against the original filings and each vendor's own documentation before drawing any conclusion. Anthropic, Claude Code sandboxing and MCP: vendor documentation describes sandbox restrictions applying to the Bash tool, while MCP servers and hooks run on the host. Operation: the agent calls a host-side MCP tool. Gate: at the MCP server or the system the tool touches. Checks: that this exact call, arguments and target match live, unused authority. Rejects: replayed, altered or stale calls and calls from a child process outside the grant. Why it matters: the sandbox boundary does not cover that call path. Amazon Web Services, Bedrock AgentCore and Lambda microVMs on Firecracker: a microVM isolates compute. Gate: at the credential broker and the downstream service API. Checks: operation-bound, single-use authority rather than a reusable role session. Rejects: reuse of a session credential for a different action. Why it matters: isolation does not limit what a valid credential can do. Google, Agent Gateway, Agent Identity and Confidential Computing: identity and gateway policy decide whether an agent may reach a tool. Gate: at the destination effect interface behind the gateway. Checks: that the specific action is still authorized when executed. Rejects: actions that passed admission earlier but whose scope, parameters or revocation state changed. Why it matters: admission happens earlier than the effect. Microsoft, Agent 365 and Entra Agent ID: agent identity and governance at the control plane. Gate: at the system of record that receives the write. Checks: binding of the write to the exact delegated operation. Rejects: delegation-chain replays and over-broad delegated tokens. Why it matters: identity proves who, not which single effect. OpenAI, Agents API and tool calling: the model proposes a tool call. Gate: between the tool call and the external system. Checks: operation-bound authority for the call. Rejects: injected or altered calls that look valid but are unauthorized. Why it matters: a model's proposal is not authority. NVIDIA, OpenShell and BlueField DPU: DPU-level enforcement can host a policy enforcement point outside the agent's host. Gate: at the egress path. Checks: operation-bound authority on the outbound effect. Rejects: egress admitted by address but not authorized by operation. Why it matters: the check sits where the agent cannot bypass it. PUBLIC DISCLOSURE DATES (FOR PRIOR-ART SEARCH)First public disclosure: IETF Internet-Drafts (Datatracker), revision 00. Date printed on the drafts' first page: 22 October 2026 (the same date as Indian patent application 202631125689, filed 22 October 2026). Date recorded in the IETF Datatracker history (upload and posting of revision 00): 23 October 2026. 23 and 24 October 2026: Zenodo link added to the Datatracker record, then relabelled \"full technical specification\". 27 October 2026: GitHub runnable reference implementation link added to the Datatracker record. No revision after 00 exists.Draft 1, Protected Execution Finality for Sandboxed AI Agents, Credential Mediation, Process Lineage, and Network Egress: https://datatracker.ietf.org/doc/html/draft-das-sandbox-credential-egress-finality-00Draft 2, Distributed Authority and Execution-Finality for Multi-Agent Systems, Delegated Operations, and Cross-Domain Gateways: https://datatracker.ietf.org/doc/html/draft-das-distributed-agent-authority-finality-00Earlier public basis: the Mothership application PCT/IB2026/055615, disclosed 16 July 2026. Both drafts are individual Internet-Drafts and are not endorsed by the IETF. BASISBased on Indian Provisional Filing: 202631125689, filed 22 October 2026 (a continuation of Indian application 202631124028), and disclosed with the Mothership (PCT/IB2026/055615) on 16 July 2026. Also related: the ALF PCT, PCT/IB2026/053385 (WO 2026/115520), filed 7 April 2026, disclosed 4 June 2026. IPR: The technical content of this draft set is based upon the author's international application PCT/IB2026/055615, which forms the foundation of this disclosure and comprises approximately 300 distinct, non-repetitive embodiments and enforcement points. A separate patent application specific to the material in this draft set has also been filed. Related Indian applications: 202531130665, 202631000572, 202631001586, 202631002990, 202631124028, and 202631125689. Related international applications: PCT/IB2025/058316, PCT/IB2026/053385, PCT/IB2026/055615, PCT/IB2026/055760, PCT/IB2026/055870, PCT/IB2026/056058, PCT/IB2026/056809, and PCT/IB2026/056941. These identify related technical disclosures; not all described mechanisms are necessarily patent-claimed or granted, and patent scope and priority depend on applicable law and examination. WHERE TO READ THE FULL PCT FILINGSearch \"Sangam Das\" on WIPO PATENTSCOPE; search PCT/IB2026/055615 (pctib202655615); or read the PCT file in Technical Disclosure Commons: https://www.tdcommons.org/dpubs_series/12542/Mothership Zenodo copy: https://zenodo.org/records/23245054European Zenodo disclosure (16 November 2026), \"EUROPE'S NEXT AI SECURITY CHALLENGE: WHO CONTROLS THE FINAL ACTION? From EU AI Act and NIS2 to 6G, the Digital Euro, Industrial AI and Critical Infrastructure\": https://zenodo.org/records/24274259 STATUS AND AI ASSISTANCEThe filings are pending applications only. Nothing here states or implies that any patent has been granted; check current status only on WIPO PATENTSCOPE and the national patent offices. The underlying invention is human-originated. AI-assisted tools were used to prepare this record (summaries and industry mapping); it may contain errors, so cross-check it against the original, publicly available sources. License: Creative Commons Attribution Non Commercial 4.0 International (CC BY-NC 4.0) Keywords (one per line in Zenodo):AI safetyAI agent securityagentic AIAI agent governanceagent sandboxsandbox escapesandboxed AI agentssecure VMmicroVMcontainer isolationsystemd-nspawncredential brokeringcredential mediationsurrogate credentialsurrogate token substitutionphantom token patternjust-in-time credential injectioncredential injection at egresssecret management for agentsshort-lived credentialstoken exchangetoken passthroughconfused deputyreplay attackleast privilegezero trustzero trust architecturepolicy enforcement pointpolicy decision pointhost-side permission authorityconnector permissionstool authorizationMCP server securityModel Context Protocoltool poisoningprompt injectionexcessive agencynetwork egress controlL4 egress inspectionL7 egress inspectionegress proxyoutbound traffic filteringdata exfiltration preventionbrowser brokerprocess lineagesub-agent delegationmulti-agent systemsdelegated authorizationcross-domain gatewaydefense in depthconfidential computingworkload identityMuse SentinelMet",
+   "abstract": "Description: THE PROBLEM IN PLAIN WORDSAn AI agent can be locked inside a sandbox, watched by a proxy, and handed only short-lived credentials, and it can still cause a harmful real-world effect: send the payment, delete the records, call the external API. The sandbox decided where the agent may run. The proxy decided that a network connection may open. Neither decided whether this particular action, with these particular parameters, against this particular target, is still authorized at the moment it takes effect. CLEAR CONCEPTComputing or requesting an action is not authority to carry it out. Authority for a specific real-world effect should be checked at the point where the effect happens, bound to that exact operation, and consumed once. PROBLEM SPACE Sandbox confinement limits where code runs, but privileged host-side connectors, tool servers and hooks can sit outside that boundary. Credential brokers and token exchange hand an agent a capability that is often broader, longer-lived or more reusable than the single action intended (confused-deputy, replay and token-passthrough risk). Process lineage and sub-agent spawning let an action be issued by a child process or delegated agent whose authority is not re-checked against the original grant. Proxy-mediated network egress proves a connection was admitted, not that the downstream operation is still valid, unrevoked and within scope when it lands. In multi-agent systems, delegated operations and cross-domain gateways, authority passes between parties, so no single component sees the whole chain. This maps to excessive agency risks in AI security guidance (OWASP LLM06) and to the policy decision point / policy enforcement point model in zero-trust architecture (NIST SP 800-207). TECHNICAL SOLUTIONA gate at the destination side of an effect (the policy enforcement point nearest the effect) accepts an operation only if (a) it presents authority bound to the exact operation, parameters and target, (b) that authority is current, unrevoked and unused, and (c) its lineage back to the original grant is intact. Otherwise the operation is rejected, held or left in a non-effective state. Covered: credential mediation (the agent never holds a reusable bearer secret; a broker releases a scoped, single-use, non-bearer capability for one operation); process lineage (a child cannot exceed or replay the parent's grant); network egress (the proxy admits a connection and the downstream effect interface separately verifies the specific operation); downstream effect interfaces (atomic single-use consumption, so replays are refused); distributed authority (the same check across multi-agent systems, delegated operations and cross-domain gateways). The drafts state that their procedures are implementation examples and not evidence that any named vendor implements this architecture. INDUSTRY RELEVANCE (AI-GENERATED; NOT AN ENDORSEMENT, VALIDATION OR INFRINGEMENT STATEMENT)Produced with AI assistance from cited public vendor material. It maps products to where such a gate could sit. It does not say any company uses, infringes or has validated the approach. Cross-check against the original filings and each vendor's own documentation before drawing any conclusion. Anthropic, Claude Code sandboxing and MCP: vendor documentation describes sandbox restrictions applying to the Bash tool, while MCP servers and hooks run on the host. Operation: the agent calls a host-side MCP tool. Gate: at the MCP server or the system the tool touches. Checks: that this exact call, arguments and target match live, unused authority. Rejects: replayed, altered or stale calls and calls from a child process outside the grant. Why it matters: the sandbox boundary does not cover that call path. Amazon Web Services, Bedrock AgentCore and Lambda microVMs on Firecracker: a microVM isolates compute. Gate: at the credential broker and the downstream service API. Checks: operation-bound, single-use authority rather than a reusable role session. Rejects: reuse of a session credential for a different action. Why it matters: isolation does not limit what a valid credential can do. Google, Agent Gateway, Agent Identity and Confidential Computing: identity and gateway policy decide whether an agent may reach a tool. Gate: at the destination effect interface behind the gateway. Checks: that the specific action is still authorized when executed. Rejects: actions that passed admission earlier but whose scope, parameters or revocation state changed. Why it matters: admission happens earlier than the effect. Microsoft, Agent 365 and Entra Agent ID: agent identity and governance at the control plane. Gate: at the system of record that receives the write. Checks: binding of the write to the exact delegated operation. Rejects: delegation-chain replays and over-broad delegated tokens. Why it matters: identity proves who, not which single effect. OpenAI, Agents API and tool calling: the model proposes a tool call. Gate: between the tool call and the external system. Checks: operation-bound authority for the call. Rejects: injected or altered calls that look valid but are unauthorized. Why it matters: a model's proposal is not authority. NVIDIA, OpenShell and BlueField DPU: DPU-level enforcement can host a policy enforcement point outside the agent's host. Gate: at the egress path. Checks: operation-bound authority on the outbound effect. Rejects: egress admitted by address but not authorized by operation. Why it matters: the check sits where the agent cannot bypass it. PUBLIC DISCLOSURE DATES (FOR PRIOR-ART SEARCH)First public disclosure: IETF Internet-Drafts (Datatracker), revision 00. Date printed on the drafts' first page: 22 October 2026 (the same date as Indian patent application 202631125689, filed 22 October 2026). Date recorded in the IETF Datatracker history (upload and posting of revision 00): 23 October 2026. 23 and 24 October 2026: Zenodo link added to the Datatracker record, then relabelled \"full technical specification\". 27 October 2026: GitHub runnable reference implementation link added to the Datatracker record. No revision after 00 exists. Draft 1, Protected Execution Finality for Sandboxed AI Agents, Credential Mediation, Process Lineage, and Network Egress: https://datatracker.ietf.org/doc/html/draft-das-sandbox-credential-egress-finality-00Draft 2, Distributed Authority and Execution-Finality for Multi-Agent Systems, Delegated Operations, and Cross-Domain Gateways: https://datatracker.ietf.org/doc/html/draft-das-distributed-agent-authority-finality-00Earlier public basis: the Mothership application PCT/IB2026/055615, disclosed 16 July 2026. Both drafts are individual Internet-Drafts and are not endorsed by the IETF. BASISBased on Indian Provisional Filing: 202631125689, filed 22 October 2026 (a continuation of Indian application 202631124028), and disclosed with the Mothership (PCT/IB2026/055615) on 16 July 2026. Also related: the ALF PCT, PCT/IB2026/053385 (WO 2026/115520), filed 7 April 2026, disclosed 4 June 2026. IPR: The technical content of this draft set is based upon the author's international application PCT/IB2026/055615, which forms the foundation of this disclosure and comprises approximately 300 distinct, non-repetitive embodiments and enforcement points. A separate patent application specific to the material in this draft set has also been filed. Related Indian applications: 202531130665, 202631000572, 202631001586, 202631002990, 202631124028, and 202631125689. Related international applications: PCT/IB2025/058316, PCT/IB2026/053385, PCT/IB2026/055615, PCT/IB2026/055760, PCT/IB2026/055870, PCT/IB2026/056058, PCT/IB2026/056809, and PCT/IB2026/056941. These identify related technical disclosures; not all described mechanisms are necessarily patent-claimed or granted, and patent scope and priority depend on applicable law and examination. WHERE TO READ THE FULL PCT FILINGSearch \"Sangam Das\" on WIPO PATENTSCOPE; search PCT/IB2026/055615 (pctib202655615); or read the PCT file in Technical Disclosure Commons: https://www.tdcommons.org/dpubs_series/12542/Mothership Zenodo copy: https://zenodo.org/records/23245054European Zenodo disclosure (16 November 2026), \"EUROPE'S NEXT AI SECURITY CHALLENGE: WHO CONTROLS THE FINAL ACTION? From EU AI Act and NIS2 to 6G, the Digital Euro, Industrial AI and Critical Infrastructure\": https://zenodo.org/records/24274259 STATUS AND AI ASSISTANCEThe filings are pending applications only. Nothing here states or implies that any patent has been granted; check current status only on WIPO PATENTSCOPE and the national patent offices. The underlying invention is human-originated. AI-assisted tools were used to prepare this record (summaries and industry mapping); it may contain errors, so cross-check it against the original, publicly available sources. License: Creative Commons Attribution Non Commercial 4.0 International (CC BY-NC 4.0) Keywords (one per line in Zenodo):AI safetyAI agent securityagentic AIAI agent governanceagent sandboxsandbox escapesandboxed AI agentssecure VMmicroVMcontainer isolationsystemd-nspawncredential brokeringcredential mediationsurrogate credentialsurrogate token substitutionphantom token patternjust-in-time credential injectioncredential injection at egresssecret management for agentsshort-lived credentialstoken exchangetoken passthroughconfused deputyreplay attackleast privilegezero trustzero trust architecturepolicy enforcement pointpolicy decision pointhost-side permission authorityconnector permissionstool authorizationMCP server securityModel Context Protocoltool poisoningprompt injectionexcessive agencynetwork egress controlL4 egress inspectionL7 egress inspectionegress proxyoutbound traffic filteringdata exfiltration preventionbrowser brokerprocess lineagesub-agent delegationmulti-agent systemsdelegated authorizationcross-domain gatewaydefense in depthconfidential computingworkload identityMuse SentinelMet",
    "score": 5.0,
    "matched": [
     "agent identity",
@@ -1294,7 +1746,7 @@
    "source": "google_news"
   },
   {
-   "id": "b7940f3d51e83d52037bf4366068c8f4196d0d2b",
+   "id": "a78f9682f669d14d8d9ec23d112d1e909d4533bd",
    "title": "AgentBank: Banking on Blockchain Agentic Payments",
    "authors": [
     "Yuexin Xiang",
@@ -1308,11 +1760,11 @@
     "Qin Wang",
     "Burkhard Stiller"
    ],
-   "venue": "arXiv cs.CR",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-11-24",
    "retrieved": "2026-11-25",
-   "url": "https://arxiv.org/abs/2611.32389",
+   "url": "https://doi.org/10.48550/arxiv.2611.32389",
    "pdf_url": "https://arxiv.org/pdf/2611.32389",
    "html_url": null,
    "embeddable": true,
@@ -1327,7 +1779,7 @@
     "AI agent",
     "payments"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "acc946b3d09bae12b2bab5defb4ddb1ac066c213",
@@ -1641,7 +2093,7 @@
    "published": "2026-11-23",
    "retrieved": "2026-11-24",
    "url": "https://doi.org/10.5281/zenodo.24456226",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/24456227/files/Suzuki_Hayashida_2026_AgentHireability_WorkingPaper_v1.0.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1966,14 +2418,14 @@
    "source": "google_news"
   },
   {
-   "id": "64578e6389046e56e7481c3d608c370a1b467953",
+   "id": "d55d4f6dad99cac12716b6ca8024a03b1fc61b4d",
    "title": "UnionPay International Showcases Agentic Payments and Financial AI Innovations at Singapore FinTech Festival 2026",
    "authors": [],
-   "venue": "SME & Entrepreneurship Magazine",
+   "venue": "News-Press NOW",
    "tier": "news",
    "published": "2026-11-23",
    "retrieved": "2026-11-23",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdjBGdVV5OEdTTF9xSTAtaUJOLVQ1LWR0aC1NUl9qVVR6cE8wWXpkRnhTa1BtVTU0aWlfbWdvcTdoenhGNEdKSGstWkNiRGU0Wno3dE1hZkFNSk84d242U2NvbHQzUUhwamhnRXpxelNjU0ViQVQ4RnBNN1IxTDZZRTR5dDc4Tmd5MVdsWnRRZEx6WGdXVTVGWlZuN3BCa1lzZHFZWDBsQjBhellUT3NzTkxtNjlYSnY3cV9rS0hGNG1zSlg2UmFaVm02dw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOS2dPYnJtSTZ2dDhvWWVqcktMQ2xyOUZmM245TzFXbGxxRFVGcGlRZHZlQkxoYkNrYUdIbmREbDAtMFBqNm1wSUFCdGFsNFN6UkpyaWdLWktyZ29fS2Y1Sk9OMHJXT1FjUWVYY0xUVlgwQkZuY3RZX1NFNWJxVXp4UnFsU1ZCZlN0LUpiTDNnRWJkUngxalN2MjlNZWUwUmVVQTBmLUlGRUllWVMzMlRkTElnckpMek5CRHF1cmR2eG40cVNLTjBBQWJvUkJ6ZGR2ZFpOWVJzTnFBb3F4Q3VVbEJHYlJwbWhJbm9VUF9iaWhDbV9FSnIwdGNXODNaOVBmUFFlMXdQdTZKbHcwQkJvQjMxMVhWeDRyVF9Gd2dfRHRSTEE5MDRoc0QyMjBqQVFlMm84ekVQUFlkbWNXSmFqR1Bn?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -2001,7 +2453,7 @@
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Regidi | Identity and Delegated Authorization for AI Agents This technical white paper presents Regidi, an interoperability-oriented proposal for identity verification, delegated authorization, and traceability of autonomous artificial intelligence agents acting on behalf of individuals and organizations. As AI agents increasingly interact with digital services, traditional authentication mechanisms create challenges in distinguishing human account holders from automated actors, establishing the scope of delegated permissions, and maintaining accountability for actions performed. The proposed architecture separates agent identity, human consent, delegated authority, and the receiving service's final authorization decision. It explores cryptographic proof of possession, limited and revocable permissions, responsible-party verification, and auditable operations without requiring organizations to replace their existing identity and access management systems. The paper examines four integration models: self-hosted, Bring Your Own Identity (BYOI), managed services, and hybrid deployments. It also addresses interoperability with existing OAuth and related standards, security and privacy considerations, and potential extensions to embodied agents and humanoid robots. This work introduces a candidate technical architecture and an experimental validation plan. It does not claim to establish a formally approved standard or a production-validated security solution. Version: 1.0 - English Publication date: November 23, 2026 Organization: Rounver Corp. Project: Regidi Lab Interactive Demo: https://identity.rounver.com/ Source repository: https://github.com/rounverr/regidi-poc License and Additional Translation Permission This publication is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0). The copyright holder additionally authorizes the creation, publication, and distribution of faithful translations into any language, provided that the original author and source are credited, the technical meaning is preserved, and translations are clearly identified as unofficial unless expressly endorsed by Rounver Corp. Other adaptations are not authorized under this additional permission.",
+   "abstract": "Regidi | Identity and Delegated Authorization for AI Agents This technical white paper presents Regidi, an interoperability-oriented proposal for identity verification, delegated authorization, and traceability of autonomous artificial intelligence agents acting on behalf of individuals and organizations. As AI agents increasingly interact with digital services, traditional authentication mechanisms create challenges in distinguishing human account holders from automated actors, establishing the scope of delegated permissions, and maintaining accountability for actions performed. The proposed architecture separates agent identity, human consent, delegated authority, and the receiving service's final authorization decision. It explores cryptographic proof of possession, limited and revocable permissions, responsible-party verification, and auditable operations without requiring organizations to replace their existing identity and access management systems. The paper examines four integration models: self-hosted, Bring Your Own Identity (BYOI), managed services, and hybrid deployments. It also addresses interoperability with existing OAuth and related standards, security and privacy considerations, and potential extensions to embodied agents and humanoid robots. This work introduces a candidate technical architecture and an experimental validation plan. It does not claim to establish a formally approved standard or a production-validated security solution. Version: 1.0 - English Publication date: November 23, 2026 Organization: Rounver Corp. Project: Regidi Lab Web Oficial: https://regidi.com Interactive Demo: https://identity.rounver.com Source repository: https://github.com/rounverr/regidi-poc License and Additional Translation Permission This publication is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0). The copyright holder additionally authorizes the creation, publication, and distribution of faithful translations into any language, provided that the original author and source are credited, the technical meaning is preserved, and translations are clearly identified as unofficial unless expressly endorsed by Rounver Corp. Other adaptations are not authorized under this additional permission.",
    "score": 5.5,
    "matched": [
     "agent identity",
@@ -2860,18 +3312,18 @@
    "source": "google_news"
   },
   {
-   "id": "bd5507d18abbe4b40fd40dc2f07ea16fead11413",
+   "id": "1a515c21b6ff7006fa70eee3723a879f4a7af323",
    "title": "Agent Money Benchmark: Can AI Agents Be Trusted to Spend Money?",
    "authors": [
     "Zhe Chen",
     "Emma Hsieh",
     "Vicky Fu"
    ],
-   "venue": "arXiv cs.AI",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-11-21",
    "retrieved": "2026-11-24",
-   "url": "https://arxiv.org/abs/2611.28610",
+   "url": "https://doi.org/10.48550/arxiv.2611.28610",
    "pdf_url": "https://arxiv.org/pdf/2611.28610",
    "html_url": null,
    "embeddable": true,
@@ -2883,7 +3335,7 @@
     "AI agent",
     "payments"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "ef516c146519c53d8089494b5568a910f1a75164",
@@ -3113,7 +3565,7 @@
    "published": "2026-11-20",
    "retrieved": "2026-11-22",
    "url": "https://doi.org/10.5281/zenodo.24410238",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/24410239/files/Josie%20Jefferson_Felix%20Velasco_Delegated_Loyalty_2026_V1.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -3813,7 +4265,7 @@
    "source": "openalex"
   },
   {
-   "id": "6eb774c68c86c32037fbef021e9838a8bd54e272",
+   "id": "23f21afc41522c4dc5d34793e1180baa3c6838c1",
    "title": "Signed but Unbound: The Authority Gap Between Agent Commerce Mandates and Crypto Wallet Signatures",
    "authors": [
     "Shengwei You",
@@ -3821,11 +4273,11 @@
     "Andrey Kuehlkamp",
     "Jarek Nabrzyski"
    ],
-   "venue": "arXiv cs.CR",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-11-19",
    "retrieved": "2026-11-20",
-   "url": "https://arxiv.org/abs/2611.25821",
+   "url": "https://doi.org/10.48550/arxiv.2611.25821",
    "pdf_url": "https://arxiv.org/pdf/2611.25821",
    "html_url": null,
    "embeddable": true,
@@ -3837,7 +4289,7 @@
     "stablecoin",
     "payments"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "03ca1b410b1b919676d60a31797cb8ab3cef4029",
@@ -4904,7 +5356,7 @@
    "source": "google_news"
   },
   {
-   "id": "70127455e8b4aefd2c4605fa92cf26a5bfa687e7",
+   "id": "0ae15b94ef21e10460efdfbe926b1d2add197b97",
    "title": "Signed, Valid, and Unauthorized: Authority Closure at the Trust Boundary Between Agent Commerce Protocols and Crypto Wallets",
    "authors": [
     "Shengwei You",
@@ -4912,11 +5364,11 @@
     "Andrey Kuehlkamp",
     "Jarek Nabrzyski"
    ],
-   "venue": "arXiv cs.CR",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-11-18",
    "retrieved": "2026-11-20",
-   "url": "https://arxiv.org/abs/2611.24989",
+   "url": "https://doi.org/10.48550/arxiv.2611.24989",
    "pdf_url": "https://arxiv.org/pdf/2611.24989",
    "html_url": null,
    "embeddable": true,
@@ -4929,7 +5381,7 @@
     "stablecoin",
     "payments"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "ba6634d8d8e56f1aec0d5caea1d0ccb26ae8d64f",
@@ -5425,7 +5877,7 @@
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Current AI agent architectures operate on subjective, mutable memory without a shared external witness. This paper argues that stable agent economies (money, law, history) require intersubjective reality: shared agreement verified by an external witness. We introduce the Machine Notary, a protocol instantiated by Recallspection's ExactMemory architecture (AGMI L4 conformance, 10/10 attacks rejected). The Machine Notary provides three pillars: cryptographic provenance (who wrote it), continuity (the chain), and consensus (the anchor). Now we makes the claim precise: one canonical math definition used everywhere, an explicit threat model, full AGMI attack list, real anchor cost and liveness rules, arbiter selection with quorum and appeal, and salted tombstones with metadata-leakage analysis. We define the primitives, demonstrate the protocol via an agent-to-agent supply chain scenario, and address dispute resolution, anchor economics, human readability, and crypto-shredding. We conclude with governance mechanisms to prevent a subjective dictatorship of centralized anchors.This paper is the policy and economic framework for the technical architecture defined in \"Synthetic Intelligence Requires Exact Memory\" (Zenodo DOI: 10.5281/zenodo.23378369). The Machine Notary is operationalized via the open-source RPRS-1 (Read-Path Refusal Specification) protocol. The technical foundation achieves AGMI Level L4 conformance, rejecting 10/10 storage-level attacks on the read path. The protocol specification & referenceimplementation are available at: https://github.com/sciencedelicmetatech/recallspection",
+   "abstract": "Current AI agent architectures operate on subjective, mutable memory without a shared external witness. This paper argues that stable agent economies (money, law, history) require intersubjective reality: shared agreement verified by an external witness. We introduce the Machine Notary, a protocol instantiated by Recallspection's ExactMemory architecture (AGMI L4 conformance, 10/10 attacks rejected). The Machine Notary provides three pillars: cryptographic provenance (who wrote it), continuity (the chain), and consensus (the anchor). Now we makes the claim precise: one canonical math definition used everywhere, an explicit threat model, full AGMI attack list, real anchor cost and liveness rules, arbiter selection with quorum and appeal, and salted tombstones with metadata-leakage analysis. We define the primitives, demonstrate the protocol via an agent-to-agent supply chain scenario, and address dispute resolution, anchor economics, human readability, and crypto-shredding. We conclude with governance mechanisms to prevent a subjective dictatorship of centralized anchors. This paper is the policy and economic framework for the technical architecture defined in \"Synthetic Intelligence Requires Exact Memory\" (Zenodo DOI: 10.5281/zenodo.23378369). The Machine Notary is operationalized via the open-source RPRS-1 (Read-Path Refusal Specification) protocol. The technical foundation achieves AGMI Level L4 conformance, rejecting 10/10 storage-level attacks on the read path. The protocol specification & referenceimplementation are available at: https://github.com/sciencedelicmetatech/recallspection",
    "score": 5.5,
    "matched": [
     "autonomous agents economics",
@@ -5568,21 +6020,21 @@
    "source": "openalex"
   },
   {
-   "id": "0681539bee272ec0d8f7808c36a5e6e019ef84bc",
+   "id": "81f05b85a84fe29f5ee1d4614c749a168e05d3b9",
    "title": "ChainIT Transaction Truth: Stablecoins, Web3 Wallets, and Multi-Rail Commerce. A Zero-Trust Control Plane for Verified Identity, Organizational Authority, Runtime Compliance, Secure Wallet Execution, and Immutable Settlement Evidence",
    "authors": [
     "Eric Tacl",
     "Matthew Koepp",
     "Tim Hines",
     "Russell Lessard",
-    "Jason Patrick",
+    "Patrick Jason",
     "Jeremy Blackburn"
    ],
-   "venue": "arXiv cs.CR",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-11-18",
    "retrieved": "2026-11-19",
-   "url": "https://arxiv.org/abs/2611.24659",
+   "url": "https://doi.org/10.48550/arxiv.2611.24659",
    "pdf_url": "https://arxiv.org/pdf/2611.24659",
    "html_url": null,
    "embeddable": true,
@@ -5593,7 +6045,7 @@
     "stablecoin",
     "payments"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "4e9ea0151b44cf01e88883eb05ac0b61333fa667",
@@ -6285,7 +6737,7 @@
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Autonomous AI agents, automated pipelines, and distributed microservices no longer merely generate recommendations—they execute irreversible mutations across live production environments: financial settlements clear, radio-frequency parameters shift, cloud infrastructure scales, database records commit, external communications dispatch, and cyber-physical states change. Existing security controls overwhelmingly govern admission (authentication, OAuth 2.0 scopes,RBAC, ABAC, row-level security), inspect intent prior to execution (guardrails, LLM prompt filters, policy engines), or record forensic telemetry after the fact (SIEM logs, observability, immutable audit trails). The structural security gap is a systemic Time-of-Check to Time-of-Use (TOCTOU) and confused-deputy vulnerability across execution pipelines: an initially authorized request routinely mutates into a fundamentally different operation before reaching its target—transformed by relational joins, identity remapping, LLM context compaction,summarization, cross-protocol hops, retries, configuration drift, SmartNIC/DPU hardware offload, or workload migration.By the time the operation reaches the execution layer, the downstream system holding the live credentials cannot verify whether the original cryptographic authority, compliance posture, and evidentiary basis still govern the actual transformed mutation. Authority to compute, plan, propose, or schedule an action is structurally distinct from authority to commit its real-world effect. Core Architecture: Protected Execution Finality The architecture establishes a zero-trust execution-finality control plane built around a strict separation between proposal and commitment: Pending Quarantine: Every proposed state-changing action is intercepted and held as an inert, non-effective intent prior to execution. Independent Pre-Effect Reconstruction: An isolated, independent validator reconstructs the exact concrete operation that will occur at the moment of execution—resolving downstream target entities, expanded parameters,live system state, and transitive dependencies—and verifies that the original user/system authority and supporting evidence still hold for that specific reconstructed payload and its cumulative impact. Single-Use Finality Authorization: Only upon successful validation does the validator mint a narrowly scoped,single-use execution permit—implemented as a cryptographic capability token, protected non-cryptographic state,or hardware/firmware register enablement. Credential-Holding Finality Sink (PEP): A Policy Enforcement Point positioned directly at the finality sink—the sole component possessing the live mutation credential, API key, or hardware write privilege—admits the mutation only upon presenting a valid permit, atomically consumes the single-use authorization, and commits verifiable outcome evidence prior to or synchronously with release. Deterministic Recovery & Fail-Closed Defaults: Ambiguous or interrupted executions are quarantined and resolved via authoritative state inspection before any retry is permitted. Staged canary rollouts, immediate capability revocation, and strict fail-closed defaults ensure that network partitions or validator failures halt mutation rather than bypassing governance. While capability tokens, Trusted Execution Environments (TEEs), immutable logs, canary deployments, and fencing tokens are established primitives individually, the core architectural innovation lies in their mandatory dependency: no real-world state mutation can occur without a reconstructed, independently validated, single-use authorization verified and consumed at the exact point of effect. European Regulatory & Critical Infrastructure Context Within the European Union’s digital sovereignty and regulatory framework, execution finality provides the missing technical enforcement layer between high-level legal mandates and autonomous machine execution: EU AI Act (Regulation (EU) 2024/1689) — High-Risk AI & Human Oversight (Articles 9, 14, & 15): For high-risk AI systems operating in critical infrastructure, creditworthiness, employment, and essential public services, static pre-deployment conformity assessments and model-level guardrails cannot prevent runtime semantic drift or multi-step agent escalation. Execution finality enforces Article 14 human-oversight boundaries and Article 15 robustness deterministically at the actuator boundary—ensuring an AI agent cannot exceed its mandated operational envelope after context compaction or tool chaining. NIS2 Directive (Directive (EU) 2022/2555) & Cyber Resilience Act (CRA): Essential and important entities across energy grids, transport, water, healthcare, and digital infrastructure face strict obligations for supply-chain risk management and incident containment. By isolating live mutation credentials inside fail-closed finality sinks and requiring cryptographic validation per state change, operators prevent compromised orchestration layers or poisoned third-party automation pipelines from propagating unauthorized lateral effects. Digital Operational Resilience Act (DORA — Regulation (EU) 2022/2554): European financial institutions deploying autonomous trading, treasury, or automated IT-remediation agents must demonstrate strict ICT change management and operational resilience. Commit-certified release, uncertain-effect quarantine, and pre-execution exposure reservation prevent runaway retry loops, duplicate settlements, and unverified configuration rollbacks during systemic ICT disruptions. GDPR (Article 22 & Data Governance) & European Data Spaces (Gaia-X): Automated decision-making and cross-organizational data sharing frequently suffer from post-join identity leakage and purpose-limitation drift.Analytical-cohort identity continuity and cross-engine policy enforcement re-verify legal basis, consent, and suppression lists after complex SQL joins or federated queries resolve—right before data export or customer contact occurs. European 6G (SNS JU / Hexa-X-II) & Sovereign Telecom Infrastructure: As European operators transition toward open, disaggregated O-RAN and AI-native 6G networks, third-party rApps and xApps introduce dynamic radio control risks. Connectivity-trajectory budgets, radio-impairment escrow, and provably reclaimable 6G slice capacity lending allow European telcos to safely expose network programmability without risking SLA breaches or spectrum instability. The Digital Euro (ECB) & Instant Payments Regulation (SEPA / ISO 20022): Offline peer-to-peer digital euro transactions and instant agent-initiated euro transfers require deterministic double-spend prevention and verifiable settlement integrity. Pre-transaction exposure reservation, beneficiary-outcome verification, and cryptographic offline fork evidence secure retail and programmable CBDC flows across both online and offline Eurosystem environments. Technical Scope of Embodiments Across 39 technical embodiments, the architecture addresses concrete failure modes in modern compute and operational stacks: AI Agents & Orchestration: Agent authority continuity across LLM context compaction and summarization; cross-protocol Model Context Protocol (MCP) instruction-origin binding; multi-agent delegation attenuation; and spoken-intent biometric/contextual tool finality. Telecom, RAN & 6G: AI-native RAN parameter gating; connectivity-trajectory budgets; radio-impairment escrow prior to rApp/xApp actuation; and 6G network-slice capacity lending backed by cryptographic reclamation proofs. Silicon, Edge & Hardware Offload: Software-to-hardware offload equivalence for SmartNICs/DPUs; epoch-based execution ownership cutover; low-power AI hub intent escrow across sleep/wake cycles; numerical-precision validity across quantization; and edge-origin egress enforcement. Cloud, DevOps & Key Governance: Cryptographic key-lifecycle gating; declarative GitOps reconciliation that prevents the resurrection of revoked configurations; event-driven causal closure; trust-domain boundary transitions; and remediation/attestation continuity. Enterprise Data & Transactional Systems: Analytical-cohort identity continuity; cross-engine policy semantics and transitive database trigger/view effects; commit-certified external API/webhook release; uncertain-effect quarantine with idempotent state verification; ERP and customer-commitment gating; agentic payment exposure reservation; cross-border ISO 20022 beneficiary validation; and offline digital-cash fork evidence. Industry Architecture Mapping (Illustrative Gate Placements) Note: The following mapping illustrates technical integration points across industry architectures and does not represent claims regarding any vendor's proprietary roadmap or products. AI Agent Platforms & Protocols: Google (Gemini function calling, Vertex AI agent gateways), Microsoft (Copilot Studio, Power Automate), Anthropic (Claude tool use, Model Context Protocol), OpenAI (Responses API, Agents SDK), Amazon (Bedrock Agents), Meta. — The finality gate sits inside the MCP proxy or tool-execution runtimeholding downstream OAuth/API credentials, comparing resolved tool arguments against original task authority,blocking expanded or remapped targets, and consuming a single-use execution permit. Telecom, Open RAN & 6G: Nokia, Ericsson, Samsung, Huawei, Qualcomm, Arm, NVIDIA (AI-RAN), Orange, O-RAN rApps/xApps across A1, E2, and O1 interfaces. — The gate sits at the RAN configuration manager or real-time scheduler, reserving a quantified degradation budget before an AI-proposed RF change commits and permitting dynamic slice lending only with verified reclamation guarantees. Silicon, Accelerators & SmartNICs: NVIDIA BlueField DPU, Intel IPU, AMD Pensando, Arm, Qualcomm. — Offloaded data-plane rules are cryptographically verified against approved control-plane semantics, execution authority tran",
+   "abstract": "Autonomous AI agents, automated pipelines, and distributed microservices no longer merely generate recommendations—they execute irreversible mutations across live production environments: financial settlements clear, radio-frequency parameters shift, cloud infrastructure scales, database records commit, external communications dispatch, and cyber-physical states change. Existing security controls overwhelmingly govern admission (authentication, OAuth 2.0 scopes,RBAC, ABAC, row-level security), inspect intent prior to execution (guardrails, LLM prompt filters, policy engines), or record forensic telemetry after the fact (SIEM logs, observability, immutable audit trails). The structural security gap is a systemic Time-of-Check to Time-of-Use (TOCTOU) and confused-deputy vulnerability across execution pipelines: an initially authorized request routinely mutates into a fundamentally different operation before reaching its target—transformed by relational joins, identity remapping, LLM context compaction,summarization, cross-protocol hops, retries, configuration drift, SmartNIC/DPU hardware offload, or workload migration. By the time the operation reaches the execution layer, the downstream system holding the live credentials cannot verify whether the original cryptographic authority, compliance posture, and evidentiary basis still govern the actual transformed mutation. Authority to compute, plan, propose, or schedule an action is structurally distinct from authority to commit its real-world effect. Core Architecture: Protected Execution Finality The architecture establishes a zero-trust execution-finality control plane built around a strict separation between proposal and commitment: Pending Quarantine: Every proposed state-changing action is intercepted and held as an inert, non-effective intent prior to execution. Independent Pre-Effect Reconstruction: An isolated, independent validator reconstructs the exact concrete operation that will occur at the moment of execution—resolving downstream target entities, expanded parameters,live system state, and transitive dependencies—and verifies that the original user/system authority and supporting evidence still hold for that specific reconstructed payload and its cumulative impact. Single-Use Finality Authorization: Only upon successful validation does the validator mint a narrowly scoped,single-use execution permit—implemented as a cryptographic capability token, protected non-cryptographic state,or hardware/firmware register enablement. Credential-Holding Finality Sink (PEP): A Policy Enforcement Point positioned directly at the finality sink—the sole component possessing the live mutation credential, API key, or hardware write privilege—admits the mutation only upon presenting a valid permit, atomically consumes the single-use authorization, and commits verifiable outcome evidence prior to or synchronously with release. Deterministic Recovery & Fail-Closed Defaults: Ambiguous or interrupted executions are quarantined and resolved via authoritative state inspection before any retry is permitted. Staged canary rollouts, immediate capability revocation, and strict fail-closed defaults ensure that network partitions or validator failures halt mutation rather than bypassing governance. While capability tokens, Trusted Execution Environments (TEEs), immutable logs, canary deployments, and fencing tokens are established primitives individually, the core architectural innovation lies in their mandatory dependency: no real-world state mutation can occur without a reconstructed, independently validated, single-use authorization verified and consumed at the exact point of effect. European Regulatory & Critical Infrastructure Context Within the European Union’s digital sovereignty and regulatory framework, execution finality provides the missing technical enforcement layer between high-level legal mandates and autonomous machine execution: EU AI Act (Regulation (EU) 2024/1689) — High-Risk AI & Human Oversight (Articles 9, 14, & 15): For high-risk AI systems operating in critical infrastructure, creditworthiness, employment, and essential public services, static pre-deployment conformity assessments and model-level guardrails cannot prevent runtime semantic drift or multi-step agent escalation. Execution finality enforces Article 14 human-oversight boundaries and Article 15 robustness deterministically at the actuator boundary—ensuring an AI agent cannot exceed its mandated operational envelope after context compaction or tool chaining. NIS2 Directive (Directive (EU) 2022/2555) & Cyber Resilience Act (CRA): Essential and important entities across energy grids, transport, water, healthcare, and digital infrastructure face strict obligations for supply-chain risk management and incident containment. By isolating live mutation credentials inside fail-closed finality sinks and requiring cryptographic validation per state change, operators prevent compromised orchestration layers or poisoned third-party automation pipelines from propagating unauthorized lateral effects. Digital Operational Resilience Act (DORA — Regulation (EU) 2022/2554): European financial institutions deploying autonomous trading, treasury, or automated IT-remediation agents must demonstrate strict ICT change management and operational resilience. Commit-certified release, uncertain-effect quarantine, and pre-execution exposure reservation prevent runaway retry loops, duplicate settlements, and unverified configuration rollbacks during systemic ICT disruptions. GDPR (Article 22 & Data Governance) & European Data Spaces (Gaia-X): Automated decision-making and cross-organizational data sharing frequently suffer from post-join identity leakage and purpose-limitation drift. Analytical-cohort identity continuity and cross-engine policy enforcement re-verify legal basis, consent, and suppression lists after complex SQL joins or federated queries resolve—right before data export or customer contact occurs. European 6G (SNS JU / Hexa-X-II) & Sovereign Telecom Infrastructure: As European operators transition toward open, disaggregated O-RAN and AI-native 6G networks, third-party rApps and xApps introduce dynamic radio control risks. Connectivity-trajectory budgets, radio-impairment escrow, and provably reclaimable 6G slice capacity lending allow European telcos to safely expose network programmability without risking SLA breaches or spectrum instability. The Digital Euro (ECB) & Instant Payments Regulation (SEPA / ISO 20022): Offline peer-to-peer digital euro transactions and instant agent-initiated euro transfers require deterministic double-spend prevention and verifiable settlement integrity. Pre-transaction exposure reservation, beneficiary-outcome verification, and cryptographic offline fork evidence secure retail and programmable CBDC flows across both online and offline Eurosystem environments. Technical Scope of Embodiments Across 39 technical embodiments, the architecture addresses concrete failure modes in modern compute and operational stacks: AI Agents & Orchestration: Agent authority continuity across LLM context compaction and summarization; cross-protocol Model Context Protocol (MCP) instruction-origin binding; multi-agent delegation attenuation; and spoken-intent biometric/contextual tool finality. Telecom, RAN & 6G: AI-native RAN parameter gating; connectivity-trajectory budgets; radio-impairment escrow prior to rApp/xApp actuation; and 6G network-slice capacity lending backed by cryptographic reclamation proofs. Silicon, Edge & Hardware Offload: Software-to-hardware offload equivalence for SmartNICs/DPUs; epoch-based execution ownership cutover; low-power AI hub intent escrow across sleep/wake cycles; numerical-precision validity across quantization; and edge-origin egress enforcement. Cloud, DevOps & Key Governance: Cryptographic key-lifecycle gating; declarative GitOps reconciliation that prevents the resurrection of revoked configurations; event-driven causal closure; trust-domain boundary transitions; and remediation/attestation continuity. Enterprise Data & Transactional Systems: Analytical-cohort identity continuity; cross-engine policy semantics and transitive database trigger/view effects; commit-certified external API/webhook release; uncertain-effect quarantine with idempotent state verification; ERP and customer-commitment gating; agentic payment exposure reservation; cross-border ISO 20022 beneficiary validation; and offline digital-cash fork evidence. Industry Architecture Mapping (Illustrative Gate Placements) Note: The following mapping illustrates technical integration points across industry architectures and does not represent claims regarding any vendor's proprietary roadmap or products. AI Agent Platforms & Protocols: Google (Gemini function calling, Vertex AI agent gateways), Microsoft (Copilot Studio, Power Automate), Anthropic (Claude tool use, Model Context Protocol), OpenAI (Responses API, Agents SDK), Amazon (Bedrock Agents), Meta. — The finality gate sits inside the MCP proxy or tool-execution runtimeholding downstream OAuth/API credentials, comparing resolved tool arguments against original task authority,blocking expanded or remapped targets, and consuming a single-use execution permit. Telecom, Open RAN & 6G: Nokia, Ericsson, Samsung, Huawei, Qualcomm, Arm, NVIDIA (AI-RAN), Orange, O-RAN rApps/xApps across A1, E2, and O1 interfaces. — The gate sits at the RAN configuration manager or real-time scheduler, reserving a quantified degradation budget before an AI-proposed RF change commits and permitting dynamic slice lending only with verified reclamation guarantees. Silicon, Accelerators & SmartNICs: NVIDIA BlueField DPU, Intel IPU, AMD Pensando, Arm, Qualcomm. — Offloaded data-plane rules are cryptographically verified against approved control-plane semantics, execution authority tran",
    "score": 7.0,
    "matched": [
     "agent payments",
@@ -6492,17 +6944,17 @@
    "source": "google_news"
   },
   {
-   "id": "4e56e7aa62b78d4abcaa23a6a45262df3b282123",
+   "id": "dbd94685de2115fbc75f71eff98f94ec4f04cdc8",
    "title": "Bajillion: Cryptographic Clearing for Micropayments",
    "authors": [
     "Patrick O'Grady",
     "Guru-Vamsi Policharla"
    ],
-   "venue": "arXiv cs.CR",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-11-16",
    "retrieved": "2026-11-19",
-   "url": "https://arxiv.org/abs/2611.21883",
+   "url": "https://doi.org/10.48550/arxiv.2611.21883",
    "pdf_url": "https://arxiv.org/pdf/2611.21883",
    "html_url": null,
    "embeddable": true,
@@ -6514,7 +6966,7 @@
     "AI agent",
     "payments"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "a173dc18f590bb306408e2413a9fb7e954e93345",
@@ -8118,6 +8570,28 @@
     "AI agent"
    ],
    "source": "openalex"
+  },
+  {
+   "id": "6315d6b17aab7ae6bb664c3c6f92185d2dc1db63",
+   "title": "Case Study of Agentic Commerce as the Future of E-Commerce",
+   "authors": [
+    "Dr. Syed Tabrez Hassan"
+   ],
+   "venue": "International Journal of Scientific Research in Engineering and Management",
+   "tier": "peer_reviewed",
+   "published": "2026-11-01",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.55041/ijsrem69610",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 7.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "crossref"
   },
   {
    "id": "14484e2661f5aa30c7ff27d7711ad995ba173614",
@@ -10402,62 +10876,6 @@
    "embeddable": true,
    "oa": true,
    "abstract": "Taiwan passed its Virtual Asset Service Act, creating VASP licensing and stablecoin rules ahead of 2027. See what crypto and stablecoin issuers need to know.",
-   "score": 3.5,
-   "matched": [
-    "stablecoin"
-   ],
-   "source": "institutional"
-  },
-  {
-   "id": "28a9853b43a81cac4ec5c8da50a50f7e376cadad",
-   "title": "A Formal Analysis of Agent Payment Protocols",
-   "authors": [
-    "Ke Jiang",
-    "Mohan Yu",
-    "Yuan Chang",
-    "Mohit Kumar Jangid",
-    "Jianyu Niu",
-    "Cong Wang",
-    "Yinqian Zhang"
-   ],
-   "venue": "arXiv cs.CR",
-   "tier": "preprint",
-   "published": "2026-08-30",
-   "retrieved": "2026-11-19",
-   "url": "https://arxiv.org/abs/2609.00060",
-   "pdf_url": "https://arxiv.org/pdf/2609.00060",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "Agent payment protocols are emerging as a key transaction layer for autonomous commerce, enabling AI agents to purchase goods and services and execute payments on users' behalf. Unlike conventional payment flows, they distribute user intent, delegated authority, credential use, settlement, and fulfillment across multiple actors and stages, creating security dependencies that no single message or participant can enforce. Yet these guarantees remain largely implicit across evolving specifications, schemas, and reference implementations, with little systematic formal analysis. We formalize four representative agent payment protocols: x402, MPP, ACP, and AP2 in Tamarin. Using a common abstraction of the agent payment lifecycle, we construct source-grounded models that capture each protocol's roles, state, trust assumptions, and lifecycle transitions. Rather than assuming a complete property taxonomy, we use source-backed verification questions and counterexample traces to expose missing bindings, state constraints, and cross-stage correspondences, consolidating them into 18 shared security principles. Across 86 verification cases, our analysis reproduces 46 known or calibration cases and identifies 40 previously undocumented formal-consistency findings. For each retained violation, we isolate the missing protocol relation, construct a minimally strengthened reference model, and reverify the intended property. We further evaluate the new x402 findings across three implementations and validate ten representative findings through implementation PoCs, SDK/schema-level witnesses, and source-aligned executable traces spanning five security principles. Our results show that delegated authorization must remain consistent with its resulting economic and service effects across actors, states, and protocol stages.",
-   "score": 16.0,
-   "matched": [
-    "agent payments",
-    "x402",
-    "AP2",
-    "delegated authority",
-    "AI agent",
-    "payments"
-   ],
-   "source": "arxiv"
-  },
-  {
-   "id": "b457516f1b768ae4ed80b67c50b46977efdccd88",
-   "title": "How Argentina uses stablecoins, in 5 charts",
-   "authors": [
-    "Alejandro Flores",
-    "Ryan Holloway"
-   ],
-   "venue": "a16z crypto",
-   "tier": "institutional",
-   "published": "2026-08-30",
-   "retrieved": "2026-11-19",
-   "url": "https://a16zfrontier.com/posts/article/how-argentina-uses-crypto-5-charts",
-   "pdf_url": null,
-   "html_url": "https://a16zfrontier.com/posts/article/how-argentina-uses-crypto-5-charts/",
-   "embeddable": false,
-   "oa": true,
-   "abstract": "Stablecoins solved an urgent problem in Argentina. Then people kept using them.",
    "score": 3.5,
    "matched": [
     "stablecoin"
