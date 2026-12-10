@@ -1,14 +1,828 @@
 {
- "generated_at": "2026-12-08T22:16:55Z",
+ "generated_at": "2026-12-10T01:23:17Z",
  "errors": [],
  "counts": {
   "peer_reviewed": 91,
-  "preprint": 175,
+  "preprint": 181,
   "institutional": 4,
-  "news": 481,
-  "regulatory": 8
+  "news": 516,
+  "regulatory": 9
  },
  "items": [
+  {
+   "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
+   "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
+   "authors": [
+    "Sarkawt Ali Ahmed Al-Dawoodii",
+    "Veronika Svatošová"
+   ],
+   "venue": "Journal of Business Sectors",
+   "tier": "peer_reviewed",
+   "published": "2026-12-10",
+   "retrieved": "2026-11-20",
+   "url": "https://doi.org/10.62222/krva3141",
+   "pdf_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_df3f9250b1544c17b28297665d9182b0.pdf",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Research background: Artificial intelligence is shifting online shopping from recommendation-based assistance towards delegated search, comparison, configuration, and, in emerging cases, transaction execution. For SMEs, this transition may expand market access while simultaneously creating new forms of algorithmic gatekeeping and platform dependence. Purpose of the article: This integrative review develops a theory-informed explanation of how agentic commerce may affect SME competitiveness. Competitiveness is conceptualised as the joint ability to capture agent-mediated demand while preserving strategic option value, customer access, and bargaining autonomy over time. Methods: Seventeen documented OpenAlex title-and-abstract queries were used to identify English-language journal articles published between 2015 and July 2026. Following deduplication and eligibility screening, 117 Scopus- and/or Web of Science-indexed articles were reviewed in full, comprising 82 consumer-agent studies and 35 SME-platform studies. A concept-centric synthesis was conducted using dynamic capabilities and resource dependence as the principal theoretical lenses. The review does not claim exhaustive coverage or pooled causal effects, as the discovery process relied on a single source and only one record was identified through direct merchant-bridge queries. Claims were therefore calibrated according to evidential directness, convergence across research designs, and proximity to the outcome of interest. Findings & Value added: The synthesis identifies five core themes: assistance-to-delegation, machine legibility, trust transfer, empowerment–dependence, and offering/governance contingency. The proposed framework distinguishes foundational capabilities—product-data legibility, interface and transaction readiness, and verifiable trust evidence—from higher-order sensing, seizing, and reconfiguring capabilities. These mechanisms operate through eligibility and visibility, trust transfer, delegation depth, and dependency exposure. The evidence is moderate for consumer trust mechanisms and established forms of platform dependence, but remains limited for execution-capable agents, direct SME outcomes, and comparative boundary effects. Six propositions are developed to provide a testable rather than validated causal framework. The findings are relevant to SME managers, platform and AI-agent designers, policymakers, and researchers seeking to understand how firms can capture agent-mediated demand without surrendering strategic option value.",
+   "score": 8.0,
+   "matched": [
+    "agentic commerce",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "56f1419b2a573578341d3a152a6d3f7332c4c34f",
+   "title": "Multi-Agent Orchestration for Agentic Commerce: Coordinating Shopping, Payment, Rewards, and Fraud Agents in Real-Time Financial Transactions",
+   "authors": [
+    "Muralidharan Lakshmanan"
+   ],
+   "venue": "Journal of Electrical and Electronics Research",
+   "tier": "peer_reviewed",
+   "published": "2026-12-10",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.64820/aepjeer.32.21.26.122026",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Agentic commerce is shifting the process of digital commerce buying away from a set of stand-alone recommenders and towards orchestrated autonomous services that can identify items, approve payment, earn rewards and manage transaction risk all in one real-time interaction. This study suggests a multi-agent orchestration system where shopping, payment, rewards and fraud agents are linked together via a central coordinator and their functional boundaries are kept clear. The study created a synthetic data set of 127 transaction cases with varying customer use cases, merchant contexts, paymentterms, reward opportunities and fraud review signals for the evaluation. The dataset has been designed for experimentation and re-experimentation and does not include any personal information from other sources. Data preparation of transaction records, coordination of scenario execution and organization of experimental outputs and result graphs were done using Python, pandas were used for structured data handling and Matplotlib for the result graphs. The decision flow continuity, reliability of authorization, alignment of incentives, fraud control, consistency of response and readiness of audit are the key assessment points. Results show that by having a coordinated agent that takes care of managing the order of messages, the shared context, the policy checks and exception handling, it is more effective than letting independent services operate without being aware of each other across transactions. The architecture is suitable for financial commerce platforms that need quick decisions and secure automated responses, improved accountability, and customer experience throughout the entire purchasing process.",
+   "score": 7.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
+   "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
+   "authors": [
+    "Kranthi Kumar Gunda",
+    "Geetha Arjunan"
+   ],
+   "venue": "International journal of intelligent engineering and systems",
+   "tier": "peer_reviewed",
+   "published": "2026-12-10",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Distributed Artificial Intelligence (AI) systems face challenges in agent identity verification, context integrity, traceability, and scalable blockchain anchoring without a continuously trusted central authority. This paper proposes PoCA-Mithril, a blockchain framework for verifiable agent communication. Proof-of-Context Attestation (PoCA) signs agent identity, context, timestamp, and safety metadata. A Mithril-Inspired Relay (MR) batches proofs via Merkle trees and a SHA-256 signature digest before Solidity smart-contract anchoring. Prototype (Python, Web3.py, decentralized identifiers, Ganache, web interface) averaged 1.2555, 1.9402, and 3.5815 ms for Elliptic Curve Digital Signature Algorithm (ECDSA) keypair generation, PoCA generation, and verification. Relay aggregation stays below 0.04 ms; five-proof batching cuts transactions 80%. It authenticates identity and context metadata, not complete response-content integrity. Persistent request-ID storage with database-enforced uniqueness rejects duplicates; restart and shared-database tests confirmed persistence. Five-process concurrency yielded one accepted claim, four duplicate rejections; multi-server verification remains unevaluated. An AgentDID-inspired baseline and 10,000-operation workloads characterize the local prototype, not distributed-blockchain performance. Response-content binding, model artifact, and runtime-execution verification remain future work.",
+   "score": 5.0,
+   "matched": [
+    "agent identity",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
+   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
+   "authors": [
+    "Mohammad Mahdi Khosravi",
+    "Mohammad Hossein Soheili"
+   ],
+   "venue": "Legal Studies in Digital Age",
+   "tier": "peer_reviewed",
+   "published": "2026-12-10",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.61838/kman.lsda.509",
+   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "dae0a08c71b4f50c2a12d98e17c981e2ce76cdb1",
+   "title": "Visa (V) Powers New AI Agent Payments Layer",
+   "authors": [],
+   "venue": "Yahoo Finance",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOem9BVzJTTGhTX1JkY1c2bTlSVmx2bWlmRW1rWHBvZGc3bjJnWTFxY3UtbnllaE5WQWZlZHFWV0JQMUVBYmhuakVEYmZiWFJ6NjJ3Q1QycjhTYWd3UXU2MjBieEVzamVRaVVkZFRCQUFOTlJzbGhUZVdkWXVmNUpNN2JCLS0teWNEMkE1Q1p2VQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "44765d4525e43a659d8f660af24a59f1cdb9e752",
+   "title": "Thredd’s Jim McCarthy Says Agentic Commerce Has Demand Advantage and Payments Problem",
+   "authors": [],
+   "venue": "PYMNTS.com",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTNVaF80VFh4Q2FRZTdPaGFoR0RUYlQyc2VVbDFhQ0pNSm5Bb3VabXRCYkJMTDlMV3VkTENWYkhqRUlJcWxSM0FzdUZRaG14YXNrQ3Jua2s5eHN6RnYwMlNTN3E5YXVCUi02RGxPYTdMdk1CTGpnTWg0S1pjSmtkMWUweEp5c0lmeDVibDB4THM5RncyejJJYUs2NkdjN2ladDJYSVlIWVpSNGdOTG5ZMWxfUnFuYnN3NUE?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "ed51cdc51bb03307ceb3a59ecc535a390bd80a93",
+   "title": "Thredd CEO Says Agentic Commerce Has a Demand Advantage and a Payments Problem",
+   "authors": [],
+   "venue": "PYMNTS.com",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONEZFOVpmY01HbHZqUmhubTZObzdYVUZvbFF3Nl9VZnZ4ekpmSG8zTGhhV040ZWxVcXNQU05XRDEyaWZvcGhIQXU3dFVkc2NKRE5nbHhVcVl0b0tkQTVUdHMyRV91Y2RLaWhHbHFIejNZQl9MUlR2R0g2SWJmclVXMmRBZGJuTnZ4cmZGSnh4Nm11Q0pYVW9pY0l0WDZIR1d2TVJMYWVGai13WmpMb0JqazdOU2Zud1NmdGxtMDFXaGg1Zi11MWtxbUhlZk1PS1pLRHc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "0866b80f75f41fad16d9e387155f64d1f4334a78",
+   "title": "MoonPay Releases Open Wallet Standard for AI Agent Payments",
+   "authors": [],
+   "venue": "CoinMarketCap",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRFlTMnBRTDFoNW1HVUFEZkFqS212OTFldHNvejdpSnVsbFhJTHJXNXJxcktZemVQVkhJSDctYXIzX2NLRWhSSVJ5bV9XWnNJeS1zbmc5ZnhMVzhyM09wQ213cklLN0V5OVVid1hVMDRZU0VIWFdBd1Roc01zTTlEZW9hUjJ3ZVprUTB1V2hDU3QzSU8xWUNaMEx1RWhsT3hrMjRB?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "5310fdb5a236fa57ea40150b00cc7a372d4a93d4",
+   "title": "Franklin Templeton Sees Crypto Powering AI Agent Payments",
+   "authors": [],
+   "venue": "Crypto Economy",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGdka2Vldjh5cFZnQk0xY0RObGhiYWlJTmMtMGRBaURvSHFhZEhlOWptVi00RUlnc3FkOUZzWU1fd3RPaGJmN2NIQlA4TUdOMVdodTBnZWhsMXZGd2s2c3FYZWhvWFNKTVVRX1cxQWtUR3huTk5WOElZaHZDOTZJZHpwRW9Zc3BoZnBYZ0Nn?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "ff4019b687293cdea44527b9cef9550894e8c694",
+   "title": "DFINITY Founder Dominic Williams Says Crypto Should Look Beyond AI Agent Payments",
+   "authors": [],
+   "venue": "Cryptonews.net",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nRzk5ODN2aVVrQzNoWDMtdUVJSFh6N0lyRXVXODVNMmJubThrTlV0Z0J5UGZFMW5KdVRMcnlXelRySS01WTRNa2ZqbGI4dXozQXlvN2RtSzlpQQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "bfeb68feb480bfbf39dd2db3b66f93df013271d7",
+   "title": "Chainalysis acquires AI agent payments startup Gen Labs",
+   "authors": [],
+   "venue": "The Paypers",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa2FBNVJacS1NZnQtLVcwOU91TUJmSkdiZDhVbWpsM3pnN2ZhQzU3ZHFOMGl5MjB0V29VN1BtWjBMVmFMXzlGcWRVSGhpVDdfZFhLNlA1RXlhUzB1TUdfOW5Dek5NTWVBaWZCRS03M2ZlcFFVTmN5UWhHbFpPWXJLcFRLRUxNcXdnSGNZdmlNVHFwS2RrT2xPYlBUU1B4VnduT21VSG50UG1nakVwQ1F1ek9fU1NHS2VzOXh4QkNxMA?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "0a2099390b4f0728aafd4a4d3a96f6be396da77e",
+   "title": "Autonomous Payment Agents, Surcharging Infrastructure, and Stablecoin Settlement: Securing the Next Wave of Fintech APIs + Video",
+   "authors": [],
+   "venue": "Howl.Link",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PbWlTWHg0TTlBWGNTd2xweVk1eTF2c3BMRm5jc0ZGOXVxeXppdWwwdUN6RG1hT1dVTkJz?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "stablecoin settlement",
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "c9061c47ba8aeb5d1d3dd2bc7472d46f934c3684",
+   "title": "Agentic Commerce Fraud: ACI Worldwide Targets the Risk Behind AI Checkout",
+   "authors": [],
+   "venue": "FinanceX Magazine",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSV9UR25tQy12cml2d3RmTHEyV2d6dDFlQmY5aThNQUhQdGo3d0s5MlVleUFRMWthTTBvWW5SMTV6clVqa2Z0d2xSaHZMWHU5dzl0dm9EZVQzeWVPTjZqS3cwVEg4NnRobU5hLXFGcElwMzEzVFNldkwzNW1tY1lVQkRxcVZMX2s2UkVTQ1JsNTBiSmtTeUR0RTRZNkMydGo5dnJNaWozZXRoNzhQanow?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "56b6ccf141f7ef21a66ebece77e8cae896b441c1",
+   "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+   "authors": [],
+   "venue": "Amazon Web Services (AWS)",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUZoUkZuNFFLTVJyeVhBSG9zbWNsRzQ4cFVkbE5lZHNMVTBNekRpSGlsX3lGVkl3NnhQWEc1azlYQkJsZW1QWnd3SHFpdHRNOUtXYTNLdkQtY2NlUHRFdzZsa3FfdURwZ1VnUnRGXzhqLTZKNWM2cmJGRlc4TDU0Ym40YnBNQmJ2VExnSXdaYWxQMlBBRXAzaDFnNU42T280elZiRUk3QmFoaFJPVHJtdjdRdll6ZEFWa0FrVjlNUzJIa1NJeHFOTw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "3722ca8a588ff5e7282814bd721da54291ef501e",
+   "title": "To Get The Most Out Of Agentic Shopping, Content Must Be Part Of Your Media Budget",
+   "authors": [],
+   "venue": "AdExchanger",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU012b3ZoaG9ObjcwaEVHREFpZWxSemVVUlk0QUJBUlZ5Nnc0UHViNjlJUHBYaUhQQjh2RVM5WGE5UTY3TkFYUmQ0czNoTjUyY2ozeUd4TlpvdkM5VjdfTi1VMFZualZ3Q3lBZlZfSWo1Z3V4bzB0NWEwZnI5b0JsMy1CSkR4bmxzQ2JTY1h3SkVyZ0tiZ3RYY2VEVFhNNmJLUlVtTlJDWERZYWRabW1YeDl4bDlSZ19LRWJQSVlucHFnTm5yRnlfZmlaWQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "7ee4a81e3fbd2f9e77d7ef28e0c6df7713fb27d5",
+   "title": "Radar – No-signup European financial file converters, 300 REST/MCP APIs and x402",
+   "authors": [
+    "martinpetrov102"
+   ],
+   "venue": "Hacker News · radarbg.com",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://radarbg.com/",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "x402"
+   ],
+   "source": "hacker_news"
+  },
+  {
+   "id": "d1923d4383a34fcb4f707fa5c2d40d005d92c628",
+   "title": "New Agentic Commerce Commons to Establish Open Standards for Agent-Based Shopping",
+   "authors": [],
+   "venue": "The Joplin Globe",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOamdkSTZJWmRNM3hVcVNmbUt3aVNqUVZHUWhDSGhQX2dmaEp0VnBuTC1GbW80b2I5LVNHRFZGT2oxd3RTZUdjRzlSNW81MHdaa3lyUmM3NG1TbjY2SjRmbk1taGJKLWl6cGFadGVzRjFSQnRtZkx6elo0OGRXdmVGRGtJcGZidk5SSUdPb05VY1UtdDQ3QUlVOTVUSXZXdlRieko1NU9GYjgwT2lhRC04SURJVGoxREw2Ym4tdGFvLVdsMG0xcjR2eE14clk0T3VPYS0xRW1qemhmdW52cUdrc2lzOHVodWdvajQyeXZoSzFHU1Uwc1J2djVZMHF3VUJzNm5fb2M4eE9qdjgwTU9aazdn?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "02a937d9a2fc311263ed68a16f5a16e4446507a6",
+   "title": "Design Engineering Night: Agentic Commerce",
+   "authors": [],
+   "venue": "Superpower Daily",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUJROGstNWdicHppVl9oY09DbzZRMUFLX2hLSFVmNUpZc1h4dElJbGU5dnp6Qy1KVDRLbjlpbTFXZnFKc0oxdU5rczBDbUpIM05rSExJME5DZGxIR1RYMktjQ2J0bDR6NFVEeXpWVWs0VkFOSGdJckQyQm5sYklMc1R4ckRvRUYxX3V6WDl1MXNkdm0tWUIzajN4VlhjZXdfQU12ODVwVVp5ZFlyREVvYlh6dw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "e86abc7bea2920014c7098f4a81eebe781e1ebdc",
+   "title": "Brands expand agentic commerce hiring as AI shopping gains ground",
+   "authors": [],
+   "venue": "Traders Union",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTjFJYzkxVFViX1lGcFFZa0gxeHpmcEdfTmZUZzYtQXFjYWRfMkt1UlhWVmVPMjBTR1FVNGU3RFdVUVlTVHZZZnZkdlhLSDYwVnlBaDNvQXZLd3NwajlfT2EzODNXWmU1OWhVWGxLRnZnTGFRSFZTTmN5OWpNX3prb1g1cHVQeTNmUmYyOFhINENFWVdscjAtRmY4T2trU1U0TFU2Rg?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "698c40df7194bd75cb29f17a2d9e112d6967d318",
+   "title": "Arla, Keurig Dr Pepper, Mondelēz and Ulta Beauty Create Agentic Commerce Roles",
+   "authors": [],
+   "venue": "Wisevoter",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ2FFdHRIOS1sN2YtT1pSOEZUUmVWLWk5a1EwLUFmZVR6SkwxZF9zeFhvdkhJdWZJZi1ZaUpjZVFZNE8yVThqemZoSktHanRhb05CaXBGY1hDRHlQNjNsWlBKOXJPWnpWSzhUaldwWklxSVAwUUQzbXBHb0N3T1Y4LQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "34469b0bd023366d235d7fbca5bd8b46fd4eab71",
+   "title": "ACI Worldwide launches agentic commerce suite for merchants",
+   "authors": [],
+   "venue": "The Paypers",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFV0TEZlTGZLZEtib2ktTXUyYl96dGhEbFNadERodHNpNUxBZ0ZTYmtQNmZuTFh6R0VoTmtVSERuRmFHSjFLdldxOGxzNE53Yml5REZkUHlONUxKcWl3dnpHOUF1STFDV1U4QXI4aXVzTjhqRHFaMnE2OUZhbURnSmVCQ0w2NFZ6RGV0OGpPQk1iMW9KUUdaSHE1a3Q?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "0d8690ee5a8c6163e2a5d93fd46df0101f666790",
+   "title": "ACI Worldwide launches agentic commerce suite for AI purchases",
+   "authors": [],
+   "venue": "Investing.com",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUkVpc1phRTgzemFjR2VyeXRqU2liajYtY3RNTW01Tk10UXVUUV9CYWhTZ29fN0JmclVudnBiX1RrRHAtM1doRW11bTgtWTdiYW0tSjQ4WnRMckZOdXFwbzJEOVNzUi13RmtIdG45NVFtaW1Ybjh5Szl3V0Vpa21hTXpoaldJS2xScWEzNHpmenB0Ym16Q19uV2xMYzVIS0MxU1RISGZnSUFpREhKVjBoRlUySllCVHlGTDJr?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "8eaf65c384725bba21a8595d996e29b191816eae",
+   "title": "ACI Worldwide Launches ACI Agentic Commerce to Help Merchants Capture the AI Shopping Opportunity",
+   "authors": [],
+   "venue": "Business Wire",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbGZKeHdoUFMtU3licmhFbHlZelUwNFN0dXZ3dGFtem45QlRteFJTVERjTHBPSVk1RFViYkd5QTJMRXRtLXE1NG1RU3VpSDdSa21EZ000WEFQczc3VWtpYndhdXUxdkZ0cXoyMnlpcF8yaHYwMHpaR3JBV0tBMVFObzgxRTVFNVJSQ05ReS1PckZJTkhxU0xpVEh5X0F1LW1qWkVRV1AxcHFaYzF3OTYwUWZfM2czemFBYV8xMHhIRTlPcGtnaXAzdUlfUlR0ejNfMUdxY1JJVG9IOFJrSGZuY1NEV3o0UEg0OWc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "ec7c13adc7a0e594c300afb6093f107875ceb0a0",
+   "title": "ACI Worldwide Introduces ACI Agentic Commerce for AI-Initiated Transactions",
+   "authors": [],
+   "venue": "Wisevoter",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdndSN1BQamlkaE05amtheV9uZ3NYNTc4VldVNVh5Y3hRT1R3eVIwMU43QzYtalVnR3JpTU9GOGhRMUhybzkxUFJIa2tuTHJrZEJyaF9IN1BXM1hjTkNpWDczaFFQTGE1RklkVXhSeGxkTEtUQjdaUWFiNDBkWWtkeFVhcEw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "179d449829eb390315090f0b614175876d96a3ca",
+   "title": "ACI Joins the Growing List of Processors Offering Agentic Commerce",
+   "authors": [],
+   "venue": "Digital Transactions",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeDRmNTAtWG1KQ2UwUTJGYmlDNGZxd0dWaWswUXA5Q1VEOWJGSUQ0UlFWbjEwRDVyMXBRSXRFc1VtcHZKc1I1Y1Vza1dFN3BzN0FOZTBHV2hXSEgtN3NTa19SZTE2c05GTm1WOV9Fbm81NEY1MkZzaGVHck5lXzhRTlB6cU1Mamd0S2tyaUM3eHFXaFdOLVNyb01TWlpjUjlEWUFYdWR3?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "a58dbf98df6a99f94169f2b0d0c6b147462e9b34",
+   "title": "Stripe Link Agent Payments: $0.01 Claim vs Stripe Docs",
+   "authors": [],
+   "venue": "explainx.ai",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORGlMYzVWdl8tNUVSVnNUeEJ5WHRVaDZldlc4Z2plZWphdHg2MkhNNkt1ejZXNW5Ta1hxQ1d3N2ZwYnFKaWdMMXBIajJhWE1tZnFWaWdESlEzeUdPdjktSmxTb3dHX0IwUGdwNUtDbjNLMFllcVF4eDZXQXlVX1ppZldfVF9qSXZseWRnVEhSaVJVdkV3dUxuV3FGUUllSVZ4dkRSUEdqelNOQThh?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "3572056b8978b260a1d38312227e4fbd3e2502b2",
+   "title": "Starling Bank makes agentic payments live in app",
+   "authors": [],
+   "venue": "The Paypers",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1JQODQyaGJBdWxCWmlGVDh2NGJoODlVLVJQRllhZjV6MVEzT00xLWp3Q1JQNzhpR2NFMHRNVDVfX2xGRk9FLWsyT1pGOVBMTUNCdmpYWk9MV0RBX2VHNTN1T2Y0X3VDOXIzUk8tRVNDSHplME9PMmxhcWtZekhCbzVxZjc1dmJmN1kySm05d2doaUN5aWJybWdB?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "e11b3920090dea69c61fe3569048ffec54310f3d",
+   "title": "Starling Bank Makes Agentic Payments Available in Its App, Letting Starling Assistant Send Money by Voice",
+   "authors": [],
+   "venue": "Wisevoter",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzdJY2RYUGFraFF0Q094ek5GQU02OEswa3JFOHl3cTd4ZEJVWFpNRDlQeEV3SVZHVmpvSkJzdVViNjhnckgxREJWY3NCcE5KaGVHRl9FbnZnVGJrd2Vfd18xa01VZUhfYUhUQTVCY2k3aVVmSUNieTZNRTNCSFZxZXVR?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "c7aef061c9f691ffb1737fca1966092ddcdb6a13",
+   "title": "AllUnity launches agentic payments with its MiCAR e-money tokens",
+   "authors": [],
+   "venue": "The Paypers",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWURwT3RjeGN0YUMwTDNBWkJGRkdrR3ZBQk9ZU2lydkZtek0zZC1aWl9qYjJuQnl2b3BwWk1SNUswRFRjdk9zdHRfejNqZm5IOXlzUFEtTHhrM2d0N1NVUjVRampQNnZDR1VQZWFGd3hmMWpMRElMNXlOOFF5akdtQ2tRRWFud1dPcFptX3hQSnMtUDZ4ak1HWFdDNA?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "912befeea141756a9eb1f62b539184eb5ef2f3d2",
+   "title": "AllUnity Launches Agentic Payments Settled in Its MiCAR-Compliant E-Money Tokens",
+   "authors": [],
+   "venue": "Wisevoter",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkpmeVhTZ1drRnBLQnpBZjd3TTlmTk9uT1k1OFRrTG81X2RVaHgzbTlGNnlKOGllMHhLNEtIcVk4RWVtRVgzUEx3a2VLTXpkMmx5WkpLYloyTFN0SDB3bE50UTRvMkIzZVdkLU5PbGFObElJc2UwVDdZTUIzcWVlVThMTQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "08a252f6df01774436a460faece5d25d9ddb8b33",
+   "title": "Privacy Act of 1974; System of Records",
+   "authors": [
+    "National Credit Union Administration"
+   ],
+   "venue": "Federal Register · National Credit Union Administration",
+   "tier": "regulatory",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24947/privacy-act-of-1974-system-of-records",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24947.pdf",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Pursuant to the Privacy Act of 1974, as amended, the National Credit Union Administration (NCUA) proposes to create a Privacy Act system of records, NCUA-30, Prospective Permitted Payment Stablecoin Issuer (PPSI) Officials System. The Prospective PPSI Officials System will maintain information collected for the purpose of fulfilling NCUA's obligations under the \"Guiding and Establishing National Innovation for U.S. Stablecoins Act\" (GENIUS Act). Specifically, the Prospective PPSI Officials System will maintain information collected by the NCUA in evaluating the competence, experience, and integrity of the officers, directors, and principal shareholders of prospective and licensed PPSIs and, as needed, their parent company federally insured credit unions (FICUs).",
+   "score": 4.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "federal_register"
+  },
+  {
+   "id": "48f04f10ff3e1908af0c1d8ce5735ee62153847b",
+   "title": "Stablecoins face 2027 growth test as Wall Street, corporate treasury and AI payments expand use cases",
+   "authors": [],
+   "venue": "Traders Union",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOakhPZVQ5cERhRnJmMEt0bFQtM0Y2MDJqa2xTejVLcDh0cTNtRVlweUU2UUdIVTdCYVNxNkhlVlJGTnJMR2lSOHZwZ0g3eE1uTTlBYlVOd2RjaWU0VExoRWRGSlBJUDdYUEVsS0s3V2VVNUlpMUNjdkJaemhxdzJXU0F6emtVNTVaLUhmZFlNVXNWb0dEUTVrZzBtRjdHdkRU?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "5781a75ceb9a20db6414468c94974031b61d7f48",
+   "title": "Stablecoin trends for 2027: How Circle, Visa, Google see the future of digital payments",
+   "authors": [],
+   "venue": "CoinDesk",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd08yYW1DYXctTUNsRWlkeTV2c3ZveWdUMkp6R0VCa191NnlCcHBibmtmVHU1N2h2WE5Cdko4YzVJaWU0UzBnb2NpNW9zNV95Uk4wRW94eWxvTzdRLS14TGRSQ29helpQVkVWTElSNEptZGxQVWRzeDUyS182OGl5SE5fNEFRcTdvSm15MlN1cjVDWjc1NVJpQjl4T3ktZFNlRmVpdjIzSnREVDlYQnRGNUVGS1hyQktkZzlmeXlFU1c2WnIxZjd2RlZsNk9lU1M3VlBr?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "b78638e3b2f7ef9660aa3b9e409719d6ac8422e4",
+   "title": "Stablecoin supply flat as payment volumes rise, raising questions over role shift",
+   "authors": [],
+   "venue": "디지털투데이",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0NQNTdjcEpoZXU1OUNUX2NUMWM2NkNtWGJrbDZsNUFNbzJxMFdDYTdmUkRiZXdJa2h5TGZvNFZ1VzB2NVM1Wk5jeVplUmYwY3FDbk5QcFFBdXdvQ3d4b0VfMnZMWHpLZ0lIMVR6ZzhELWh2LXFseVZzWUJOVUw4TjA4ejJlbWJoeU5tSWxWSzE2ZlR6bG93YmZkR2V1WkU2RDFV?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "927a554b6664d24b36b074353a47ef861be43188",
+   "title": "Stablecoin payments are decoupling from crypto market downturns, HIFI CEO says",
+   "authors": [],
+   "venue": "Crypto Briefing",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Qa1BsSE9hdWU5MkVKVUEwbGtrQ0lRUnJJQXRHRjZLcEdUX3pGLS1rcmdYcHJ6M2tVQUROZGs4N09Yb09YQzVFN2pwdHlraDRPLVRpRlI3bE9ad3hiWVhpcl9xWFVVdmFJYnFlaW1IZzdWZw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "d6775e2a1010005b0bda9bbcb7f003b1b14a0cec",
+   "title": "A Noticed Conflict Is Not a Reported One: What Epistemic-Humility Scores for Language-Model Agents Certify, Why the Accuracy-Humility Trade-off Is Read Off the Errors Alone, and the Paired Disclosure Test That Would Separate Humility From Hedging",
+   "authors": [
+    "Pranay M. Mahendrakar"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-10",
+   "url": "https://doi.org/10.5281/zenodo.24989264",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research A tool-using language-model agent that meets evidence contradicting what it believes can revise its answer, tell its user that the question is unsettled, or carry on as if nothing happened. An October 2026 study scores agents on this behaviour and reports that the most accurate agent configurations are the least likely to tell the user about unresolved uncertainty, that conflicts are noticed early in a trajectory and then dropped, and that a one-paragraph humility prompt raises disclosure while lowering accuracy. In this analysis the author reviews and synthesises published results to show that the first finding is real but older than agents, and that the second and third are under-identified as measured. Single-turn studies from 2022 to 2025 already separate detecting a conflict from presenting both of its answers: one reports conflict-detection F1 of 0.78 alongside a 47 percent rate of producing both answers correctly under the same prompting. The study's disclosure score, however, is computed only over wrong answers and carries no false-alarm term. Under that definition an agent that gets better at resolving the conflicts it notices will show a lower disclosure rate with no change in how it discloses, provided it discloses more often on conflicts it noticed than on ones it did not, and the reported accuracy-disclosure association is fitted across agent-dataset cells, some resting on two to six wrong answers. Disclosure is tied more closely to agent identity than to accuracy: one configuration stays at or below 3.3 percent across conflict accuracies from 3 to 51 percent. The paper separates detection, resolution and disclosure, consolidates 40 published measurements in a table and a figure, and gives a paired disclosure audit, most of whose steps can be run on the study's released trajectories, that would tell humility from indiscriminate hedging.",
+   "score": 3.5,
+   "matched": [
+    "agent identity"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "ad6ee09b045a19d2cf0443fc354ee5da87811fe7",
+   "title": "Cloudflare Stablecoin Wallets Settle Via X402 For AI Agent Payments",
+   "authors": [],
+   "venue": "OneBullEx",
+   "tier": "news",
+   "published": "2026-12-08",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVpqLUhUWTJ6NHM5MjVZbkpyT3hmaXpkZ19XYVFPZFRFbkZiUC1uSHlzVGlSVVZoWmdaUWlxWDI2UUt0QWtYQ09qY0FDV2lPMkpiWjVqUG1nd2lwWExmT1FhY0kyall1OUVZdHNvdHJjSUx5UURpLU84dTFJSlBVMkVYeHl2YmF1Uk8xcno1TmMtQ2dsRHgyODdRR25RQlB4MGlQRnotUHFRZnM?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 13.5,
+   "matched": [
+    "agent payments",
+    "x402",
+    "stablecoin",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "eb126a18941713d95e4ab625c8e88fc6ba02b632",
+   "title": "Business Impact Governance Framework (BIGF) — Version 2.7: Deterministic Runtime Containment & Hardware-Anchored Assurance Under DDIL & Agentic Commerce Conditions",
+   "authors": [
+    "Erkki Laine"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-08",
+   "retrieved": "2026-12-10",
+   "url": "https://doi.org/10.5281/zenodo.24921859",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Business Impact Governance Framework (BIGF) — Version 2.7 extends the deterministic pre-execution runtime containment gate of BIGF v2.6 (GateDecision = f(B, S, T, TTL_eff, F) → 200_ALLOW | 200_FALLBACK_BOUNDED | 403_HALT) to DDIL (Denied, Degraded, Intermittent, or Limited), contested edge, critical infrastructure, and multi-agent commerce/payment environments. Where static RBAC, sandboxing, prompt-level guardrails, and post-hoc audit logs fail against irreversible on-chain/payment execution and cross-session context manipulation, BIGF v2.7 enforces deterministic, out-of-band invariants prior to boundary crossing: Thermal-Compensated Drift & Hardware Clock Assurance (§3.1): Bounds effective execution lifetime (TTL_eff) against nonlinear oscillator drift (Δ_drift(T_max)), mandatory worst-case MEMS pessimism fallback (T_max = null), and Business Impact Assessment anchor staleness (TTL_BIA) anchored to the PDP's monotonic hardware clock. Boot-Epoch Quarantine & WAL Fail-Silent Persistence (§3.2–§3.3): Enforces persistent monotonic boot_epoch reset ceilings (> 3 resets / 600s → QUARANTINE), pdp_incarnation_id quorum binding, and deterministic FAIL_SILENT lockout at ≥ 90% WAL storage saturation. 2-of-3 Hardware & Topology Attestation — EII(S) & Compiled Hard Invariants (§3.4–§3.5): Prohibits self-asserted lineage via 2-of-3 out-of-band proofs (TPM hw_id, vendor certificate chain, neighbor topology witness) and isolates immutable red lines inside secure-boot policy bundles (data.f_hard_invariants). Pre-Signature Mandate Constraint Enforcement & Vault Isolation (§3.6): Closes pre-signature reasoning gaps identified in AP2/A2A/MCP workflows (Debi et al., arXiv:2601.22569v2), mitigating indirect merchant metadata overrides (Branded Whisper) and cross-principal credential queries (Vault Whisper). Operational Continuity, Reconciliation, Offline Quotas, Provenance Tainting & Global Kill-Switch (§3.7–§3.11): Introduces parent-bound set-theoretic bounded fallback envelopes (200_FALLBACK_BOUNDED), mandatory partition-heal CDR sync-before-resume, partitioned per-node offline impact budgets (Anti-Salami Offline), array-wide A2A/MCP and cross-session shared memory provenance tainting (Patlan et al., arXiv:2503.16248v1), and NVRAM-persisted monotonic policy revocation epochs (min_required_policy_epoch) for irreversible execution environments (Marino & Juels, arXiv:2507.08249v2). Package Contents bigf_v2_7_specification.md — Normative architectural specification (Sections 1–6) and empirical threat validation references. bigf_v2_7_appendix_a.md — Red-team hardened OPA/Rego v1 reference policy gate (bigf_v2_7_gate.rego) and cumulative 36-vector JSON conformance suite (tv_2_6_2_7_conformance.json: 18 baseline v2.6 vectors + 18 hardened v2.7 vectors). bigf_v2_7_appendix_b.md — Informative architectural changelog (v2.6 → v2.7) summarizing all eleven hardened additions and 100% policy-semantic backward compatibility. Licensing & Commercial Inquiries This specification and its reference artifacts are licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). For commercial licensing, enterprise deployment rights, or institutional governance inquiries, please contact the author directly via ORCID (0009-0007-4605-2737) or official BIGF channels (https://bigf-spec.org).",
+   "score": 10.0,
+   "matched": [
+    "agentic commerce",
+    "AP2",
+    "payments"
+   ],
+   "source": "openalex"
+  },
   {
    "id": "f11ec7dda5654bdd119b65e8b73132f961dab58d",
    "title": "Agentic Commerce Protocols: ACP, UCP, AP2, TAP Compared",
@@ -94,53 +908,6 @@
     "stablecoin"
    ],
    "source": "google_news"
-  },
-  {
-   "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
-   "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
-   "authors": [
-    "Sarkawt Ali Ahmed Al-Dawoodii",
-    "Veronika Svatošová"
-   ],
-   "venue": "Journal of Business Sectors",
-   "tier": "peer_reviewed",
-   "published": "2026-12-08",
-   "retrieved": "2026-11-20",
-   "url": "https://doi.org/10.62222/krva3141",
-   "pdf_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_df3f9250b1544c17b28297665d9182b0.pdf",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "Research background: Artificial intelligence is shifting online shopping from recommendation-based assistance towards delegated search, comparison, configuration, and, in emerging cases, transaction execution. For SMEs, this transition may expand market access while simultaneously creating new forms of algorithmic gatekeeping and platform dependence. Purpose of the article: This integrative review develops a theory-informed explanation of how agentic commerce may affect SME competitiveness. Competitiveness is conceptualised as the joint ability to capture agent-mediated demand while preserving strategic option value, customer access, and bargaining autonomy over time. Methods: Seventeen documented OpenAlex title-and-abstract queries were used to identify English-language journal articles published between 2015 and July 2026. Following deduplication and eligibility screening, 117 Scopus- and/or Web of Science-indexed articles were reviewed in full, comprising 82 consumer-agent studies and 35 SME-platform studies. A concept-centric synthesis was conducted using dynamic capabilities and resource dependence as the principal theoretical lenses. The review does not claim exhaustive coverage or pooled causal effects, as the discovery process relied on a single source and only one record was identified through direct merchant-bridge queries. Claims were therefore calibrated according to evidential directness, convergence across research designs, and proximity to the outcome of interest. Findings & Value added: The synthesis identifies five core themes: assistance-to-delegation, machine legibility, trust transfer, empowerment–dependence, and offering/governance contingency. The proposed framework distinguishes foundational capabilities—product-data legibility, interface and transaction readiness, and verifiable trust evidence—from higher-order sensing, seizing, and reconfiguring capabilities. These mechanisms operate through eligibility and visibility, trust transfer, delegation depth, and dependency exposure. The evidence is moderate for consumer trust mechanisms and established forms of platform dependence, but remains limited for execution-capable agents, direct SME outcomes, and comparative boundary effects. Six propositions are developed to provide a testable rather than validated causal framework. The findings are relevant to SME managers, platform and AI-agent designers, policymakers, and researchers seeking to understand how firms can capture agent-mediated demand without surrendering strategic option value.",
-   "score": 8.0,
-   "matched": [
-    "agentic commerce",
-    "AI agent"
-   ],
-   "source": "openalex"
-  },
-  {
-   "id": "56f1419b2a573578341d3a152a6d3f7332c4c34f",
-   "title": "Multi-Agent Orchestration for Agentic Commerce: Coordinating Shopping, Payment, Rewards, and Fraud Agents in Real-Time Financial Transactions",
-   "authors": [
-    "Muralidharan Lakshmanan"
-   ],
-   "venue": "Journal of Electrical and Electronics Research",
-   "tier": "peer_reviewed",
-   "published": "2026-12-08",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.64820/aepjeer.32.21.26.122026",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": true,
-   "abstract": "Agentic commerce is shifting the process of digital commerce buying away from a set of stand-alone recommenders and towards orchestrated autonomous services that can identify items, approve payment, earn rewards and manage transaction risk all in one real-time interaction. This study suggests a multi-agent orchestration system where shopping, payment, rewards and fraud agents are linked together via a central coordinator and their functional boundaries are kept clear. The study created a synthetic data set of 127 transaction cases with varying customer use cases, merchant contexts, paymentterms, reward opportunities and fraud review signals for the evaluation. The dataset has been designed for experimentation and re-experimentation and does not include any personal information from other sources. Data preparation of transaction records, coordination of scenario execution and organization of experimental outputs and result graphs were done using Python, pandas were used for structured data handling and Matplotlib for the result graphs. The decision flow continuity, reliability of authorization, alignment of incentives, fraud control, consistency of response and readiness of audit are the key assessment points. Results show that by having a coordinated agent that takes care of managing the order of messages, the shared context, the policy checks and exception handling, it is more effective than letting independent services operate without being aware of each other across transactions. The architecture is suitable for financial commerce platforms that need quick decisions and secure automated responses, improved accountability, and customer experience throughout the entire purchasing process.",
-   "score": 7.5,
-   "matched": [
-    "agentic commerce",
-    "payments"
-   ],
-   "source": "openalex"
   },
   {
    "id": "758275a2d09950c1786867c325ed6535a97e128a",
@@ -381,14 +1148,14 @@
    "source": "google_news"
   },
   {
-   "id": "2e54c53d985657978c6853c459c21d298e81154a",
+   "id": "40a479e8db971158555806d1bbb9619822a5958e",
    "title": "Silver Scott Mines Completes Acquisition Of COSIMO Agentic Commerce IP",
    "authors": [],
-   "venue": "Bluefield Daily Telegraph",
+   "venue": "Bay to Bay News",
    "tier": "news",
    "published": "2026-12-08",
    "retrieved": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd2hPa1BUa3VxX3VqZGhJY0owYlZkUVl2b18tNGRoMlhjTjkwdGh3dUhtU0doR01RTGw4dklMUUQwTkl4WUp6LWNQQlhwdG45NWlkdTVLOS1CbW1IaC1ISmtGVVdCcHRnWWx2bUdzUndtYXd4b3lOQk56c2RTOGlLMDBBOF9JSml1Rk01dWxJSEFGQktHTUlTM3BESzllMzA1M3B4S0tZQXJoUW95aDM0S2pTYXpqOUg4TmdKWWVPZ29BRDZlMzlBM2tEUmNMZXVMV1RON2tSdk9vUFZOMlpZYVZCU1FfbzJm?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbDJyZkE0cVFrVmhRaENlNkJGQkZZNlFpOW9OaVlMOHBtYWs5bXpRSlFRbXBCVFZwelZ6T2lWRi1yeHlHQ1E3c0pFVFBSM0ppYzVDekJPa2NrQ2ZxVmZkRENSQ0ZrOW9VR0VqTmhXNjVBU3pHb3FHSzNlT1dRMTJwS2cwR2VwLTVwWmk2LUJQbkFiU3hOVWJvOGg4WGRmTTQ0Mk40Zk9aSGt2c0ZFSXhJ?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -483,14 +1250,34 @@
    "source": "google_news"
   },
   {
-   "id": "c021994e7cd392a078cb9cc395e6f780cfc59f00",
+   "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
+   "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
+   "authors": [],
+   "venue": "WWD",
+   "tier": "news",
+   "published": "2026-12-08",
+   "retrieved": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "a36135b5dbf4a4d2ccf7de1334ac30e29bea4ef4",
    "title": "Can Target Gain Early Ground in the Rise of Agentic Commerce?",
    "authors": [],
-   "venue": "TradingView",
+   "venue": "Yahoo Finance",
    "tier": "news",
    "published": "2026-12-08",
    "retrieved": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXd1ZG5KeEtVWEdiU2tpMFhhRXlta3h3dnMxZDQ3anNsakdXZFB4Y3hOaTlTUXpmVlU0X0N0NlJfaHRtcjRXMTFwMDF6eUczRldfbmtmOFNBNDhYT0J5S3VnYnVUN0V3OUY5eGNES3dRS3pBVFBsbDVqUm9OQklrdnQwMUcyRWxrZXc1MFVvRDh4SkJMR1RYUWRoTmV6THBHajhsaTRuM1ZNNV9SUHlQc3VyVTVVRkU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUEdVdG5GUFY1ZG5JdXVXR0V4MG9nYThfWWppWDBwZlN0S19KZDFVMXBGZXAyaDVhOFpaVGJWbDdnckRNVTFDeFQ5NW1wd2xmU24ydVFVRkpDWWVyeTRBdE8yQWx6aXI0anRnZlJVZWttSXMtNThRWE84S0l6R3c3NWhjQk9ZSXc1dzJRblE4dVZkTlF2c3ViSQ?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -506,7 +1293,7 @@
    "id": "180c00511a0415c280cbdf5b007be065be6cf4a6",
    "title": "Agentic commerce – the double-edged sword of AI in banking",
    "authors": [],
-   "venue": "diginomica",
+   "venue": "Diginomica",
    "tier": "news",
    "published": "2026-12-08",
    "retrieved": "2026-12-08",
@@ -559,6 +1346,27 @@
    "score": 6.0,
    "matched": [
     "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "5ca81e530ed2e3456fc3dc10eaf51887dfed642a",
+   "title": "What Are Agentic Payments and Are They the New Payment Revolution in 2027?",
+   "authors": [],
+   "venue": "Nasscom",
+   "tier": "news",
+   "published": "2026-12-08",
+   "retrieved": "2026-11-20",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejFjSEU5NWg4UzRreHRXUkRvemVWVy02Vi12bkF3YTVBSTdJVUx1aXdkTzk3VXRjQTd0YmJuUWtwU1Y2RUNwQWxrNHJUR3dRODhNSzV6UXJLTmJrUEFfRkptXzZDR2tSWEZ5MW1vZUhWVmpmWm5IOEpCVmpaLWxUeGI1enk4Vk5yemJ3aHJENm44dlJXcWRJR1FzckRtcEFMVjd1Z1JmbkVEdktYVTE0?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
    ],
    "source": "google_news"
   },
@@ -617,6 +1425,69 @@
    "published": "2026-12-08",
    "retrieved": "2026-12-08",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlBOcHNUWGtoc3BPRi1TTkd0SzVFd3MtVlphampmSDlZNEFDZDJnRTg1cUFnVkFiNHhzMFdSN052alJFT1pUd29VYzdLRV9aZmYxLVpOeUNDWmMwclBqemdOcDFGbTNKcnBUX1VHMDBtbTR2Y3hsUVNnY2l0QzRaZTE3Z1hVSjFzNzRCbklRR1g1amE4bDNEcVIzRHYzRVVsS0ZvcmRB?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "00e28b7932ac8f8a53681a27a721830e7ee89372",
+   "title": "GoCardless Brings Agentic Payments to UK Household Bills in Partnership With AI Startup helloBill",
+   "authors": [],
+   "venue": "Financial IT",
+   "tier": "news",
+   "published": "2026-12-08",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYzBLcmdCWnYtbElaZXpZc0Q2N08yNnkzb2pJQWtiZ2g2bGVqYk0yUlNrRHcxaU50Y05CVWpETGdYXzdKcFp3MFhCLURtb081N21OZTdMckd0dGdMMno1bGZsRmxxQ0hwNnplc1VUSW1rVzdYWHNEdWs5bnJiVnJPZ1lmcFRvdEgyVGRybkxJV1V1QUdaaFB0OFZxVmJiYjlMZVRuYlNGQWtXNVhaOXl6blZ6WXBsVkk5NVNSRF9n?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "4d85e5072b04e231518814a9b16df6b4c9a0de2e",
+   "title": "Chainalysis Acquires AI Startup Gen Labs to Monitor Agentic Payments",
+   "authors": [],
+   "venue": "PaymentsJournal",
+   "tier": "news",
+   "published": "2026-12-08",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdWFGaXBZWGVFOXgxODB3MW9neTlPY3ZJNFgtd29MaE9uTFE3VlZqenFnZ1puZjRTSEwySWUzVVFEeDJXaGYtcGdod1VwaVZHNUV6U0pId3ZxMVVJVzhrX1hsN2hTQ1M1cGtieW5aN3J1em9jVlVaTThMTVE5X0ZRWHQxUWIzaGZZSGhtaVRzT2xGYlJhenRfV2V1REpYVFFlZGg00gGoAUFVX3lxTFAwUWxGZ05oOFdRaW9FX1dSamNkc05CejNIN3kyTG01NGVGLUF2Sm5GWURUbDNZZ3VoWV9CUkJsQlRpTEdNMkVBQVRlS181aXFiRVdmSE14Mkd1eVprX0xkT1NUYmo5UjZJUFU5SThPaWNTbzZOMmZZQ2Q1T2wzSkVfeXo5WlVta0dWQkZqTURKQlBhbEpsNzVob3JwM184RFRZVmNkeUF3YQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "563cf94cad3243dc1a16ea7f8d64a363d2b1c4dc",
+   "title": "Apify's Jan Čurn: 100,000 Tools, $80 Million ARR — and Almost No Agentic Payments",
+   "authors": [],
+   "venue": "BigGo Finance",
+   "tier": "news",
+   "published": "2026-12-08",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PVUFrOF9QYXBkZmNzQlNteU9ZSGVfX1VocHVKanpOQzNaZEpUdkpmWnZKQzI0dDVIbWlVZC1MOHFCVEIyTU5ZUUNZSXdfazNrWXJLamRORy1CeHM?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -693,49 +1564,25 @@
    "source": "google_news"
   },
   {
-   "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
-   "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
+   "id": "030d69b60727fe97a92a57534622ec8cc882154f",
+   "title": "THE ROLE OF INTERNATIONAL MONETARY RELATIONS IN ENSURING GLOBAL ECONOMIC STABILITY THROUGH INSTITUTIONAL, FINANCIAL AND TECHNOLOGICAL MECHANISMS",
    "authors": [
-    "Kranthi Kumar Gunda",
-    "Geetha Arjunan"
+    "Tetiana Buchynska"
    ],
-   "venue": "International journal of intelligent engineering and systems",
+   "venue": "Економіка розвитку систем",
    "tier": "peer_reviewed",
    "published": "2026-12-08",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.22266/ijies2026.1231.65",
-   "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "Distributed Artificial Intelligence (AI) systems face challenges in agent identity verification, context integrity, traceability, and scalable blockchain anchoring without a continuously trusted central authority. This paper proposes PoCA-Mithril, a blockchain framework for verifiable agent communication. Proof-of-Context Attestation (PoCA) signs agent identity, context, timestamp, and safety metadata. A Mithril-Inspired Relay (MR) batches proofs via Merkle trees and a SHA-256 signature digest before Solidity smart-contract anchoring. Prototype (Python, Web3.py, decentralized identifiers, Ganache, web interface) averaged 1.2555, 1.9402, and 3.5815 ms for Elliptic Curve Digital Signature Algorithm (ECDSA) keypair generation, PoCA generation, and verification. Relay aggregation stays below 0.04 ms; five-proof batching cuts transactions 80%. It authenticates identity and context metadata, not complete response-content integrity. Persistent request-ID storage with database-enforced uniqueness rejects duplicates; restart and shared-database tests confirmed persistence. Five-process concurrency yielded one accepted claim, four duplicate rejections; multi-server verification remains unevaluated. An AgentDID-inspired baseline and 10,000-operation workloads characterize the local prototype, not distributed-blockchain performance. Response-content binding, model artifact, and runtime-execution verification remain future work.",
-   "score": 5.0,
-   "matched": [
-    "agent identity",
-    "AI agent"
-   ],
-   "source": "openalex"
-  },
-  {
-   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
-   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
-   "authors": [
-    "Mohammad Mahdi Khosravi",
-    "Mohammad Hossein Soheili"
-   ],
-   "venue": "Legal Studies in Digital Age",
-   "tier": "peer_reviewed",
-   "published": "2026-12-08",
-   "retrieved": "2026-11-29",
-   "url": "https://doi.org/10.61838/kman.lsda.509",
-   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "retrieved": "2026-12-10",
+   "url": "https://doi.org/10.32782/2707-8019/2026-2-5",
+   "pdf_url": "https://esd-journal.sumy.ua/index.php/journal/article/download/143/135",
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
-   "score": 4.0,
+   "abstract": "The article examines the role of international monetary relations in ensuring global economic stability amid geopolitical uncertainty, financial interdependence and technological change. The purpose of the study is to identify the channels through which international monetary developments affect global stability and the factors determining the resilience of the international monetary system. The research employs systemic, comparative, analytical and statistical methods. It identifies the main channels of external shock transmission through exchange rate fluctuations, capital movements, changes in the monetary policies of major central banks and confidence in financial institutions. The role of the International Monetary Fund, the Bank for International Settlements and central banks in risk monitoring and maintaining financial resilience is examined. The study analyses the impact of geopolitical fragmentation, inflation, public debt, non-bank financial intermediation and the diversification of international reserves. It also explores the opportunities and risks associated with central bank digital currencies, stablecoins and tokenized assets in cross-border payments. The findings indicate that digitalisation can increase the speed and accessibility of financial settlements while simultaneously imposing higher requirements on cybersecurity, payment infrastructure interoperability and regulatory supervision. The study establishes that global economic stability depends on the consistency of monetary and fiscal policies, adequate international reserves, effective macroprudential supervision, resilient payment systems and confidence in international institutions. Key priorities for strengthening the international monetary system are identified, including fiscal sustainability, sound debt management, supervision of non-bank financial institutions, secure cross-border payments and international information exchange. The practical significance of the findings lies in their potential application to assessing the transmission of financial shocks and developing appropriate economic policy measures. Further research should focus on assessing the interrelationships between exchange rate volatility, capital flows, reserve adequacy and financial stability.",
+   "score": 4.5,
    "matched": [
-    "stablecoin"
+    "stablecoin",
+    "payments"
    ],
    "source": "openalex"
   },
@@ -805,6 +1652,28 @@
    "source": "crossref"
   },
   {
+   "id": "388e6e4cf0ecd694249b775314507d4cd2962af3",
+   "title": "The Future of Cryptocurrencies in the Age of Artificial Intelligence and Quantum Computing: Cryptographic Vulnerabilities, Post-Quantum Migration, and Systemic Risk Assessment (2026–2035)",
+   "authors": [
+    "Adam Volný"
+   ],
+   "venue": "Figshare",
+   "tier": "preprint",
+   "published": "2026-12-08",
+   "retrieved": "2026-12-10",
+   "url": "https://doi.org/10.6084/m9.figshare.35249611",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Background and Objectives The rapid advancement of artificial intelligence (AI), quantum computing, and automated cryptanalysis raises fundamental questions about the long-term security and economic sustainability of cryptocurrencies. This interdisciplinary research review examines whether decentralized blockchain networks can modernize their cryptographic foundations before emerging computational capabilities render existing security mechanisms vulnerable. The publication provides a comprehensive assessment of the technological, mathematical, economic, regulatory, and governance challenges facing the cryptocurrency ecosystem as of December 6, 2026, with a strategic outlook for 2027–2035. Methodology The research employs a narrative literature review, comparative technical analysis, historical analysis, qualitative risk assessment, and scenario-based forecasting. It synthesizes evidence from 104 publicly accessible sources, including scientific publications, cryptographic standards, technical specifications, blockchain improvement proposals, corporate research reports, government documents, and financial market analysis. The analytical framework includes:Examination of the mathematical foundations and known vulnerabilities of elliptic curve cryptography (ECC), secp256k1, ECDSA, Schnorr signatures, and cryptographic hash functions. Assessment of AI-assisted cryptanalysis, automated mathematical discovery, and quantum circuit optimization. Comparison of published quantum resource estimates, physical and logical qubit requirements, error correction capabilities, and existing quantum hardware. Evaluation of post-quantum cryptography (PQC) standards, signature sizes, computational overhead, and implementation challenges. Comparative assessment of the post-quantum migration readiness of Bitcoin, Ethereum, Solana, TRON, and BNB Chain, including implications for stablecoins and decentralized finance (DeFi). Historical analysis of cryptographic algorithm deprecation and replacement. Analysis of government migration policies, regulatory developments, and cryptocurrency market dynamics. Development of four conditional future scenarios, a thirteen-factor risk matrix, and early-warning indicators for emerging cryptographic threats. Key Findings The reviewed public evidence does not establish a practical cryptographic break of secp256k1, ECDSA, or Bitcoin's Schnorr signature scheme as of the publication date. However, advances in AI-assisted cryptanalysis and quantum algorithm optimization are reducing the estimated computational resources required for future attacks. Although existing quantum hardware remains substantially below the resource requirements identified in published attack models, the combination of algorithmic improvements and hardware development introduces considerable uncertainty into conventional security timelines. Post-quantum migration presents significant challenges beyond cryptographic algorithm replacement, including network performance, transaction size, backward compatibility, decentralized governance, exposed public keys, dormant digital assets, and the preservation of ownership rights. Conclusions The principal long-term threat to cryptocurrencies is not necessarily the emergence of a single cryptographic breakthrough, but the potentially shrinking interval between the discovery of a critical vulnerability and the ability of decentralized networks to implement effective countermeasures. Cryptographic agility, adaptable signature mechanisms, coordinated protocol migration, and effective governance are identified as essential factors in the long-term resilience of blockchain ecosystems. Rather than predicting a fixed Q-Day or the inevitable collapse of cryptocurrencies, this publication establishes an evidence-based framework for monitoring technological developments, evaluating systemic risks, and assessing migration readiness through 2035. Data Availability, Reproducibility and Ethical Considerations The publication is based on secondary research and publicly available information, with 104 numbered references and source URLs provided in the bibliography. Sources were accessed on December 5–6, 2026. The analysis does not report original cryptographic experiments, human-subject research, or the collection of private personal data. No human-subject ethical approval is applicable to the documented scope of the review. The findings are time-sensitive and subject to revision as new cryptographic research, quantum computing capabilities, and blockchain protocol developments become publicly available. The publication is written in Ukrainian. About the Author The author is also the creator of BioReport, a privacy-first biomarker tracking software designed to help individuals manage and analyze their laboratory test results over time.",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
    "id": "6d14cd86dcc4a87629762c598bb2556ff5356bce",
    "title": "Instant payments and stablecoins: PNC",
    "authors": [],
@@ -847,6 +1716,30 @@
    "source": "google_news"
   },
   {
+   "id": "5f4dc3c1a3ac68a70624c382f1544dc4e506713f",
+   "title": "Cryptocurrency_Research_Paper",
+   "authors": [
+    "Kushal Kanwar",
+    "Jinesh Sharma",
+    "Prashu Sharma"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-08",
+   "retrieved": "2026-12-10",
+   "url": "https://doi.org/10.5281/zenodo.24966637",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "This paper presents a review study of cryptocurrencies, covering how they work, how the market has behaved up to 2026, and where it may go next. It explains the technology behind cryptocurrencies, including blockchain, consensus mechanisms, smart contracts, stablecoins and central bank digital currencies (CBDCs). It then examines four trends: boom-and-bust price cycles, institutional adoption through exchange-traded products, the rise of stablecoins, and the shift of regulation from enforcement to rule-making, as seen in the EU's MiCA and the US GENIUS Act. India is studied as a regional case, where crypto is taxed but not recognized as legal tender. The paper concludes with three future scenarios: gradual integration, prolonged volatility, and restriction with fragmentation. The study is based on academic literature, legal documents and publicly reported market data, and is for academic purposes only. It is not investment advice.",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
    "id": "ca9104fce33893da4e9d39cc4daff37a4e880f8c",
    "title": "Can the Verdict Be Wrong? Verdict Validity in Protocol-Level Security Testing of AI Agents",
    "authors": [
@@ -857,7 +1750,7 @@
    "published": "2026-12-07",
    "retrieved": "2026-12-08",
    "url": "https://doi.org/10.5281/zenodo.24947805",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/24947806/files/verdict_validity_preprint_v1.0_2026-12-07.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -883,7 +1776,7 @@
    "published": "2026-12-07",
    "retrieved": "2026-12-08",
    "url": "https://doi.org/10.5281/zenodo.24938943",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/24938944/files/2026-12-07-eaa-series-parts-1-7-collected.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -971,6 +1864,28 @@
    "published": "2026-12-07",
    "retrieved": "2026-12-08",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmM1dzNSZVpKT2tOWjRUMHRaeUktbXlpSFZrbVQ4N3ptc1hLUjFMVkZDOXlDMExfald1akp5YkVndHVmZ2Vaa19tdlFFZGtHU2VUWGdSYnJNX1ViUE9nY3QxRHZ3UkdVRTEtVlpXVzNwS0F2VEJPLUpuenV6Qlplb2Q1SQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "17f6b4a20fb93b5971ecc81aa013026f86e23969",
+   "title": "OpenAI's Osborne: Crypto Will Power AI Agent Payments",
+   "authors": [],
+   "venue": "MENAFN.com",
+   "tier": "news",
+   "published": "2026-12-07",
+   "retrieved": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNzBOU00yNjB6dmU2X0tzTkdIUzQyeTQwX0tXc0c0MElWa1hqVDYxLUFEREQyeGxNZUdUS0ZFZF9rZUh4Z29hZWxjanctYTRsTWN1d2VNWXBCTHExRml3UHFFU2NlejBTazFPd0x2dkRuWTVHanFhbnFYV0xhOE9vLUMybHladUZY?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -1340,14 +2255,14 @@
    "source": "google_news"
   },
   {
-   "id": "0804958ac649ef9aadfcf9c37325ca981a327437",
+   "id": "f462cb4ee037605d7df2ab2a49a61a736fa9b00a",
    "title": "Cyber Week Was A Wake-Up Call For Agentic Commerce",
    "authors": [],
-   "venue": "Yahoo Finance",
+   "venue": "WWD",
    "tier": "news",
    "published": "2026-12-07",
    "retrieved": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlBrLTRJcTA0ZF9OYklXYzdZaEpISmVlQXNrbzNoSERCR2VnU2xRNklNamZkNll1YXRyMWpzaTRFNGhiSkxlVzExN3Byd0otcjlLU2RYSWRybk0zVzl6b2dwYWxWMEtLRlVvODZkU2lnNnN1ckN1djdUdnFfZkNLV2JlZmczNHdzVXB0dExQMkx1Q25KTlRz?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUlh5VzRKT3AwZUlSY2E5T2dJdE9tQllLT1VQXy16RHZYM3dSTENCR05aMEdsUnRQQkNyVTg3QjNzLVJWV1JtMHpTX3JSNndpdUI2b3pFX3BWSkJCeU5IVGplM1JDTXE3dXZYQVRzMHhkMEZHcFBqTlA2NTlnWG9aaExRODI5U2NES0pFdzhUX1NDWDRqX3h4bVVDeUt3VF84MFFCbkZ2U3A?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -1493,7 +2408,7 @@
    "published": "2026-12-07",
    "retrieved": "2026-12-08",
    "url": "https://doi.org/10.5281/zenodo.24913188",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/24913189/files/Sheelwant-Truthful-Prices-Private-Floors.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1501,6 +2416,35 @@
    "score": 5.0,
    "matched": [
     "autonomous agents economics",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "e50038ec729cd48c1e3a3497a718c8904292ae2a",
+   "title": "Briber's Paradise: Bribing Digital Identities With Digital Currencies",
+   "authors": [
+    "Bence Soóki-Tóth",
+    "Ábel Nagy",
+    "Aljosha Judmayer",
+    "István András Seres",
+    "Nicholas Stifter",
+    "Stephen Newman",
+    "Gergely Biczók"
+   ],
+   "venue": "arXiv",
+   "tier": "preprint",
+   "published": "2026-12-07",
+   "retrieved": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.11956",
+   "pdf_url": "https://arxiv.org/pdf/2612.11956",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Digital identity systems are being deployed at national and supranational scale, with the European Union's Digital Identity Wallet (EUDIW) a prominent example. Alongside cryptographic attestations in digital services, these deployments make verifiable evidence of personal attributes and actions widely available. We investigate how such evidence can be exploited to facilitate digital bribing attacks, in which a briber offers digital rewards contingent on a bribee performing, or refraining from, a specified verifiable action. Although digitally enforced bribery has previously been studied in specific settings, including e-voting and cryptocurrency-based systems, we demonstrate that the underlying mechanisms extend to a broader range of digital services and particularly identity infrastructures, posing a systemic security risk beyond individual applications. Bribers can combine cryptographically verifiable evidence with programmable payment mechanisms, e.g., smart contracts or trusted execution environments, to automate the verification of claims and enforcement of payments without requiring trust between the involved parties. This work systematically investigates the feasibility of digital bribing, considering both how it can be carried out in practice and which countermeasures can be applied against it. We first develop a generalized formal model of digital bribing. We then demonstrate this through four concrete scenarios spanning both existing services and the EUDIW ecosystem, each accompanied by a working proof-of-concept implementation. We discuss countermeasures to these attacks, focusing on cryptographic techniques and protocol/interface design changes. Finally, we discuss broader implications, including how to design systems resistant to trustless bribery and how to mitigate such attacks without undermining the privacy and functionality of digital identity systems.",
+   "score": 5.0,
+   "matched": [
+    "programmable payments",
     "payments"
    ],
    "source": "openalex"
@@ -1517,7 +2461,7 @@
    "published": "2026-12-07",
    "retrieved": "2026-12-08",
    "url": "https://doi.org/10.70448/revista3i.v5i2.203",
-   "pdf_url": null,
+   "pdf_url": "https://revista3i.com/index.php/home/article/download/203/377",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1594,6 +2538,50 @@
    "source": "google_news"
   },
   {
+   "id": "0224c542f4ddabe0c99da740f42115dfc8bcaff2",
+   "title": "Progressively autonomous infrastructure: A strategic agenda for AI in IT operations, 2027",
+   "authors": [
+    "André Luiz Monteiro"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-07",
+   "retrieved": "2026-12-10",
+   "url": "https://doi.org/10.5281/zenodo.24973265",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Artificial intelligence in IT infrastructure is shifting from recommendation to operational execution. This paper analyzes the ten strategic technology trends that Gartner presents for 2027 and derives from them a strategic agenda for IT infrastructure management, focusing on operational context, agent identity, autonomous remediation, governance of agent-generated code, and technological sovereignty. Based on documentary analysis of the source report, the paper proposes the Progressively Autonomous Intelligent Infrastructure journey, organized in five maturity stages — observed, intelligent, agent-assisted, supervised, and progressively autonomous — in which autonomy is granted gradually, measurably, reversibly, and proportionally to risk.",
+   "score": 3.5,
+   "matched": [
+    "agent identity"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "c0c95d8b30a7ed89236f61a9048ea186ca7a09ac",
+   "title": "Optimal Minting and Redemption of the Ethena Yield-Bearing Stablecoin",
+   "authors": [
+    "Matthew J. Lorig"
+   ],
+   "venue": "arXiv",
+   "tier": "preprint",
+   "published": "2026-12-07",
+   "retrieved": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.11941",
+   "pdf_url": "https://arxiv.org/pdf/2612.11941",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "We extend the stochastic control framework of arXiv:2605.11263 for the Ethena delta-neutral yield-generating strategy along two directions. First, we introduce a \\textit{crowding effect}: as the protocol's position size $N_t^γ$ grows, its own order flow compresses the perpetual-spot basis $D_t^γ$, reducing the equilibrium funding rate toward which the basis mean-reverts. This is modeled by replacing the constant long-run basis level $m$ with the endogenous level $m - βN_t^γ$, where $β> 0$ is a crowding parameter. Second, we incorporate the protocol's operational obligation to remain \\textit{fully invested} in response to continuous investor minting and redemption of its stablecoin USDe. The target position $Z_t^γ$ --- the number of stETH units needed to fully deploy investor collateral --- evolves as a diffusion driven by the current basis level, $\\mathrm{d} Z_t^γ= (ν+ δD_t^γ) \\mathrm{d} t + σ\\mathrm{d} B_t$, capturing a constant organic inflow $ν\\geq 0$ together with the empirical tendency for investors to mint (redeem) USDe when funding rates are high (low). The three-dimensional state $(D_t^γ, N_t^γ, Z_t^γ)$ yields a linear-quadratic control problem whose value function is solved explicitly via a ten-coefficient quadratic ansatz for the Hamilton--Jacobi--Bellman equation. The optimal trading rate $γ_t^*$ is linear in the state, decomposing into four additive terms: a baseline term, a basis-chasing term, an inventory brake, and a target-tracking term. The crowding parameter $β$ enters all four feedback coefficients and induces a natural capacity limit on the protocol's equilibrium position size.",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
    "id": "615af8df7dea44d65db2dc14d672754a13400c02",
    "title": "Continuum and Velocity Partner on Stablecoin Payments",
    "authors": [],
@@ -1646,7 +2634,7 @@
    "published": "2026-12-06",
    "retrieved": "2026-12-08",
    "url": "https://doi.org/10.5281/zenodo.24886144",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/24886145/files/main.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -2458,27 +3446,6 @@
    "source": "google_news"
   },
   {
-   "id": "5ca81e530ed2e3456fc3dc10eaf51887dfed642a",
-   "title": "What Are Agentic Payments and Are They the New Payment Revolution in 2027?",
-   "authors": [],
-   "venue": "Nasscom",
-   "tier": "news",
-   "published": "2026-12-04",
-   "retrieved": "2026-11-20",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejFjSEU5NWg4UzRreHRXUkRvemVWVy02Vi12bkF3YTVBSTdJVUx1aXdkTzk3VXRjQTd0YmJuUWtwU1Y2RUNwQWxrNHJUR3dRODhNSzV6UXJLTmJrUEFfRkptXzZDR2tSWEZ5MW1vZUhWVmpmWm5IOEpCVmpaLWxUeGI1enk4Vk5yemJ3aHJENm44dlJXcWRJR1FzckRtcEFMVjd1Z1JmbkVEdktYVTE0?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 5.5,
-   "matched": [
-    "agent payments",
-    "payments"
-   ],
-   "source": "google_news"
-  },
-  {
    "id": "bc897c0e38bc7e1f18cfd80cac764e4aba478cda",
    "title": "Navigating the Future of Agentic Payments, Payment Security, & Scam Defense",
    "authors": [],
@@ -2764,14 +3731,14 @@
    "source": "google_news"
   },
   {
-   "id": "9c40fba7125c2ca73770793dd021499caeb599b9",
-   "title": "Thredd Expands Agentic Commerce and Stablecoin Capabilities in Asia Pacific, Accelerating Issuers' Move from Pilot to Production",
+   "id": "397058a7ba84dfa80877c51cbe8603f9f9400f08",
+   "title": "Thredd Expands Agentic Commerce and Stablecoin Capabilities in Asia Pacific, Accelerating Issuers’ Move from Pilot to Production",
    "authors": [],
-   "venue": "Business Upturn",
+   "venue": "StreetInsider",
    "tier": "news",
    "published": "2026-12-03",
    "retrieved": "2026-12-04",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRDNwdTJDOWhtNE03YzE3WXJGeTNKeUpBT1J0WUZVRFhGWG50eWJwSmFMT3FtSnJmWUFKVUpZMTFoLV9sbkZhWExhZGhTVzRINTlscGNVcVUwdDRfYjNEZDBzaXgzQkpJS2YxME5Dd3gwcTBacUpDYTdwYW9aYl9sZEpfUGhwc2UxNlZuaVpydVhjcndCNUQ2YmVXNTJ4bDJRSTM3Y3FFMWRCeG81UGFlLTVXam5FVmtZVzdpcmdxNEYwaVhpMmtxN2FySWdJOHN3Qmhyblp5d1Zxb3BMQjkxWFBBcm1MQmdqUmI0R0s0akdvV2ctdDdJUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNdDhpTGl6TkZ0Q25VNlJZeXF0RndtWEd1cGhnMXU2NC00MUV6TnpIOUx5Qm8zeXYxNFZHMkEycEoxd0xkTGNYR3hFZW51LWJyWU5fYXdmbU12WTRYcllDNjIzRFF0M0s3ZXQxd3pudWRoNmVoaGxWcVgtRG1acDc3N0x3N0s4Ry1tV2tKeHFXVHJ3TlJ4b3N0WkdhWjBFdWd3Q1R3UXdScHpydGJCenl3V3dEdWFOY3h5OFVLVmJhd2tVRjh2ckExdmlDSFlvOE83SUtMS0ltOFptc3FvMl83cFdYOUU3LXVBd01Da2k5MFdfa1VWRS1tXzRHeHp3QThrdFIyZHBrMWI3cnFtVld1NUhRdi1RUTMzYUUwU0ZqUTJRZw?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -3010,14 +3977,14 @@
    "source": "google_news"
   },
   {
-   "id": "5916228c9577ca79ff74adc133e5e2b955cc8a5a",
+   "id": "95191c8e58429d0365ea976ddcb23dbe33dfa670",
    "title": "NIQ and Similarweb Launch Agentic Commerce Measurement, Connecting AI Product Recommendations with Online Sales Insights",
    "authors": [],
-   "venue": "New Castle News",
+   "venue": "Yahoo Finance",
    "tier": "news",
    "published": "2026-12-03",
    "retrieved": "2026-12-03",
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOemNRZDB1RWduQUhMYzExTTlNMHA4T09HdE8zYUNNeGcyOERHRjM1U1ZQbEE3cDE1NUhacW0tQ0pmRks5NTd5RW5QMExlTEhpREd1M1Q2SENjVWxDTHJVenlzZFhGRGdycjBnUzFILXdUSWRycGxNNDJsWndnZC0xVnFBOVVIQTg3V3FpVWJreVBrd0UwU3RtWDNVbGpJZURDQ3FDQWk0WlVzU0NZTFRJTndEWDBjakZHeXJ2UG80eHRFeEhXb0RHcnpxLVZRMlNyQzhSSVd4MEdGa0NTUURDbnAtZTBLZ1BQalpOdU1rUS16LXBWaXRoM29HLVVSeFR6ZFVnM0g5ZTRabEczeHA5WlY3SmRrSnZDbldWb25oZHlZSG5xMTlXdUdVd0MwaFVXVDdvWjE5Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSGk3ZDFkLVhHRGtDdHViZGNMaTRxSEdsclNDSk5Lb1BJRlpBOXZXcVBHMklFOE1SX0lmdUE2OVR6T0xLZGNQN3gwX0VJa1NBYjlHLW9ZeDNmS2pTZDdzZG5JNS01anE0X3czMUlRYjJqRFE3d0RVQnJpR2FpQWhnWDk5bjZVbXRmeUtnRGVtN0M0RmNMelJ2d1NoLXlfWU5iRk40Tw?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -3030,14 +3997,14 @@
    "source": "google_news"
   },
   {
-   "id": "bf6f3c0a83d5a1e0be3c57dc52c54a0ca5ce9e13",
+   "id": "8958e95531a5ddda0ea65a05079f9cea876c5706",
    "title": "NIQ and Similarweb Launch Agentic Commerce Measurement",
    "authors": [],
-   "venue": "NIQ",
+   "venue": "Destination CRM",
    "tier": "news",
    "published": "2026-12-03",
    "retrieved": "2026-12-05",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaW5mTVdZYlFfaDdOY1BQYVJqOV9mOWdKLXZzTGNNVTNPbW9pMHpybWdCQmRTVnBpTmF1emN3eEMxaGNvNi1tcXd5UlFKbExONU1qWTlOLTRBV2JmNWtfdU9rVHpac1RoOXpKZC1wVkhlQ1J3ZXI5N3MwVjIyS0VGSjVvQzhOQWI5WWszZzdEYi1abFhjY3k0OWZDYlctSGJWU3c4c2l3TFY?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQTh6M25weUxzVEVnTVZoY2FVcTk4b3VkN3RFejdvb25JZlZ5QmU2OU82eUREZGU0Y2JMY1pldmRIMzI4RGpXQmQ0VVFmd3hod3JEVVpiZ3kzQ05FdE5wdVI2eHVUZE9tdjNPWDQ0TW9vQm9tQWV2QWdpN2c4Y3MxaFlrN2F3Sm03OENDVnJNQjV5eDExQW1tUDRPb25TUFlLYmpqbDNKY1hUMEZBWWlQMWxkNy1yQzdUbV83R1RYRXZudkdTaDBsYnpJekxsWDRK?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -4016,26 +4983,6 @@
    "published": "2026-12-02",
    "retrieved": "2026-12-03",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mTDNwQXVpbENrWWtsUS1Ud2t3Y2pDbVJ4TlFiRVNHSExVcnY4UFpVR1N4SmxhYnBwS0MyN2F1TkRUTzBEZGo5ZlNHXzFWN3J5TlVKSzYtbUo5NGZNR29V?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 6.0,
-   "matched": [
-    "agentic commerce"
-   ],
-   "source": "google_news"
-  },
-  {
-   "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
-   "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
-   "authors": [],
-   "venue": "WWD",
-   "tier": "news",
-   "published": "2026-12-02",
-   "retrieved": "2026-11-19",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -15460,6 +16407,30 @@
    "source": "crossref"
   },
   {
+   "id": "f4c75ed84df9affd8fbcc06525ad5130e6f4f119",
+   "title": "When the customer is a machine: a systematic literature review and integrative framework of agentic commerce",
+   "authors": [
+    "Mahyar Tourchi Moghaddam",
+    "Mina Alipour",
+    "Klaus G Grunert"
+   ],
+   "venue": "In Review",
+   "tier": "preprint",
+   "published": "2026-10-22",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.21203/rs.3.rs-11222729/v2",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Artificial intelligence agents now search, evaluate, negotiate, and pay on behalf of consumers, while firms deploy agents that create content, personalize offers, and complete transactions. Agentic commerce therefore weakens a foundational assumption of marketing thought and marketing measurement: that the recipient of marketing activity is a human being. The evidence is scattered across marketing, information systems, computer science, economics, and law, and it has a largely forgotten first act in the shopbot research of the late 1990s. Following the SPAR-4-SLR protocol with PRISMA 2020 reporting, we screen 5,157 records from Scopus, Web of Science, and EBSCO Business Source and add verified snowballing to assemble 140 primary studies spanning 1994 to 2026. Each study is coded on influence direction, customer journey stage, delegation depth, method, and research wave. The synthesis yields an actor taxonomy with a five-level delegation ladder, an influence triad that separates marketing to, through, and by agents, an integrated account of trust and governance infrastructure, and a market-level analysis connecting both research waves. The Agentic Commerce Reference Framework consolidates this evidence into four auditable layers with explicit cross-layer dynamics, a ten-proposition research agenda, and five measurement instruments for analytics practice. A complete replication package accompanies the article.",
+   "score": 6.5,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "crossref"
+  },
+  {
    "id": "3356144195c38660fae29b5f87d35bc6b28deea2",
    "title": "Price insurance or cash-flow insurance? Energy subsidies and targeted transfers in a heterogeneous-agent economy",
    "authors": [
@@ -15990,30 +16961,6 @@
    "matched": [
     "stablecoin",
     "payments"
-   ],
-   "source": "crossref"
-  },
-  {
-   "id": "4554cf17997646caae1cf46ef181e1009a35b20e",
-   "title": "When the customer is a machine: a systematic literature review and integrative framework of agentic commerce",
-   "authors": [
-    "Mahyar Tourchi Moghaddam",
-    "Mina Alipour",
-    "Klaus G Grunert"
-   ],
-   "venue": "In Review",
-   "tier": "preprint",
-   "published": "2026-10-05",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.21203/rs.3.rs-11222729/v1",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": true,
-   "abstract": "Artificial intelligence agents now search, evaluate, negotiate, and pay on behalf of consumers, while firms deploy agents that create content, personalize offers, and complete transactions. Agentic commerce therefore weakens a foundational assumption of marketing thought and marketing measurement: that the recipient of marketing activity is a human being. The evidence is scattered across marketing, information systems, computer science, economics, and law, and it has a largely forgotten first act in the shopbot research of the late 1990s. Following the SPAR-4-SLR protocol with PRISMA 2020 reporting, we screen 5,157 records from Scopus, Web of Science, and EBSCO Business Source and add verified snowballing to assemble 140 primary studies spanning 1994 to 2026. Each study is coded on influence direction, customer journey stage, delegation depth, method, and research wave. The synthesis yields an actor taxonomy with a five-level delegation ladder, an influence triad that separates marketing to, through, and by agents, an integrated account of trust and governance infrastructure, and a market-level analysis connecting both research waves. The Agentic Commerce Reference Framework consolidates this evidence into four auditable layers with explicit cross-layer dynamics, a ten-proposition research agenda, and five measurement instruments for analytics practice. A complete replication package accompanies the article.",
-   "score": 6.5,
-   "matched": [
-    "agentic commerce"
    ],
    "source": "crossref"
   },
@@ -16724,56 +17671,6 @@
    "score": 3.5,
    "matched": [
     "stablecoin"
-   ],
-   "source": "arxiv"
-  },
-  {
-   "id": "c3c74446160946e61cb8c36a9451dc6c71292f18",
-   "title": "BLOCKCHAIN IN THE AGENT ECONOMY: IDENTITY, AUTHORIZATION, AND MACHINE-TO-MACHINE SETTLEMENT",
-   "authors": [],
-   "venue": "COLLECTION OF PAPERS NEW ECONOMY COLLECTION OF PAPERS NEW ECONOMY VOLUME 4, No.1, 2026",
-   "tier": "peer_reviewed",
-   "published": "2026-09-10",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.61432/cpne0401287b",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": "Autonomous AI agents increasingly conduct economic transactions on behalf of individuals and organizations. This paper examines which payment architecture is most suitable for such transactions. Using a conceptual research design grounded in transaction cost economics, it separates agent based payments into three functions: identity, authorization, and settlement. It then compares delegated fiat, managed on chain, and native on chain architectures. The analysis shows that identity and authorization do not inherently require blockchain technology. Its distinctive contribution lies in enabling settlement through a shared ledger that is not controlled by a single institution. This feature is most valuable when multiple parties lack mutual trust and access to a common intermediary, when value can remain on chain, and when limited recourse is acceptable.A full cost comparison also challenges simple claims that blockchain settlement is inexpensive. Although public network fees may be low, total costs can be dominated by access, compliance, currency conversion, custody, liquidity and expected fraud losses. Evidence available through July 2026 remains promising but limited. Amazon Bedrock AgentCore Payments is still in preview, while x402 activity remains concentrated among a small number of facilitators and stablecoins. The most plausible institutional outcome is therefore the coexistence of conventional payment systems, managed blockchain services, native on chain settlement, and central bank digital currencies. The paper contributes a decision framework and research agenda rather than an empirical estimate of adoption.",
-   "score": 13.5,
-   "matched": [
-    "x402",
-    "autonomous agents economics",
-    "stablecoin",
-    "AI agent",
-    "payments"
-   ],
-   "source": "crossref"
-  },
-  {
-   "id": "4acdcda9acb0751f48760a40e8912ff5c7eb70e5",
-   "title": "Signing the Transaction but Not the Decision: Whisper Attacks and a Binding Defense for AP2",
-   "authors": [
-    "Yedidel Louck",
-    "Amit Dvir",
-    "Ariel Stulman"
-   ],
-   "venue": "arXiv cs.CR",
-   "tier": "preprint",
-   "published": "2026-09-10",
-   "retrieved": "2026-11-19",
-   "url": "https://arxiv.org/abs/2609.11757",
-   "pdf_url": "https://arxiv.org/pdf/2609.11757",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "Software agents are beginning to shop and pay on a person's behalf. Agent payment protocols such as AP2 produce cryptographically valid signatures for completed purchases, yet do not constrain the decisions that lead to them. Consequently, ordinary product-description text can steer a shopping agent into forming a cart that passes every protocol check but no longer matches the user's request. In this paper, we show that this vulnerability enables three related attacks. In the first attack, the agent is steered into fetching another user's payment credentials. In the second, it assembles a cryptographically valid cart whose contents do not match what the user was shown. In the third, a single factual claim about stock or product lineage moves the agent from the cheaper displayed item to a more expensive one, while the resulting cart remains fully consistent with the listing. In experiments using the Gemini Flash-Lite models that AP2's sample agents specify by default, the three attacks succeeded at rates of 90%, 56%, and 73.3%, respectively. The same vulnerability appears across seventeen Google models, three unrelated agent frameworks, two cross-vendor anchors, and Google's own consumer assistant. To address this attack vector, we introduce A-VIP (AP2 Verified-Intent Protection), a protocol-layer defense that treats the signed intent as a capability grant rather than judging the merchant's description. The defense binds every credential lookup to the session that requested it and every cart line to the listing seen, while flagging unauthorized spending. The first two attacks leave structural traces that these bindings block with zero false positives. The third attack leaves no trace, so A-VIP surfaces unauthorized spending for user confirmation. Finally, we release the A-VIP code, machine-checked invariants, and AP2-WhisperBench, a suite of 1,544 evaluation scenarios.",
-   "score": 9.0,
-   "matched": [
-    "agent payments",
-    "AP2",
-    "payments"
    ],
    "source": "arxiv"
   }
