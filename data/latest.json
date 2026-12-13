@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12T04:02:29Z",
+ "generated_at": "2026-12-13T02:40:45Z",
  "errors": [],
  "counts": {
-  "peer_reviewed": 106,
-  "preprint": 188,
+  "peer_reviewed": 107,
+  "preprint": 186,
   "institutional": 5,
-  "news": 565,
-  "regulatory": 9
+  "news": 573,
+  "regulatory": 11
  },
  "items": [
   {
@@ -18,7 +18,7 @@
    ],
    "venue": "Journal of Business Sectors",
    "tier": "peer_reviewed",
-   "published": "2026-12-12",
+   "published": "2026-12-13",
    "retrieved": "2026-11-20",
    "url": "https://doi.org/10.62222/krva3141",
    "pdf_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_df3f9250b1544c17b28297665d9182b0.pdf",
@@ -41,7 +41,7 @@
    ],
    "venue": "Journal of Electrical and Electronics Research",
    "tier": "peer_reviewed",
-   "published": "2026-12-12",
+   "published": "2026-12-13",
    "retrieved": "2026-11-19",
    "url": "https://doi.org/10.64820/aepjeer.32.21.26.122026",
    "pdf_url": null,
@@ -65,7 +65,7 @@
    ],
    "venue": "International journal of intelligent engineering and systems",
    "tier": "peer_reviewed",
-   "published": "2026-12-12",
+   "published": "2026-12-13",
    "retrieved": "2026-11-19",
    "url": "https://doi.org/10.22266/ijies2026.1231.65",
    "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
@@ -81,6 +81,52 @@
    "source": "openalex"
   },
   {
+   "id": "a609acf50ad727762164e944c52872e8403279d6",
+   "title": "Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "authors": [
+    "Federal Deposit Insurance Corporation"
+   ],
+   "venue": "Federal Register · Federal Deposit Insurance Corporation",
+   "tier": "regulatory",
+   "published": "2026-12-13",
+   "retrieved": "2026-12-13",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25362.pdf",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Consistent with the Paperwork Reduction Act of 1995 (PRA), the FDIC is publishing and invites comment in order to finalize new weekly and quarterly reporting forms and instructions associated with reporting requirements in 12 CFR part 350, which implements parts of the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act) with respect to FDIC-supervised permitted payment stablecoin issuers. The FDIC previously submitted the information collection associated with these forms to the Office of Management and Budget (OMB) for review and approval, as explained in the FDIC's combined final rule establishing 12 CFR part 350. The FDIC is now seeking comment before finalizing the content of the forms and instructions related to the information collection.",
+   "score": 4.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "federal_register"
+  },
+  {
+   "id": "c43a0fa0d58761e96887c03a9aa5476cb673f7e0",
+   "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "authors": [
+    "Federal Deposit Insurance Corporation"
+   ],
+   "venue": "Federal Register · Federal Deposit Insurance Corporation",
+   "tier": "regulatory",
+   "published": "2026-12-13",
+   "retrieved": "2026-12-13",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25361.pdf",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment stablecoins through subsidiaries that, once approved, will be FDIC-supervised permitted payment stablecoin issuers (PPSIs); set certain prudential and risk management requirements and standards that will apply to PPSIs, as well as disclosure and reporting requirements; codify requirements for PPSIs and IDIs providing payment stablecoin-related custodial and safekeeping services; provide for adjustments to bank capital rules for IDIs consolidated with PPSI subsidiaries; clarify deposit insurance coverage rules applied to deposits that are identified as reserve assets for payment stablecoins and other stablecoins; and update certain other deposit insurance rules to clarify the treatment of tokenized deposits.",
+   "score": 4.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "federal_register"
+  },
+  {
    "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
    "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
    "authors": [
@@ -89,7 +135,7 @@
    ],
    "venue": "Legal Studies in Digital Age",
    "tier": "peer_reviewed",
-   "published": "2026-12-12",
+   "published": "2026-12-13",
    "retrieved": "2026-11-29",
    "url": "https://doi.org/10.61838/kman.lsda.509",
    "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
@@ -102,6 +148,91 @@
     "stablecoin"
    ],
    "source": "openalex"
+  },
+  {
+   "id": "47965b2043115caaaba37128f59eee2fcc83e44a",
+   "title": "Chainalysis buys AI agent payments startup Gen Labs in reported $100M deal",
+   "authors": [],
+   "venue": "MLQ.ai",
+   "tier": "news",
+   "published": "2026-12-12",
+   "retrieved": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaEFYRDZpMGxJekxUOXVCVWY3dUxJaUg3VXZyOXgwUmIxdWI5OS1aMDNGQTBwZDhrOHk1R0hzV1Q3MXJWeHlpWGdSUHJOanh1QTZueWJqRW55bEhPOE5SUlJhdDQ4WVEwbUMtQy1FM3pzbzItNFZqT1phWUdFdVUzenBtcEdpVWt5MjE4OXZXb3ZxTExCbnRpdjNR?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "2cf495fe2517df8546faef2930780d45508bd011",
+   "title": "Chainalysis Buys Stealth Israeli Startup Gen Labs for Estimated $100M to Track AI Agent Payments",
+   "authors": [],
+   "venue": "news.lavx.hu",
+   "tier": "news",
+   "published": "2026-12-12",
+   "retrieved": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcFV0MElsR3ZDRjFzOUEwT0tTOFJxZUtOSDF1c2JXZUhtZk9jZlJzUzgxQm04bjdTeVJaUmU4bjc2MEtvMjdOLXBhUktXMVVvS0ZBWElacFZiRE50RVZpQlVYWTFnZmx5NHN5X2N4d245ZU1kcWJNNXA2WE9UQ3hDa2dWMzdRTWUzVFhzR2RvbHhybnJrNXpQN1AxbDZlSzFsc1Z2dlMwNkYxY2pHWUZUY1VocWoxd0t3cFlSX2JWM1ZDZw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "8050a23507e92d493eee3ce257a6606f07b04ae9",
+   "title": "Best Know Your Agent (KYA) Software: 4 Platforms Compared",
+   "authors": [],
+   "venue": "shattered.io",
+   "tier": "news",
+   "published": "2026-12-12",
+   "retrieved": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wckp3alhqVC1IUlpiUzFDSnlFcGlOWllSbGs2ekgza2FPYWNpSGVvQzhqNUJTWTl1RC1fQW1rQ29xbmNQZUNMVVZ5S2lBMmNQSEtIV0tXYkhKN3Z4WnZ2VWFaZC1yQQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "know your agent"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "83134ff5453f57a4739228e32abdc79a4cff88de",
+   "title": "Chainalysis Gen Labs Deal: Agent Payment Monitoring",
+   "authors": [],
+   "venue": "explainx.ai",
+   "tier": "news",
+   "published": "2026-12-12",
+   "retrieved": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmZ3WmFXNjZYV0tISTFkNUlxNHhSWjZ0UWx0UVRaVnhURFhvY21PdFBPTVZkdXV2WU40TVZzaE5pVTNscWF0X0NENURkMm02TVp3ajZIeXQzRDY0b2prcXYzamloZG1oZ3NLVE1ubXdEeTZ4bTc2bkdZaVNtX1dqdjVlUDMwbjZ2NlBpU3Y3cHltX3ZaMWpYeUhaYWQxa01NVXc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
   },
   {
    "id": "0c5324925f288b6cec2daf8ba46b169bc69c994e",
@@ -367,6 +498,26 @@
    "published": "2026-12-11",
    "retrieved": "2026-12-12",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YaDF3QXZFc3lvMmh1blo0anVBNlY3eE9WWjA3YlJpcXloNVRZMExQaW9SUFRCVjFVUzVlR0hfZTY1MDBVaFgyd1ZaN3pxY2tucFY3RGdCQVJRNk5RTExwbUFoUWpjZEdzRzM2b2N4djljUk05WFltZURB?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "8be4fd9f53dd9cbd21be7fe7db971e6d65d0f088",
+   "title": "Agentic shopping accounted for a tiny percentage of sales in 2026. How big could it get in 2027?",
+   "authors": [],
+   "venue": "Marketing Brew",
+   "tier": "news",
+   "published": "2026-12-11",
+   "retrieved": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMGpTS1lYZ3NzR2JpWnVlNVE5YmxzVXhyT2JaVEtfUkhDU0pycjNYa0lKcThXZGJBNy01ZGpvRl9BNnl1SlZ1MVBRTUZDX2poS3pSYllZVHRSU1pHQTg0TDd6blJHSlJrY3ZfbUdZRWRMWUstc1NvcXBiOGhMQmxYY2s5VkVyb1Y3MnFj?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -728,6 +879,27 @@
    "source": "google_news"
   },
   {
+   "id": "6eeb5290b688a81f9c24554113b05ad64e76dfc2",
+   "title": "Cardano’s x402 payment settlement is live on ma...",
+   "authors": [],
+   "venue": "Pluang",
+   "tier": "news",
+   "published": "2026-12-10",
+   "retrieved": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2tLdElhQW0xM1hhaUJBeVZxVmJ6aGZYeV9kS0U1dHF1bi1xOVl0bEtPTEJJd3R6QzZidW5pdVZRZC1MWEl4bDFzbTBJYkdYaXBoZy0yUl9USWk5NnpKN205ejA4c1ZYdHhTcXNZTWo5ZVgxdUhweEo1TVMyV2oyMWFoYXJkNl9udXNOeFBqa1ROU28?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "x402",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "6dd3adaeca24ec4dccd8bc3ef849ebcec76af52b",
    "title": "Cardano Unveils ADA Payments as x402 Mainnet Settlement Launches",
    "authors": [],
@@ -834,6 +1006,28 @@
     "payments"
    ],
    "source": "hacker_news"
+  },
+  {
+   "id": "8b2315981ece12dd62a78bc6cb63460d5904dba5",
+   "title": "AWS Executive Says XRP Ledger's Built-In Features Make It a Fit for AI Agent Payments",
+   "authors": [],
+   "venue": "BigGo Finance",
+   "tier": "news",
+   "published": "2026-12-10",
+   "retrieved": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93Nl9teEJfbUNSWXc4RGFGM3JMd3Z6MzhWckRHQkNvS1d5ODMwcVQwMHZLZi1pX0NwalF5S3N3UllQMmxpU2tmSUJNOU9YUDVBbnBOd3A3UDMtSmM1ZFBwdUtFVHplandPYzhRMU11S0xuaGdUR3c?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
   },
   {
    "id": "b346c04c2b4bf4b03f7b72fab56bd18ab769b617",
@@ -1208,7 +1402,7 @@
    "id": "1bde5ff6563e2a70f54f11b02acbab156cbfb26e",
    "title": "Stablecoin supply across blockchains does not establish payment fragmentation",
    "authors": [
-    "Hyoung-Goo Kang"
+    "Hyoung‐Goo Kang"
    ],
    "venue": "Applied Economics Letters",
    "tier": "peer_reviewed",
@@ -1219,13 +1413,13 @@
    "html_url": null,
    "embeddable": false,
    "oa": false,
-   "abstract": null,
+   "abstract": "Stablecoins circulate across multiple blockchains, raising a measurement question: can cross-chain supply distributions diagnose price segmentation or payment fragmentation? This letter pairs a two-rail conversion model with hourly and 1-minute USD Coin (USDC) price and execution-quote diagnostics. In the model, identical post-conversion supply distributions coexist with zero or strictly positive cost-adjusted price wedges once conversion capacity binds. In USDC data, cross-chain spreads hinge on quote-asset provenance and execution costs, so supply shares alone identify neither price segmentation nor payment reach.",
    "score": 4.5,
    "matched": [
     "stablecoin",
     "payments"
    ],
-   "source": "crossref"
+   "source": "openalex"
   },
   {
    "id": "80aae9b1a823997dd4f22aa30b5d22e2cc037293",
@@ -1267,6 +1461,30 @@
    "embeddable": false,
    "oa": false,
    "abstract": "This chapter analyses the regime applicable to stablecoins referencing one official currency—the EMTs—under MiCAR. The analysis highlights the dual nature of EMTs, which are characterized both as a type of crypto-asset and as electronic money. From this dual nature stems a complex interplay between MiCAR’s bespoke provisions and the existing framework for electronic money and payment services. The chapter explores in detail the licensing requirements, substantive obligations, and prudential safeguards applicable to issuers of EMTs, including the stricter regime for significant issuers. Finally, it addresses the challenges of extraterritoriality, and the mechanisms designed to preserve EU monetary sovereignty, particularly in relation to non-MiCAR-compliant stablecoins and non-euro-denominated EMTs. The analysis contributes to a broader understanding of how EU financial regulation adapts to the evolving landscape of digital private money.",
+   "score": 4.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "4caba1bd742e333eda3dd78576d8a4257071bb8e",
+   "title": "Charting the Future of AI in Fintech",
+   "authors": [
+    "Suliman Alshahmy",
+    "Mehmet Sahiner"
+   ],
+   "venue": "Routledge eBooks",
+   "tier": "peer_reviewed",
+   "published": "2026-12-10",
+   "retrieved": "2026-12-13",
+   "url": "https://doi.org/10.4324/9781042002467-10",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": "Which emerging technologies will reshape intelligent finance, and what governance will each require before it can be deployed responsibly? This chapter organises the frontier by technological maturity and potential impact rather than by hype. Blockchain and distributed-ledger technology are treated as maturing infrastructure whose surviving deployments: wholesale settlement, tokenised funds and stablecoins, retain accountable institutions rather than dispensing with them. Quantum computing matters twice over: as a computational opportunity for optimisation and simulation, and as a nearer-term cryptographic threat that has already prompted post-quantum standards and supervisory migration expectations. Explainable artificial intelligence (XAI) is presented not as one technology among others but as the connective tissue of governance, since a model that cannot be explained cannot be meaningfully overseen or trusted. Reading these developments through the AI and Data Infrastructure and the Regulation and Governance pillars of the Human-Centred Intelligent Finance framework, the chapter concludes that the future of intelligent finance will be decided less by which technology matures first than by whether the institutions deploying it keep a human answerable.",
    "score": 4.5,
    "matched": [
     "stablecoin",
@@ -1350,7 +1568,7 @@
    "published": "2026-12-10",
    "retrieved": "2026-12-12",
    "url": "https://doi.org/10.5281/zenodo.25040552",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25040553/files/research-igaming-risk-facts-whitepaper.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1418,7 +1636,7 @@
    "published": "2026-12-10",
    "retrieved": "2026-12-12",
    "url": "https://doi.org/10.5281/zenodo.25046874",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25046875/files/decentralized-finance-economics.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1441,7 +1659,7 @@
    "published": "2026-12-09",
    "retrieved": "2026-11-27",
    "url": "https://doi.org/10.3390/electronics15245782",
-   "pdf_url": null,
+   "pdf_url": "https://www.mdpi.com/2079-9292/15/24/5782/pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1483,7 +1701,7 @@
    "source": "openalex"
   },
   {
-   "id": "884170c9ee164aaada877d9255a0e709848d0f2f",
+   "id": "d7380265b66be6e0c5058c0c7243f03683493cdd",
    "title": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
    "authors": [
     "Rischan Mafrur",
@@ -1494,7 +1712,7 @@
    "tier": "preprint",
    "published": "2026-12-09",
    "retrieved": "2026-12-11",
-   "url": "https://arxiv.org/abs/2612.15892",
+   "url": "https://doi.org/10.48550/arxiv.2612.15892",
    "pdf_url": "https://arxiv.org/pdf/2612.15892",
    "html_url": null,
    "embeddable": true,
@@ -1507,6 +1725,27 @@
     "payments"
    ],
    "source": "openalex"
+  },
+  {
+   "id": "7494f44052082c2a08d9c761268ae7065b1993ac",
+   "title": "NE Hits Limit-Up as It Teams with Japan's MUFG Bank to Implement AI-Agent Purchasing \"Agentic Commerce\"",
+   "authors": [],
+   "venue": "finance.biggo.com",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XNlFfczNnOVdTTzZZUnpUMEZHSmd1d1UwRTZSNloyYnJmclhiSklWV0d2VmcyZjJDNm1fbXRpWWVCQkNhR2JsMlBDV216cVhDVGRFQTlEZnI4anVFY0NONjMwUEtZTTZuTC1tb3RsbDVSZTg5T2c?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 7.0,
+   "matched": [
+    "agentic commerce",
+    "AI agent"
+   ],
+   "source": "google_news"
   },
   {
    "id": "dae0a08c71b4f50c2a12d98e17c981e2ce76cdb1",
@@ -1745,14 +1984,14 @@
    "source": "hacker_news"
   },
   {
-   "id": "600d9a9385e02b25883d7d4aafa8e8fabde73b2a",
+   "id": "3650b73a390cbb37942baeff70cbf423378a41c5",
    "title": "New Agentic Commerce Commons to Establish Open Standards for Agent-Based Shopping",
    "authors": [],
-   "venue": "Business Wire",
+   "venue": "Yahoo Finance",
    "tier": "news",
    "published": "2026-12-09",
    "retrieved": "2026-12-10",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXh3UjlqMlVaRWMxZFU2THVPdVFHQVN1eGxKSFN4NXN6amZoRC1QajVCNmRIVE9makZNSGlCMENaRG1oRGIxOUt4MXNEeHJHWXJJMEQ3cEt6dVRFbDBhWjZ6YzBVQ3h0Q0ZNbFR2Q2FGdGhHODExMDZBbS1rNVk4MWhTZkFyRHVVMmc5aW94VTZSb1lFZ2c2MGRrVFJaRmFWUk1sbG41SlNaUzJNWEpXQzNGN1ppZXBXaWw3OHRYeHlnU3U4UHAzRVdsb21WaS00bkVHaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXBRM2pwQ0VHazFYX3JIWkREckNnZEY3Ym1vTXVra0M4TW4yVldyNEFxNW1keGR5Uloyb09BcXdiR1I1ZHVHaG5HeDNOYnU1N0EtS2NGYzVYYjIxcTVwVktCZ1U0b3BNSDZQSkZhZkg3c3c5WDY3cll6Z3lXTUw0Q3UyTzZTbG1VUjZuYmdrUmI4dWdwbjJPVTdzN3p0T2pCNjlEZDNn?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -3772,14 +4011,14 @@
    "source": "google_news"
   },
   {
-   "id": "c50a7922fbac281c2658525c71feaf69df19ffc8",
+   "id": "a883f36cd674d6811cfee01bf6b279d36c16894d",
    "title": "Market One Investor Update Feature on The Globe and Mail: Agentic Commerce Comes to Auto Lending and Financial Planning with FUTR Corp.",
    "authors": [],
-   "venue": "The Globe and Mail",
+   "venue": "TradingView",
    "tier": "news",
    "published": "2026-12-07",
    "retrieved": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPRW90NElvbk5HSkthaGhuNlJLcllMRU54d3ZsLU12RHJ1X2FpQTk1ellJaEJjX05rUmVrR2NPaldxdW5VLW9ZbDlWaFh1Qzg0VUFKMEZIbnBlaENRTXh0d0NvX19GWjNRbHFPWFZLSWs4ZEFocHlYZkt4SG9wNFJmZWY1dFNTUlJsbVh4MTNmWDZoaC1QT1RjeWZNR1lmRFVRQURoVWdqZEJpRlhxUUhiVG1RcmdnU3pOQ25xV0pVa1RQZHhpLW8tZmhJS2VWcGhLeEZzMU1QZ2ZoTDZQOEo0b0FxOVJyWktiZjhjRURUSGhGLV9Sd3BPa2xicVJDR2NLNmwwTVJ3dG80Q3RaUmJfSGdYRzcwMHVvbElYYUltWFB0WkZRMlVXc1oyYjRrdzRwOUI3b1huNWtQZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdjJLRkZ0QkUwQTdmLV9hQkpXODZjcGJHeXgwVTdyQXlPclF0a05HTFl2bUJQNDJ2SjA0QlJrNUNrWXllc1RDU0xUaW4tRHExcWlQWDlHeVZBanQ0X3EwMVRnbW51R3VwYVV4Tmo4b0pDUjFIVTc1RFpSb18tLXZIcmFEdzE2cGozaWJBWmZVRXREd0xwbUdpWHRpSllZVzhEODRJWTJONmptcTFpT0ZoX1RlX3g2WEUwakJPb2tJbm80a3NJWmtlZmNNbTVEVWh1NFo2OHBaY09ZNTFPV3Y1YXRSbDZPU19Ka1FHdDg1bVpKd2ZhU1J3Y0pDVzhFVmRCLS1Gb3RFQkZUS1Q2blN4SzBEY2JRR1o5OExJWHFqaXlBdw?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -4703,16 +4942,16 @@
    "source": "google_news"
   },
   {
-   "id": "01b35993bd4c5f5829db1222a311785370c680cb",
+   "id": "bb44e526655b1e49d10779ed6ca7eecb1f6590e7",
    "title": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
    "authors": [
     "Felix Härer"
    ],
-   "venue": "arXiv",
+   "venue": "arXiv cs.DC",
    "tier": "preprint",
    "published": "2026-12-04",
    "retrieved": "2026-12-08",
-   "url": "https://doi.org/10.48550/arxiv.2612.07806",
+   "url": "https://arxiv.org/abs/2612.07806",
    "pdf_url": "https://arxiv.org/pdf/2612.07806",
    "html_url": null,
    "embeddable": true,
@@ -4725,7 +4964,7 @@
     "AI agent",
     "payments"
    ],
-   "source": "openalex"
+   "source": "arxiv"
   },
   {
    "id": "42dba85168978b083f905b9f35a4129918ec8927",
@@ -16150,6 +16389,30 @@
    "source": "google_news"
   },
   {
+   "id": "b3c84623c44d365525484d3d0cb6c4a25c49a8d2",
+   "title": "Brave Search API now accepts agentic payments via the x402 protocol",
+   "authors": [
+    "sjdh76"
+   ],
+   "venue": "Hacker News · brave.com",
+   "tier": "news",
+   "published": "2026-11-13",
+   "retrieved": "2026-11-19",
+   "url": "https://brave.com/blog/search-api-agentic-payments",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 10.5,
+   "matched": [
+    "agent payments",
+    "x402",
+    "payments"
+   ],
+   "source": "hacker_news"
+  },
+  {
    "id": "b5cc7a21f8cf0382dd76d3fb774b09aaea8aef2d",
    "title": "Clawd Confidential Compute & Dark DeFi — A Complete Guide",
    "authors": [
@@ -16392,30 +16655,6 @@
     "payments"
    ],
    "source": "google_news"
-  },
-  {
-   "id": "b3c84623c44d365525484d3d0cb6c4a25c49a8d2",
-   "title": "Brave Search API now accepts agentic payments via the x402 protocol",
-   "authors": [
-    "twapi"
-   ],
-   "venue": "Hacker News · brave.com",
-   "tier": "news",
-   "published": "2026-11-12",
-   "retrieved": "2026-11-19",
-   "url": "https://brave.com/blog/search-api-agentic-payments",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 10.5,
-   "matched": [
-    "agent payments",
-    "x402",
-    "payments"
-   ],
-   "source": "hacker_news"
   },
   {
    "id": "16eab947c1a2b3eb3df75a18fa594bf265833ebf",
@@ -17960,6 +18199,30 @@
    "source": "crossref"
   },
   {
+   "id": "f4c75ed84df9affd8fbcc06525ad5130e6f4f119",
+   "title": "When the customer is a machine: a systematic literature review and integrative framework of agentic commerce",
+   "authors": [
+    "Mahyar Tourchi Moghaddam",
+    "Mina Alipour",
+    "Klaus G Grunert"
+   ],
+   "venue": "In Review",
+   "tier": "preprint",
+   "published": "2026-10-22",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.21203/rs.3.rs-11222729/v2",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Artificial intelligence agents now search, evaluate, negotiate, and pay on behalf of consumers, while firms deploy agents that create content, personalize offers, and complete transactions. Agentic commerce therefore weakens a foundational assumption of marketing thought and marketing measurement: that the recipient of marketing activity is a human being. The evidence is scattered across marketing, information systems, computer science, economics, and law, and it has a largely forgotten first act in the shopbot research of the late 1990s. Following the SPAR-4-SLR protocol with PRISMA 2020 reporting, we screen 5,157 records from Scopus, Web of Science, and EBSCO Business Source and add verified snowballing to assemble 140 primary studies spanning 1994 to 2026. Each study is coded on influence direction, customer journey stage, delegation depth, method, and research wave. The synthesis yields an actor taxonomy with a five-level delegation ladder, an influence triad that separates marketing to, through, and by agents, an integrated account of trust and governance infrastructure, and a market-level analysis connecting both research waves. The Agentic Commerce Reference Framework consolidates this evidence into four auditable layers with explicit cross-layer dynamics, a ten-proposition research agenda, and five measurement instruments for analytics practice. A complete replication package accompanies the article.",
+   "score": 6.5,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "crossref"
+  },
+  {
    "id": "3356144195c38660fae29b5f87d35bc6b28deea2",
    "title": "Price insurance or cash-flow insurance? Energy subsidies and targeted transfers in a heterogeneous-agent economy",
    "authors": [
@@ -18513,30 +18776,6 @@
    "matched": [
     "stablecoin",
     "payments"
-   ],
-   "source": "crossref"
-  },
-  {
-   "id": "4554cf17997646caae1cf46ef181e1009a35b20e",
-   "title": "When the customer is a machine: a systematic literature review and integrative framework of agentic commerce",
-   "authors": [
-    "Mahyar Tourchi Moghaddam",
-    "Mina Alipour",
-    "Klaus G Grunert"
-   ],
-   "venue": "In Review",
-   "tier": "preprint",
-   "published": "2026-10-05",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.21203/rs.3.rs-11222729/v1",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": true,
-   "abstract": "Artificial intelligence agents now search, evaluate, negotiate, and pay on behalf of consumers, while firms deploy agents that create content, personalize offers, and complete transactions. Agentic commerce therefore weakens a foundational assumption of marketing thought and marketing measurement: that the recipient of marketing activity is a human being. The evidence is scattered across marketing, information systems, computer science, economics, and law, and it has a largely forgotten first act in the shopbot research of the late 1990s. Following the SPAR-4-SLR protocol with PRISMA 2020 reporting, we screen 5,157 records from Scopus, Web of Science, and EBSCO Business Source and add verified snowballing to assemble 140 primary studies spanning 1994 to 2026. Each study is coded on influence direction, customer journey stage, delegation depth, method, and research wave. The synthesis yields an actor taxonomy with a five-level delegation ladder, an influence triad that separates marketing to, through, and by agents, an integrated account of trust and governance infrastructure, and a market-level analysis connecting both research waves. The Agentic Commerce Reference Framework consolidates this evidence into four auditable layers with explicit cross-layer dynamics, a ten-proposition research agenda, and five measurement instruments for analytics practice. A complete replication package accompanies the article.",
-   "score": 6.5,
-   "matched": [
-    "agentic commerce"
    ],
    "source": "crossref"
   },
@@ -19194,56 +19433,6 @@
    "embeddable": true,
    "oa": true,
    "abstract": "We provide an introduction to real-world asset (RWA) tokenization, and develop two economic models connecting this emerging market to classical financial theory. In search for a theory of RWA tokenization, we classify RWA tokenization according to the role of the underlying asset, distinguishing standard RWA tokenization, stablecoins, and Digital Asset Treasuries (DATs). Our first model connects tokenization with security design under asymmetric information. Continuous secondary-market trading generates information recovery, reducing adverse-selection costs over time and affecting both the issuance price and the optimal tokenization design. Our second model develops a dynamic corporate-finance framework for DATs, in which market valuation, capital-market financing, and crypto accumulation interact endogenously. We characterize the optimal issuance policy and illustrate the model using \\texttt{Strategy} as a case study. A few directions for future research are discussed, providing a starting point for further theoretical and empirical study of RWA markets.",
-   "score": 3.5,
-   "matched": [
-    "stablecoin"
-   ],
-   "source": "arxiv"
-  },
-  {
-   "id": "cf9d02ec143ba6b68c66621a21dc487ba3b15937",
-   "title": "Runtime Authorization for Resources Acquired by AI Agents",
-   "authors": [
-    "Genliang Zhu",
-    "Chu Wang"
-   ],
-   "venue": "arXiv cs.AI",
-   "tier": "preprint",
-   "published": "2026-09-13",
-   "retrieved": "2026-11-19",
-   "url": "https://arxiv.org/abs/2609.14744",
-   "pdf_url": "https://arxiv.org/pdf/2609.14744",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "By acquiring compute, credentials, accounts, services, and other agents, autonomous AI agents can introduce new authority into a task. Payment, budget, OAuth, mandate, and fulfillment checks can validate transaction conditions without deciding whether a returned resource may become usable authority. This post-fulfillment activation gap spans tool-mediated creation, inter-agent delegation, and agentic commerce. We present a provenance-bounded runtime authorization architecture. It quarantines acquired outputs, resolves their actual capabilities from authenticated provider evidence through a versioned resolver, and activates them only through a current activation transaction that checks the resolved manifest, provenance, epochs, and a downward-closed relational envelope over a typed resource-capability hypergraph. The envelope preserves correlated identity, effect, data, delegation, and graph-wide limits. Single-use effect permits are revalidated and consumed at effect linearization. Under explicit assumptions, we prove eight safety properties covering quarantine, backing, non-amplification, split non-evasion, crash/retry, refunds, epochs, and effect confinement. Across five resource classes, reference semantics accepted 20/20 benign traces and rejected 40/40 registered unsafe traces over 810 events; an independent checker agreed on 60 base and 40 refinement traces and rejected 89/89 tamper tests. Frozen Codex and Gemini Model Context Protocol (MCP) client components completed 54/54 deterministic local stdio calls. In a registered 18-case staged MCP-to-Docker composition, both benign paths completed, and none of the 16 unsafe paths added an unauthorized Docker start request. A five-source audit classified 1,248 field pairs across 32 units; no unit alone supplied a complete activation profile.",
-   "score": 8.0,
-   "matched": [
-    "agentic commerce",
-    "AI agent",
-    "payments"
-   ],
-   "source": "arxiv"
-  },
-  {
-   "id": "9a1f132998a0298c5c87932fcac64cdea47e15fa",
-   "title": "Quantifying Observable High-Frequency Swapping on Arbitrum",
-   "authors": [
-    "Shijian Chen",
-    "Ya Chen",
-    "Jing Cai",
-    "Catherine Liu"
-   ],
-   "venue": "arXiv cs.CR",
-   "tier": "preprint",
-   "published": "2026-09-13",
-   "retrieved": "2026-11-19",
-   "url": "https://arxiv.org/abs/2609.14481",
-   "pdf_url": "https://arxiv.org/pdf/2609.14481",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "Layer-2 rollups have reshaped Ethereum's transaction economy by replacing mempool competition with deterministic sequencing, sub-second block times, and negligible gas fees. While these properties suppress classical Miner/Maximal Extractable Value (MEV), they give rise to a new and previously unrecognized behavioral regime. In this paper, we introduce the concept of High-Frequency Swapping (HFS), referring to continuous single-hop swaps at machine cadence within decentralized exchanges. Despite its growing footprint, this phenomenon has not been systematically identified or quantified in prior work. We conduct a large-scale measurement of HFS on Arbitrum, using 18 months of full-chain data (Jan. 2023--Jun. 2024). Specifically, we construct a reproducible pipeline that isolates voluntary single-swap transactions, attributes them to the swapper level, and classifies HFS behavior through inter-arrival dynamics. The analysis uncovers 477 distinct HFS swappers responsible for nearly 30 million swaps and over $10^{11}$ USD in notional volume. Our study conducts a comprehensive empirical investigation of HFS from multiple perspectives. We begin with a global overview of activity patterns, and then examine temporal dynamics, swapper identity, token coverage, and venue concentration, and explore swap size, time gap, and order direction. Finally, we explore case-level behavior, including stablecoin arbitrage, CEX-DEX execution gaps, and short-horizon round-trip trading. Across these dimensions, we identify consistent structural regularities that distinguish HFS from conventional retail or arbitrage activity. This work provides a large-scale address-level empirical characterization of High-Frequency Swapping on Arbitrum and a broad empirical foundation for future research on decentralized market microstructure.",
    "score": 3.5,
    "matched": [
     "stablecoin"
