@@ -1,14 +1,113 @@
 {
- "generated_at": "2026-12-13T02:40:45Z",
- "errors": [],
+ "generated_at": "2026-12-14T02:24:44Z",
+ "errors": [
+  {
+   "source": "arxiv",
+   "error": "HTTPFailure: TimeoutError reaching export.arxiv.org: The read operation timed out"
+  },
+  {
+   "source": "openalex",
+   "error": "HTTPFailure: HTTP 429 from api.openalex.org: {\"error\":\"Rate limit exceeded\",\"message\":\"Anonymous search is temporarily rate-limited while the search cluster is under elevated load. Please retry in 40s, or use a free API key for uninterrupted acc"
+  }
+ ],
  "counts": {
-  "peer_reviewed": 107,
-  "preprint": 186,
+  "peer_reviewed": 108,
+  "preprint": 184,
   "institutional": 5,
-  "news": 573,
+  "news": 576,
   "regulatory": 11
  },
  "items": [
+  {
+   "id": "9474a9ae95537e23a91c618f75d3a6d7cf4a251a",
+   "title": "Closing the Agent-Identity Gap in US Biosecurity Legislation: Recommendations for S.3741 and S.3468",
+   "authors": [
+    "Boden Moraski"
+   ],
+   "venue": "Journal of Science Policy & Governance",
+   "tier": "peer_reviewed",
+   "published": "2026-12-14",
+   "retrieved": "2026-12-14",
+   "url": "https://doi.org/10.38126/jspg280201",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": "Ensuring biosecurity while maintaining advances in biological research requires a careful balance of regulations, and this has become even more challenging in the age of artificial intelligence (AI). Two bills currently or recently before the Senate Committee on Commerce, Science, and Transportation are poised to restructure US biosecurity governance. S.3741, the Biosecurity Modernization and Innovation Act of 2026, would establish mandatory federal screening for DNA synthesis providers, and S.3468, the National Programmable Cloud Laboratories Network Act of 2025, would direct NSF to build a federally funded network of cloud laboratories. Both bills lack sufficient mechanisms to distinguish whether a customer placing a synthesis order or researcher accessing a cloud lab is human or an agent acting for a principal. Meanwhile, autonomous AI systems can already run experimental pipelines on behalf of human principals, and the infrastructure authorized by these bills will be operational well before the frameworks necessary to govern such autonomous biological experimentation exist. Addressing this gap, however, does not require rewriting either bill in its entirety. Rather, it requires only four targeted moves: defining “buyer” in S.3741 to include autonomous agents acting for a registered human principal; directing NSF to interpret “responsible access” under S.3468 to incorporate agent identity standards; developing designations for orders initiated by agents under the National Policy for Nucleic Acid Synthesis Screening; and extending the cross-provider order-comparison mechanisms that S.3741 authorizes to all federally funded cloud laboratories. Together, these four moves would extend the bills’ identity, screening, and oversight requirements to autonomous agents without slowing legislation or constraining legitimate American research.",
+   "score": 5.0,
+   "matched": [
+    "agent identity",
+    "AI agent"
+   ],
+   "source": "crossref"
+  },
+  {
+   "id": "a609acf50ad727762164e944c52872e8403279d6",
+   "title": "Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "authors": [
+    "Federal Deposit Insurance Corporation"
+   ],
+   "venue": "Federal Register · Federal Deposit Insurance Corporation",
+   "tier": "regulatory",
+   "published": "2026-12-14",
+   "retrieved": "2026-12-13",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25362.pdf",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Consistent with the Paperwork Reduction Act of 1995 (PRA), the FDIC is publishing and invites comment in order to finalize new weekly and quarterly reporting forms and instructions associated with reporting requirements in 12 CFR part 350, which implements parts of the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act) with respect to FDIC-supervised permitted payment stablecoin issuers. The FDIC previously submitted the information collection associated with these forms to the Office of Management and Budget (OMB) for review and approval, as explained in the FDIC's combined final rule establishing 12 CFR part 350. The FDIC is now seeking comment before finalizing the content of the forms and instructions related to the information collection.",
+   "score": 4.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "federal_register"
+  },
+  {
+   "id": "c43a0fa0d58761e96887c03a9aa5476cb673f7e0",
+   "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "authors": [
+    "Federal Deposit Insurance Corporation"
+   ],
+   "venue": "Federal Register · Federal Deposit Insurance Corporation",
+   "tier": "regulatory",
+   "published": "2026-12-14",
+   "retrieved": "2026-12-13",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25361.pdf",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment stablecoins through subsidiaries that, once approved, will be FDIC-supervised permitted payment stablecoin issuers (PPSIs); set certain prudential and risk management requirements and standards that will apply to PPSIs, as well as disclosure and reporting requirements; codify requirements for PPSIs and IDIs providing payment stablecoin-related custodial and safekeeping services; provide for adjustments to bank capital rules for IDIs consolidated with PPSI subsidiaries; clarify deposit insurance coverage rules applied to deposits that are identified as reserve assets for payment stablecoins and other stablecoins; and update certain other deposit insurance rules to clarify the treatment of tokenized deposits.",
+   "score": 4.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "federal_register"
+  },
+  {
+   "id": "f7a24c94d2af72ad9b2c166f3f8a3027b64dde61",
+   "title": "COOCON targets AI, global payments and stablecoins for future growth",
+   "authors": [],
+   "venue": "Chosunbiz",
+   "tier": "news",
+   "published": "2026-12-14",
+   "retrieved": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0hycnM4UVRCRkNBWmhsV2JsSWdSQ3h5cUpmWEREU1ctOC1qc2pEVGxMUUZIanpSOU5ZNlJnb1RRNG0xdU16RlZDcHZlQjYwUG9rOWxQX2hZYmVFd1FaekR0bGhLS2RYLW9SdHMwT2JWdG1lc1gxU19QUUFkUDF2btIBlAFBVV95cUxNSEFEa004YmstNWRycTNjOF9pS1JOTEpMUHczVnJXM3pSdEZaZmpaWE5DVmdNX1o5OThhR2JzdXdvUEFwd2h6ZUEwQnc0Y2RDWWZ4TEh3NHMtSXA2X1BweE5lUGU3bnJGTDZfUDdPdkVFMHp2VVJjUUVGWUJka09BSkpxMTFyYWRUNTdqTXk4QXlReE9r?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
   {
    "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
    "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
@@ -57,6 +156,28 @@
    "source": "openalex"
   },
   {
+   "id": "d2857c754befdde08e1608d1b8c99f8aabf2bf39",
+   "title": "Show HN: Router Sentinel – Auditing OpenMinion 0.1.26, Remote MCP and X402 APIs",
+   "authors": [
+    "buibuibui2"
+   ],
+   "venue": "Hacker News · github.com",
+   "tier": "news",
+   "published": "2026-12-13",
+   "retrieved": "2026-12-14",
+   "url": "https://github.com/buibuibui9527/cortensor-router-sentinel",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "x402"
+   ],
+   "source": "hacker_news"
+  },
+  {
    "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
    "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
    "authors": [
@@ -79,52 +200,6 @@
     "AI agent"
    ],
    "source": "openalex"
-  },
-  {
-   "id": "a609acf50ad727762164e944c52872e8403279d6",
-   "title": "Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
-   "authors": [
-    "Federal Deposit Insurance Corporation"
-   ],
-   "venue": "Federal Register · Federal Deposit Insurance Corporation",
-   "tier": "regulatory",
-   "published": "2026-12-13",
-   "retrieved": "2026-12-13",
-   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25362.pdf",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "Consistent with the Paperwork Reduction Act of 1995 (PRA), the FDIC is publishing and invites comment in order to finalize new weekly and quarterly reporting forms and instructions associated with reporting requirements in 12 CFR part 350, which implements parts of the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act) with respect to FDIC-supervised permitted payment stablecoin issuers. The FDIC previously submitted the information collection associated with these forms to the Office of Management and Budget (OMB) for review and approval, as explained in the FDIC's combined final rule establishing 12 CFR part 350. The FDIC is now seeking comment before finalizing the content of the forms and instructions related to the information collection.",
-   "score": 4.5,
-   "matched": [
-    "stablecoin",
-    "payments"
-   ],
-   "source": "federal_register"
-  },
-  {
-   "id": "c43a0fa0d58761e96887c03a9aa5476cb673f7e0",
-   "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
-   "authors": [
-    "Federal Deposit Insurance Corporation"
-   ],
-   "venue": "Federal Register · Federal Deposit Insurance Corporation",
-   "tier": "regulatory",
-   "published": "2026-12-13",
-   "retrieved": "2026-12-13",
-   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25361.pdf",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment stablecoins through subsidiaries that, once approved, will be FDIC-supervised permitted payment stablecoin issuers (PPSIs); set certain prudential and risk management requirements and standards that will apply to PPSIs, as well as disclosure and reporting requirements; codify requirements for PPSIs and IDIs providing payment stablecoin-related custodial and safekeeping services; provide for adjustments to bank capital rules for IDIs consolidated with PPSI subsidiaries; clarify deposit insurance coverage rules applied to deposits that are identified as reserve assets for payment stablecoins and other stablecoins; and update certain other deposit insurance rules to clarify the treatment of tokenized deposits.",
-   "score": 4.5,
-   "matched": [
-    "stablecoin",
-    "payments"
-   ],
-   "source": "federal_register"
   },
   {
    "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
@@ -190,6 +265,68 @@
     "agent payments",
     "AI agent",
     "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "bb25f08231a1a3ef194110df6ba35d2375ee8a75",
+   "title": "Bitcoin rebounds to about $48,000, but sellers remain in control as Coinbase AI-agent payments mostly settle in USDC.",
+   "authors": [],
+   "venue": "Pluang",
+   "tier": "news",
+   "published": "2026-12-12",
+   "retrieved": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLS1VbmtqU0RMQnk0NElxMmpNZFhOd1J5RWpvTjdRQ3lPZzg1Yy13M2lEdlhrWngwbU52b1hWLTVQOUhVZ3FPSkxqeTR3R3JlUmMyX2xnaXRxYzJCcjJGTVNibm4xUlQ2NzRGdHVua21Na1hybS1wTllNa1pUNDJpaEV5a3RJeTNuU2ZEdG9abU5UVHEwRUE?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "162c484b2ee32d6d7113ea537a1ddd62e6e44055",
+   "title": "Shoppers Trust AI To Research, Not To Buy: What It Means for Agentic Commerce",
+   "authors": [],
+   "venue": "Circana",
+   "tier": "news",
+   "published": "2026-12-12",
+   "retrieved": "2026-12-12",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdnVuLTJ4Ymp6N1dWcElMdVZKOFNPWTRIalROa0F5NUFYRTNFeW4zTXNFNXNvN3VDYlpsSGVnVDFEXzc4SHNjVm0tM2xUYlRGOFRObFlIMTItbDh4eWQ4SDFqOE5wVEg1a0R4SGtMNlJUeS10TW10SjJNLVUxNFBCLWM3Ujk3NkRBSEFKeTNJVm9PbmFRd2xEbHpraHFiN2pjWldkdkJiZw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
+   "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
+   "authors": [],
+   "venue": "WWD",
+   "tier": "news",
+   "published": "2026-12-12",
+   "retrieved": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
    ],
    "source": "google_news"
   },
@@ -438,26 +575,6 @@
    "published": "2026-12-11",
    "retrieved": "2026-12-12",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHlldHMyMVY5bk56d0VlZ0F3TTlfMkdtMVZ2RWZTdjVnUGM1VTQ5bkRzVUVLRXV1TjF6Zjhrdmt4UGRLYnhZaFQ4ZnlKSnpCdTZsYldtWGhLOFUxMl9BS3BTeUZoMmc2THh6TjVXMFgxMGxRcEk0NGxDRG5SSEtCUWV1T0VkODh5YXkwbmNOUG5wN2loVjR5aUd2d1c0aU00MTRLUzZ2bXA?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 6.0,
-   "matched": [
-    "agentic commerce"
-   ],
-   "source": "google_news"
-  },
-  {
-   "id": "162c484b2ee32d6d7113ea537a1ddd62e6e44055",
-   "title": "Shoppers Trust AI To Research, Not To Buy: What It Means for Agentic Commerce",
-   "authors": [],
-   "venue": "Circana",
-   "tier": "news",
-   "published": "2026-12-11",
-   "retrieved": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdnVuLTJ4Ymp6N1dWcElMdVZKOFNPWTRIalROa0F5NUFYRTNFeW4zTXNFNXNvN3VDYlpsSGVnVDFEXzc4SHNjVm0tM2xUYlRGOFRObFlIMTItbDh4eWQ4SDFqOE5wVEg1a0R4SGtMNlJUeS10TW10SjJNLVUxNFBCLWM3Ujk3NkRBSEFKeTNJVm9PbmFRd2xEbHpraHFiN2pjWldkdkJiZw?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -725,14 +842,14 @@
    "source": "google_news"
   },
   {
-   "id": "5c75dd979111330fda572b73ec8096ac4c08c96a",
+   "id": "2c227b41210eb6f26334a6a0824fca93d26d9a73",
    "title": "Visa (V) Opens Card Programs To AI Agent Payments",
    "authors": [],
    "venue": "Simply Wall St",
    "tier": "news",
    "published": "2026-12-10",
    "retrieved": "2026-12-11",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbVIyY1NYaXFsX0pyWlFUQ2tmRDdnZkNwZGk4YjhtSlB4b3ktU05iMlF1R0I3VEhMRkFfaGlRcUxpbmZjTnhmVkNWbmpveGpDRmpRODAyV3hXZmcxTU1vdkZxckJWTGpHVEcyZG9tUTNkeUI2czI4SUplazYybnNMWGF4elVfb3BfVG9TUXRmVk81dlFmTEU1S1pGazdwZk5JUXhiZS1qYTlxWjFJZ2F0TF9nTThsYldkMlVaLTV2R0vSAcABQVVfeXFMTW1SMmNTWGlxbF9KclpRVENrZkQ3Z2ZDcGRpOGI4bUpQeG95LVNOYjJRdUdCN1RITEZBX2hpUXFMaW5mY054ZlZDVm5qb3hqQ0ZqUTgwMld4V2ZnMU1Nb3ZGcXJCVkxqR1RHMmRvbVEzZHlCNnMyOElKZWs2Mm5zTFhheHpVX29wX1RvU1F0ZlZPNXZRZkxFNUtaRms3cGZOSVF4YmUtamE5cVoxSWdhdExfZ004bGJXZDJVWi01dkdL?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOEwtVF9TY0UzYWZDaVFhWGJTaktVNGRTSUdGeHl4UFhLQ1AxVlNuUF8xNndUNjlTeEtncnZtUDVENFhuTGlkV2E1TXNVRjR1NTBOZWI2b0N3TGVleXJyeHNZdmZ4cTBlQlNGX0J5Q3ZSWGtRNFRWRVZRV1l0NVVWTG14aXZuWmtXa2ZMQzd3V1FJNlp3TGR0YnFUeW5xRFdMRnRpYU1vUmkwLTZlaS0yWE9Uckt2akNBelFR0gHAAUFVX3lxTE1tUjJjU1hpcWxfSnJaUVRDa2ZEN2dmQ3BkaThiOG1KUHhveS1TTmIyUXVHQjdUSExGQV9oaVFxTGluZmNOeGZWQ1Zuam94akNGalE4MDJXeFdmZzFNTW92RnFyQlZMakdURzJkb21RM2R5QjZzMjhJSmVrNjJuc0xYYXh6VV9vcF9Ub1NRdGZWTzV2UWZMRTVLWkZrN3BmTklReGJlLWphOXFaMUlnYXRMX2dNOGxiV2QyVVotNXZHSw?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -1180,26 +1297,6 @@
    "published": "2026-12-10",
    "retrieved": "2026-12-11",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenFuQU1EY2hFbGVwUVNoZlpqTHRONDB4bzJCLVlVQkhLaXVTMG5hSldEaXZ4MGEtdHhjejZQbjZLYVZ1MEFHc0M0RzNmWXFUS01jcldpRVRGYUVydWhxYVBjN0hvYzduS1ZEdE9ITXM3VENVelJoVU9UMEtXQUFxakpCNk5xOEhVSi1WWGVVX1R4dXk4bllOZTcwN08wb3lRYm8w?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 6.0,
-   "matched": [
-    "agentic commerce"
-   ],
-   "source": "google_news"
-  },
-  {
-   "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
-   "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
-   "authors": [],
-   "venue": "WWD",
-   "tier": "news",
-   "published": "2026-12-10",
-   "retrieved": "2026-11-19",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -2610,14 +2707,14 @@
    "source": "google_news"
   },
   {
-   "id": "b3c2de7fe9c56bd8cfeaf2e7fbb5efeb18f7c3f9",
+   "id": "ae84e01b47f253afe86dbd465bed63c44d726d94",
    "title": "Cloudflare launches Wallets for stablecoin storage and AI agent payments",
    "authors": [],
-   "venue": "TradingView",
+   "venue": "Crypto Briefing",
    "tier": "news",
    "published": "2026-12-08",
    "retrieved": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWDNmcFlzN2lFZkp2WmVrTXpQS3hYQXNoNmw0amd4ZXI4ZDF4NlREMFBGZTZmYmRWcVZ2UUdna3ZySkJVZG1rMWw1NHhCQ2wzOGRHaEM2aldoZGx1NUJyODd0SWlYcWFPTTZ3TExCWlotSjBDNkpyWHNkSkt6d1ZoYUFpWnNBOUVqbUtKZEM4amItWjA1eDNGRDk2cDhfSnp6WURRdm53OF9HX3ZaZ2V2cm52WEJuVk5yM3hLb3FBTGN3SjdjSXlfUUtFZ1ZsQVI0cEJV?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWjhGRjNZVGF1Qk96V0lHZGdaOHkxeV8wVUxEcEZrTmVhVkVZSDYyUlJaR2tXSkcwYWNDVkx5d2JfVEhpXzBhelA0UGZSakRzSkNxdm5hRFNEOEJPVnRtczZ5NWJLdlpmaVh4elNRMWRKTEIxM3RPa2pDZndEVlh3UkJR?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -4011,14 +4108,14 @@
    "source": "google_news"
   },
   {
-   "id": "a883f36cd674d6811cfee01bf6b279d36c16894d",
+   "id": "c280ea49dd7e4e5e1c49f6c8ed029a4283304b03",
    "title": "Market One Investor Update Feature on The Globe and Mail: Agentic Commerce Comes to Auto Lending and Financial Planning with FUTR Corp.",
    "authors": [],
-   "venue": "TradingView",
+   "venue": "www.marketscreener.com",
    "tier": "news",
    "published": "2026-12-07",
    "retrieved": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdjJLRkZ0QkUwQTdmLV9hQkpXODZjcGJHeXgwVTdyQXlPclF0a05HTFl2bUJQNDJ2SjA0QlJrNUNrWXllc1RDU0xUaW4tRHExcWlQWDlHeVZBanQ0X3EwMVRnbW51R3VwYVV4Tmo4b0pDUjFIVTc1RFpSb18tLXZIcmFEdzE2cGozaWJBWmZVRXREd0xwbUdpWHRpSllZVzhEODRJWTJONmptcTFpT0ZoX1RlX3g2WEUwakJPb2tJbm80a3NJWmtlZmNNbTVEVWh1NFo2OHBaY09ZNTFPV3Y1YXRSbDZPU19Ka1FHdDg1bVpKd2ZhU1J3Y0pDVzhFVmRCLS1Gb3RFQkZUS1Q2blN4SzBEY2JRR1o5OExJWHFqaXlBdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNzIyRGwzZUZ3bXJyZGJ2SWhOek5INHJzVHZzNDhRYmoxanRrbDF0Yzl2TUFYWW1CdnVaUlBscWJUOWlVUUxCbTNuSlhHTmNodVFSa3k0OU80MlBjdWR2VDVKZjljcFVoUWphSzhzaFdCMEtud1k5OEE3akdSb2p1UlY5NW4wWk04TU9jOGo2MXRwRHJaazlweUszZVJHdHQyYlJwaE04eHdTd1BIcF9aQUZjUjFVU3p1V2JBak1RTTdMQjJZblkwVnQxVGhtVFdxRktFeS1VbFhfUjBQNzhCU1h6blFJb0E?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -19388,54 +19485,6 @@
    "matched": [
     "autonomous agents economics",
     "AI agent"
-   ],
-   "source": "arxiv"
-  },
-  {
-   "id": "03d4b40a00c46319b96c3a63b2465992aa72e0ca",
-   "title": "Authorization Architectures for Tool-Using AI Agents",
-   "authors": [
-    "Rakesh Kumar Surapani",
-    "Pradeep Kumar Dolabehera Kakitapelli",
-    "Arun Morampudi",
-    "Praveena Padi"
-   ],
-   "venue": "arXiv cs.CR",
-   "tier": "preprint",
-   "published": "2026-09-14",
-   "retrieved": "2026-11-19",
-   "url": "https://arxiv.org/abs/2609.15906",
-   "pdf_url": "https://arxiv.org/pdf/2609.15906",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "Tool-using artificial intelligence (AI) agents, systems that autonomously invoke application programming interfaces (APIs), databases, browsers, and inter-agent protocols such as the Model Context Protocol (MCP), are becoming production infrastructure. Yet the security model governing when an agent is authorized to act on a human's behalf remains underdeveloped. Trustworthy human-AI systems require that every consequential agent action be traceable to a human principal, bounded by what that human actually delegated, and contestable after the fact; few documented deployments satisfy all three properties reliably and end to end. Existing literature addresses fragments of this problem in isolation, credential management for non-human identities, classical access control models, prompt injection, and audit trails, while giving little attention to the authorization decision point itself, the moment a tool invocation occurs, and mechanisms that make that decision correct, enforceable, and accountable. This review introduces a principal hierarchy spanning human user, operator/deployer, orchestrator agent, sub-agent, and tool endpoint as an organizing framework, and examines five interdependent layers: agent identity and credential lifecycle; delegation and scope propagation across multi-hop chains; runtime enforcement and just-in-time authorization at policy enforcement points (PEPs); prompt injection as an authorization bypass that breaks the principal hierarchy; and auditability, provenance, and non-repudiation. Drawing on a structured narrative review of 89 primary sources screened from approximately 180 candidates published between 2023 and 2026, we propose seven structural requirements, derive a four-layer reference architecture, apply the requirements to three deployable reference configurations, and identify runtime enforcement and aggregation bounds as the principal unresolved gaps.",
-   "score": 4.5,
-   "matched": [
-    "agent identity",
-    "AI agent"
-   ],
-   "source": "arxiv"
-  },
-  {
-   "id": "be0ea671bb32871584018d64b4b8e9a20d51c0be",
-   "title": "A prelude to the theory of Real-World Asset (RWA) Tokenization",
-   "authors": [
-    "Wenpin Tang"
-   ],
-   "venue": "arXiv econ.GN",
-   "tier": "preprint",
-   "published": "2026-09-14",
-   "retrieved": "2026-11-19",
-   "url": "https://arxiv.org/abs/2609.15797",
-   "pdf_url": "https://arxiv.org/pdf/2609.15797",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "We provide an introduction to real-world asset (RWA) tokenization, and develop two economic models connecting this emerging market to classical financial theory. In search for a theory of RWA tokenization, we classify RWA tokenization according to the role of the underlying asset, distinguishing standard RWA tokenization, stablecoins, and Digital Asset Treasuries (DATs). Our first model connects tokenization with security design under asymmetric information. Continuous secondary-market trading generates information recovery, reducing adverse-selection costs over time and affecting both the issuance price and the optimal tokenization design. Our second model develops a dynamic corporate-finance framework for DATs, in which market valuation, capital-market financing, and crypto accumulation interact endogenously. We characterize the optimal issuance policy and illustrate the model using \\texttt{Strategy} as a case study. A few directions for future research are discussed, providing a starting point for further theoretical and empirical study of RWA markets.",
-   "score": 3.5,
-   "matched": [
-    "stablecoin"
    ],
    "source": "arxiv"
   }
