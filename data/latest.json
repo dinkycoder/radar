@@ -1,14 +1,63 @@
 {
- "generated_at": "2026-12-16T04:59:07Z",
- "errors": [],
+ "generated_at": "2026-12-16T20:13:10Z",
+ "errors": [
+  {
+   "source": "arxiv",
+   "error": "HTTPFailure: HTTP 429 from export.arxiv.org"
+  }
+ ],
  "counts": {
-  "peer_reviewed": 123,
+  "peer_reviewed": 124,
   "preprint": 199,
   "institutional": 5,
-  "news": 613,
+  "news": 632,
   "regulatory": 11
  },
  "items": [
+  {
+   "id": "fbb389436ea137ba94bbafc04a9e834839bc9741",
+   "title": "Celent Highlights Know Your Agent as a Key Layer in Agentic Commerce Fraud Prevention",
+   "authors": [],
+   "venue": "Yahoo! Finance Canada",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZG9mME9TbGdMR0JtU2Jta2dPLTBoMVR4VFpPWFNWMlJ4REhrcGpsdk1LbDhmVHlOZU41SDRxbVlkaUNqSExDa0tFcFFlY0hBOVBoMS1aWTNxMjAyZGhHTWRSdUh0UmRfRW50QVJvdlh2UXNZRjZ2TGN5R3AyRk9tSkIzbHlsdDNO?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 11.0,
+   "matched": [
+    "agentic commerce",
+    "know your agent"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "61e34dc7891098c9bb117ba72340a4ad2efe2787",
+   "title": "Shiba Inu (SHIB) Joins AI Agent Economy as First x402 Payment Settles on Shibarium",
+   "authors": [],
+   "venue": "Cryptonews.net",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uLTl2VzAxRXhHTmsxeERpd19EdVI1UW5MMDZBVlpFYlhxbzlGSTdkR3RSZW1UWTBlQ0FyZmVtZlhDZkFIN0Nud3ZqUU9rbm9KM21mU1RmMmQ1UQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 10.5,
+   "matched": [
+    "x402",
+    "autonomous agents economics",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
   {
    "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
    "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
@@ -57,6 +106,230 @@
    "source": "openalex"
   },
   {
+   "id": "bf1b2d051a349f45ef661bb1874b6bf9976b89d4",
+   "title": "Shiba Inu Brings x402 AI Payments to Shibarium With First Settled Transaction",
+   "authors": [],
+   "venue": "Hokanews",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNllfZWhFYkJIUDNQVTNuOVRNS3U3VjVRT1lRa2xCSFkzSWQ3dWJ3V0VJeVRFeEZBN2FlMVI4SzQ5NDdoTkpldG5FaVRpbDFvdFNUaFUtTDRQR0xVYWN6ODFuZUFNd3VxNDJncS1lMndoRUVSXzNLdl80OVhuaG8?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "x402",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "52ee9f70b40aeed05b4e17d937b159002f46f88e",
+   "title": "Coinflow raises $42M Series B to settle AI agent payments faster",
+   "authors": [],
+   "venue": "Dealroom",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZGV5bXFVQlh3N3hpU3J0YTlNZlBkdjBpSmctRzc2cFNiT1JZQ1k3YVpiTlVWRVMtV2hWZXpOUmk0UFZTTHRZTGI4dVhFNXVyLU5peFctaU1xVzdUZS1qYVphWTZjbUs3dmRUcTVnZmVCMnFhdndpSnlmYW1tZlkzbEpJYmUxQ0N5OHNvTmhWc0xST3NRckoyRTdmWjc3dw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "01e7ce7090ececeb13e6ca34b774fa0ed657a7e5",
+   "title": "Agentic Commerce Puts AI Shopping Agents at the Online Checkout",
+   "authors": [],
+   "venue": "openPR.com",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWURmUm96Xy1SYkZYbV9ESU1scDJxVEZLOHJvNE0tbDVfVFVUX2tsbURQY29tT1Z3cDg5OXJZNnNIajJIRUNXNWF2b3dxd29NRWpNVksyeFJhN0NJalNfd05aeUtsUEJjamt4ZHJzZmlfTDIzcUdrVm8wblA3QTdmdVkwcExmZzMzUzBmSVVISE1SSWFuU3FLUUdhYU9Uc0Y5?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "438d7edbd412ac2ff50faa7f7c4a04e1acf64bcf",
+   "title": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce",
+   "authors": [],
+   "venue": "Finextra Research",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdHJmaHpuYlVwMHRrUUpIRXpBQzJrNVJRSmRncEN3MEl0d0RIMzVqc1RjckRaY2pjSllkSGpOUUFYc2ZNS2NfR1J6bjBrZ3hQNDJPeTZMWE1WMXB5Q2dla0RmcE0zNXdQM01nWGRYeHZic3Ftc0o4dTkzVExvU0pEMUxuTjEwWFNRbGRuZkoxdE02RTdxNDFRQjc4TGhRc3BpbzREMHUxdmk5VXlteld4QmZmZDgwQTdhWjBpRUlxY19na3lTem1maEp3?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "58d2d9f8d65e281ecfb505a43e8db071680b05e6",
+   "title": "Spotlight on agentic commerce: Selling in an agentic world (via Passle)",
+   "authors": [],
+   "venue": "Bristows",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1hNWm1pWk9CS2JNTnotTmdBN1hwRGNob3kyeEdiSnctYUxDLTdZb1NqQXJveEY4SHRVZnNiOVowWS1GR0t2N0NCTlk5SlkyRzBuc0JQZUlLS0VOUUs0ZXlXQlZNeEN3ZzZncFpTQWZjRFc5bGNFdUM0d0VaSXlLck9xYk52TnpuZ0ZHWUxXOVFKUnpuWWxQQnZ0ZmptT3ZjeGNnNWV2R0pMbmZI?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "58bd147d3ef79f7bf0a72b340f48950a950b293f",
+   "title": "Meta Muse Lands in India: The Agentic Commerce Land-Grab Begins",
+   "authors": [],
+   "venue": "The Futurum Group",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVzdLaFZtcEViS3JZZ2x4enZGQW1MSEg3RUdkOTRjczdjYmV6aHhadWtBd2JMVk11Nk9PZ2E1d1dkQms5S0loTmtYS1FzcnZjTGQ5NW4tUV9pOS1SV2JTMmtxTUgza083Q3VSOUdFMEE1WUpubjdmMFQzbmRiekxja1hqaVVPeXpYVkwzLXF0SWVCTlZqOHZCTXR0cDB5dw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "b06b415479f13ab5a4403c71f63fdff8e6ad328e",
+   "title": "Macaroon Network Scales MCP Infrastructure and API Security to Power Agentic Commerce on Shopify + Video",
+   "authors": [],
+   "venue": "Howl.Link",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4ycmlxa1hYQVhENXRUR3hoOEdkOHpNQ0FQbGVjYURhN3EyN29ETkZ3M2NCTmxHRU1JenZB?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "bc4f759d6f19cf5391c34bd3df04a63c20636cfa",
+   "title": "Liability and Know Your Agent",
+   "authors": [],
+   "venue": "The Paypers",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc1JUWGZtYlNwdlpCS0lRV2k2b083djJEbVRtSXp4blk2M1ZoaUxoXzVianh3SllmcW5JbGlTcGVaRjZEMWRBWnZTX19rbDF6ekZvaV9UUDBzSm5qaVFLZGpyUV8yVzgzdWFxMUROTGpNd3EzSlpXVUZmVG5PY3otRFZxb2diUGNaMVhiN2V6c1RpVHZQRWZyY29LNUtfcmlDMWNuQXdqNVhKd2JJMUQ2eQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "know your agent"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
+   "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
+   "authors": [],
+   "venue": "WWD",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "58189fd94309e79f093d4e1d05e2b24811b57891",
+   "title": "Experian's Agent Trust framework examined in Celent report on agentic commerce fraud risks",
+   "authors": [],
+   "venue": "marketscreener.com",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWmx0UUx5aHFxT3hkX3g5dV9yRlNWVmZHZll6ZlA1LWZreEZTYUF6eXc2czBTczhxLVNDakVzWmhTT2dKYkFTYW9pR1h3N052LVpsTTBPMUU2czg4UE0ybmU2UE5xTHhMRFppb1NVd0d4N0VFMzFRS2tHWFp5MkRYREgzeldhN19oVDl4XzVWOEN6RUFiT2UtUVNGbDh5c19Nb2pBRjRteWY2dU9LUG96WGRFSHZyYkxWcXdLenRrZnk5c0hRbV9qNW5lMTB2aklPVUl4cTFtejRyTEE?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "cb034fa4b5f4c8abc050f71473e61d98bcbed575",
+   "title": "Adobe Rolls Out Agentic Commerce Suite as Shares Slide and FY2027 Growth Guidance Disappoints",
+   "authors": [],
+   "venue": "BigGo Finance",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuQU52c2FaQWtaTUhUWkluRFoxT0tnaVowVTlHelJsc211NHY1UlU3QmxKVFZySTF0cXVFQ1N2RmFreHNQQmIwcUFaRE9UTlZxV0tYWm5HOXNEdkxKVmVZcEVEVVFjeF92SkpPZ3FXelpHbXF3UGc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
    "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
    "authors": [
@@ -79,6 +352,48 @@
     "AI agent"
    ],
    "source": "openalex"
+  },
+  {
+   "id": "119453fc142900a2f267290e8a8a79428d68993e",
+   "title": "a16z Frontier's 2027 Big Ideas Drops Stablecoins, Bets Big on AI Agents",
+   "authors": [],
+   "venue": "BigGo Finance",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvNzNWRW1MVmcxNTJyZ2JHOFEwVWhYN2pQeWxISVZfXzB1T2Q4THhfcXpvQUxBdjBvTW9MVGNnOFlGbElNRmROcHJ5eEFHbjR5R09Ca3AxNnhLYTd4ZHNHTHBkMmM4amozMjU1Z2RvRUI5OGlFbnc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "AI agent"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "d6af4b620c859ac085eaf62cfb5b73823b05f707",
+   "title": "Stablecoin startup Coinflow raises $42 million to speed up payouts for AI agent shopping",
+   "authors": [],
+   "venue": "Fortune",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdUJGcDQ3am9hSDZnTWlWbHZNRllQMHZGMWxQRnRyeEllOVZ5YjFoLWZlMmlIUmFGeXJpcjRRYzZyZkpDRS13T21KcVhNZHpBQjdMVjhTUE9EWmZ2X0FJYkkyNUQ5clVvUUFXRkZuVnFyREZDX1E2VklpQnMzeTBNZUhGNlNqV1I0ai1WRHRkckg4enhiWVVQU2tLSjZhQQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "AI agent"
+   ],
+   "source": "google_news"
   },
   {
    "id": "94677c072ea69d2c3df422c37cbde79726a85dc0",
@@ -124,6 +439,27 @@
    "source": "openalex"
   },
   {
+   "id": "8ecf7d294e5e44d459d247d06e9437787f9c272b",
+   "title": "Coinflow raises $42 million to settle merchant payments through stablecoins",
+   "authors": [],
+   "venue": "Crypto Briefing",
+   "tier": "news",
+   "published": "2026-12-16",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HSmxEdmlaRmNyUXpXR3FuaThMMkxoeV90UklsUGNtQ08xWHhqUDMtNjJsaUNnTFRKYzFWbTVyRDd1bHhDcVF1U09RTDdXX1E1Rkx3eXA1cjFxQkNEcEhPSHE4d2FSb0tYRTlmbm1weVZSdTJHb0pka0FqR3VFNWs?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "8dcd1ca9f9d11322a23a240f21e8b99005e7ea86",
    "title": "Roundhouse AI Launches Platform for AI Agent Commerce",
    "authors": [],
@@ -162,6 +498,27 @@
    "matched": [
     "stablecoin settlement",
     "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "960f8f0e7c24b448840d796f734498ceafcf5d69",
+   "title": "Emirates NBD becomes first bank in region to launch agentic commerce capabilities and payment passkeys",
+   "authors": [],
+   "venue": "مينا تك",
+   "tier": "news",
+   "published": "2026-12-15",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS0VMTjVYakVETjVQdlNzTzRpWU1ycS1ucXNaeUpmZThCTHo3LWtDdmVjd1lfRFgzSUw5Y2tYa1g3dHI5ZVpSSUpwREhJbDV3eEh1ZmpIR19LLUh5a1BqbjFRNXRGdEwwMnhUbnJySHJvbnJfWGhDYWZBbEtIVDNuS1ZQVFI4ekNxTkRjMTFyczB6X3dhTHp5cGtLV3M4ZHRIdldDRXNvanpUeWt6N1lXQXlGSks2Y0x5NzM0ZnlqZWtLYWZiVUE?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
     "payments"
    ],
    "source": "google_news"
@@ -410,6 +767,28 @@
    "source": "google_news"
   },
   {
+   "id": "d1a24bb9c5a5d688ca32d1ce55a52253a7366f69",
+   "title": "The Evolution of Cryptocurrencies as an Alternative to the Traditional Monetary System",
+   "authors": [
+    "Jean-pierre N. Mulumba"
+   ],
+   "venue": "Revue Congo Research Papers",
+   "tier": "peer_reviewed",
+   "published": "2026-12-15",
+   "retrieved": "2026-12-16",
+   "url": "https://doi.org/10.59937/crp.ectm2639",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Résumé Une cryptomonnaie peut-elle remplacer une monnaie nationale si les commerçants l’acceptent tout en continuant à fixer leurs prix en monnaie nationale ? Cette revue narrative examine comment l’évolution des cryptomonnaies modifie les possibilités de substitution monétaire. Elle mobilise des travaux de théorie monétaire, des études empiriques, des rapports institutionnels et des documents techniques pour comparer la monnaie conventionnelle, le bitcoin et les stablecoins selon sept dimensions. L’analyse distingue l’actif transféré, l’unité dans laquelle les obligations sont exprimées et les institutions qui supportent les pertes. Le bitcoin permet de transférer de la valeur sans prestataire de compte commun, mais les fluctuations de son cours exposent les ménages et les commerçants à des variations de pouvoir d’achat. Lorsque la parité est maintenue, les stablecoins atténuent ce risque par rapport à la monnaie de référence. Ils dépendent toutefois de la gestion des réserves et des conditions de remboursement. Pour les transferts transfrontaliers, le gain du bénéficiaire dépend des frais de conversion et de l’accès à la monnaie locale. La coexistence des systèmes paraît plus plausible que le remplacement intégral des monnaies nationales. Pour évaluer l’adoption monétaire, il importe notamment de déterminer dans quelle unité les ménages et les entreprises fixent les prix, négocient les salaires et contractent des dettes.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
    "id": "349c8ff9330fb2a0b5f1e63006a31eccdab0fa46",
    "title": "AI agent identity and authorization emerge as priorities for digital commerce in 2027",
    "authors": [],
@@ -486,7 +865,7 @@
    "published": "2026-12-14",
    "retrieved": "2026-12-15",
    "url": "https://doi.org/10.3390/fintech5040119",
-   "pdf_url": null,
+   "pdf_url": "https://www.mdpi.com/2674-1032/5/4/119/pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -497,7 +876,7 @@
     "AI agent",
     "payments"
    ],
-   "source": "crossref"
+   "source": "openalex"
   },
   {
    "id": "de03ed4f4773f64975e8221eb72cea22bc3bc718",
@@ -535,7 +914,7 @@
    "published": "2026-12-14",
    "retrieved": "2026-12-16",
    "url": "https://doi.org/10.5281/zenodo.25214736",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25214737/files/SOVEREIGN_CONZETIAN_WHITE_PAPER_v3.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -671,34 +1050,14 @@
    "source": "google_news"
   },
   {
-   "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
-   "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
-   "authors": [],
-   "venue": "WWD",
-   "tier": "news",
-   "published": "2026-12-14",
-   "retrieved": "2026-11-19",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 6.0,
-   "matched": [
-    "agentic commerce"
-   ],
-   "source": "google_news"
-  },
-  {
-   "id": "6ee0518e3201acded678c45661792c0660c78674",
+   "id": "9bfc54a04313aa9a0d57b19e2b1492127a135efb",
    "title": "Beyond Menu Selects Gett to Bring Its 14,000+ Restaurants Into the Agentic Commerce Era",
    "authors": [],
-   "venue": "Yahoo Finance",
+   "venue": "01net",
    "tier": "news",
    "published": "2026-12-14",
    "retrieved": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZmM1ZVBTMWNxeG04NXh4eWdWVklDZzEtNklzbVlsQmlaM3N2djFRMThIRVhoZmQ1UXJ1OGZVSjVGNWg5eVdSV0xuVWJqbnd6Q1ZWOGtEY1RFME4tbkJmNFZEWGVQLTRjbm1XNlhFeHlsQVh1aE5yMW9oNVNYNmF3LTJGUTdkc1Vnck96ZU55b0ZmZGNzSDNHY0pEcw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVldBdFVweFFONmhwMDkxNXVOdlJ5SjQ0aUtEb0UwZnVFdFhEQkQxdUFWMzl5V0lORS1hYmhYOHNGWkRORnQ1cXZ5T3d2b0h4dWlwTjFvZXZSTDE3aWhTWU55RlhwVW5JenBMaTE3aE5UMDItUjZSQld3Y2N0QmQ3LUoyQlVtT3c3aktYdC1UcEVKSXJjSm9idEoxUDFNWG9uamR2NXZlVG9mZDg?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -796,7 +1155,7 @@
    "id": "3e5007cc378eaa6827b55538776a9130fe0ba47a",
    "title": "Visa Opens Direct Applications for U.S. AI Agent Wallet",
    "authors": [],
-   "venue": "TOKENPOST",
+   "venue": "www.tokenpost.com",
    "tier": "news",
    "published": "2026-12-14",
    "retrieved": "2026-12-15",
@@ -905,7 +1264,7 @@
    "source": "openalex"
   },
   {
-   "id": "21efb8c8200ab581d2852df0c353308f1ee3ebe4",
+   "id": "8815788f65618ec4a369154606b73bddecb38697",
    "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
    "authors": [
     "Aravindan Ilango",
@@ -916,11 +1275,11 @@
     "Aparup Banerjee",
     "Syamla Bandla"
    ],
-   "venue": "arXiv cs.AI",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-12-14",
    "retrieved": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.21445",
+   "url": "https://doi.org/10.48550/arxiv.2612.21445",
    "pdf_url": "https://arxiv.org/pdf/2612.21445",
    "html_url": null,
    "embeddable": true,
@@ -931,7 +1290,7 @@
     "agent identity",
     "AI agent"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "c43a0fa0d58761e96887c03a9aa5476cb673f7e0",
@@ -1122,7 +1481,7 @@
    "published": "2026-12-14",
    "retrieved": "2026-12-16",
    "url": "https://doi.org/10.5281/zenodo.25180994",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25180995/files/Stablecoins%20as%20a%20Modern%20Form%20of%20Private%20Money%20and%20Associated%20Financial%20and%20Systemic%20Risks.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1145,7 +1504,7 @@
    "published": "2026-12-14",
    "retrieved": "2026-12-16",
    "url": "https://doi.org/10.4467/22996834flr.26.013.24638",
-   "pdf_url": null,
+   "pdf_url": "https://ejournals.eu/en/journal_article_files/full_text/01a273fe-388b-70c1-a2d7-152f0492ac87/download",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1213,7 +1572,7 @@
    "published": "2026-12-14",
    "retrieved": "2026-12-16",
    "url": "https://doi.org/10.5281/zenodo.25198448",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25198449/files/green%20fox44.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1269,21 +1628,42 @@
    "source": "openalex"
   },
   {
-   "id": "838b971b59ed4087211256bb3b0d326846f9a0a4",
+   "id": "e6c8a83819051a251247b38845e64b4409144106",
+   "title": "Payments, Stablecoins, 23-Hour Trading And More Digital Assets Thoughts Of The Week",
+   "authors": [],
+   "venue": "Crowdfund Insider",
+   "tier": "news",
+   "published": "2026-12-14",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdTR2NkJaY3VQbklIX3pUVHpidWhIUnFnUHZUVnFIRU0ySUdIbmpGSHdRU29wVkZCWXRhZkNsU1AwMk9sa3FmenJGNFNxN3NPc3hOS0NBTGhSRW1xNDNabHQ0OFk0LVdZX3Bja0s0X1dCNUEtZGlfazBEdWhqOTZSOGdLQTJoc1AtRmJvTFg1NEJ2SGRzZ2VuZ1FBSE5OVjRuOWo5cVZZOXdkY3dncGRPV1pxWERmU3p4VE53Q0Z0RkxJOTY2OU9LRDJR?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "34b5e3b9e71ce722453f418efac37691bd6700e2",
    "title": "Measuring Stablecoin Activity Under Hybrid Accounts: Classification, Counting Granularity, and Out-of-Time Stability on Ethereum",
    "authors": [
-    "Zhang Sheng",
+    "Sheng Zhang",
     "Benrui Chen",
     "Shengrong Zhu",
     "Yiran Huang",
     "Shengchen Duan",
     "Shen Wang"
    ],
-   "venue": "arXiv cs.CR",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-12-14",
    "retrieved": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.22128",
+   "url": "https://doi.org/10.48550/arxiv.2612.22128",
    "pdf_url": "https://arxiv.org/pdf/2612.22128",
    "html_url": null,
    "embeddable": true,
@@ -1293,7 +1673,7 @@
    "matched": [
     "stablecoin"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "a138fc8f1d498f7226752f27ccfb176ad6ff2769",
@@ -1359,6 +1739,27 @@
    "source": "google_news"
   },
   {
+   "id": "39a46e0bcd64be3e4c9945aa55bab412a0765e82",
+   "title": "2027 Payments Predictions: AI Shopping, Fraud and Stablecoins",
+   "authors": [],
+   "venue": "Financial IT",
+   "tier": "news",
+   "published": "2026-12-14",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHVCOGsxMUdiaFpZZGpkemt5eEFBbDRtSEktRDh5SUJjT3dJX25YMHBheFRzTlc4eXgtaUtDN2poajZTMjRNckdVMWVoREZQV0pkZTBmMi13QjJnZjdNdHNjdmJOWC1KN1NZWUpGQ3FDXzEwUGVramd0WHR2a2s1eDJFbzJWX1NqRDNBTjdZZUFrME8tNDNFSjVEVnhxZw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "4719864a68dc37b6231b70932e393aad575fcddb",
    "title": "Proof of Mandate: The Missing Authorization Layer of the Agent Economy",
    "authors": [
@@ -1385,7 +1786,7 @@
    "source": "openalex"
   },
   {
-   "id": "68c7af283c3f9700564016978e222e4eacf66e7d",
+   "id": "c1942981c42ff7e5c4a63ce2300e682659c34732",
    "title": "Beyond Payment Verification: A Lifecycle Relational Security Analysis of Agentic Payment Protocols",
    "authors": [
     "Yihang Huang",
@@ -1395,11 +1796,11 @@
     "Cong Wang",
     "Wei-Bin Lee"
    ],
-   "venue": "arXiv cs.CR",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-12-13",
    "retrieved": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.20927",
+   "url": "https://doi.org/10.48550/arxiv.2612.20927",
    "pdf_url": "https://arxiv.org/pdf/2612.20927",
    "html_url": null,
    "embeddable": true,
@@ -1412,7 +1813,7 @@
     "AP2",
     "payments"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "0bce1b5f82ebadb50a1650cc67238044300544a8",
@@ -2756,14 +3157,14 @@
    "source": "google_news"
   },
   {
-   "id": "2118e65ceb2262d2b316d3f430a76a1a58e01232",
+   "id": "e2afb5fc0b2c0ef1a41884d63833fa038d69b9f3",
    "title": "Agentic Shopping: How It Works and How to Prepare (2027)",
    "authors": [],
    "venue": "Shopify",
    "tier": "news",
    "published": "2026-12-10",
    "retrieved": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzOWlkMEhOR0Rpd21UT1o5MGl0TXgtSWU2NmpMQ3M0LVNfREJuVEdIVFd3V1RxLXpYZ3hFRzdFVFlHN3pXXzFrbVg4SzFsQ1FhMVVjOFc5cEo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zMmZXcGItckp3RERJS25uclZfVjluV2R6Rm1sMEJWUHhMdWxFQ3pLbm1oanVxaHVvWkxSWUY2V1JhVW0yeHNtaGt2UEtIeWVJNW5QZjE5cjExbDRU?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -4124,6 +4525,27 @@
     "payments"
    ],
    "source": "openalex"
+  },
+  {
+   "id": "4346882a70d086e448a6311f6a3e079006f18bee",
+   "title": "Dollar Stablecoins Penetrate Dongdaemun Retail District as OKX Gift Card Payments Take Hold, While Won-Backed Coin Legislation Stalls",
+   "authors": [],
+   "venue": "BigGo Finance",
+   "tier": "news",
+   "published": "2026-12-09",
+   "retrieved": "2026-12-16",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZR3ZldktvRlFwc0dQMnR0ai1qcmNFczF6RWhyUTJyMkllLTF1MlpSWmpGRG9HRXdZNTRJNUxueFhia1M5d2NSTXMyYklqQThvSWhMcWdqQXdhM2xJbkdsY0k4Z0hpMmxWMGx4V1Uyc082cWVVWXc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
   },
   {
    "id": "d6775e2a1010005b0bda9bbcb7f003b1b14a0cec",
