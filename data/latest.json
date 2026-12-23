@@ -1,14 +1,433 @@
 {
- "generated_at": "2026-12-22T17:54:42Z",
+ "generated_at": "2026-12-23T17:48:08Z",
  "errors": [],
  "counts": {
-  "peer_reviewed": 140,
-  "preprint": 227,
+  "peer_reviewed": 144,
+  "preprint": 244,
   "institutional": 5,
-  "news": 736,
+  "news": 760,
   "regulatory": 11
  },
  "items": [
+  {
+   "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
+   "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
+   "authors": [
+    "Sarkawt Ali Ahmed Al-Dawoodii",
+    "Veronika Svatošová"
+   ],
+   "venue": "Journal of Business Sectors",
+   "tier": "peer_reviewed",
+   "published": "2026-12-23",
+   "retrieved": "2026-11-20",
+   "url": "https://doi.org/10.62222/krva3141",
+   "pdf_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_df3f9250b1544c17b28297665d9182b0.pdf",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Research background: Artificial intelligence is shifting online shopping from recommendation-based assistance towards delegated search, comparison, configuration, and, in emerging cases, transaction execution. For SMEs, this transition may expand market access while simultaneously creating new forms of algorithmic gatekeeping and platform dependence. Purpose of the article: This integrative review develops a theory-informed explanation of how agentic commerce may affect SME competitiveness. Competitiveness is conceptualised as the joint ability to capture agent-mediated demand while preserving strategic option value, customer access, and bargaining autonomy over time. Methods: Seventeen documented OpenAlex title-and-abstract queries were used to identify English-language journal articles published between 2015 and July 2026. Following deduplication and eligibility screening, 117 Scopus- and/or Web of Science-indexed articles were reviewed in full, comprising 82 consumer-agent studies and 35 SME-platform studies. A concept-centric synthesis was conducted using dynamic capabilities and resource dependence as the principal theoretical lenses. The review does not claim exhaustive coverage or pooled causal effects, as the discovery process relied on a single source and only one record was identified through direct merchant-bridge queries. Claims were therefore calibrated according to evidential directness, convergence across research designs, and proximity to the outcome of interest. Findings & Value added: The synthesis identifies five core themes: assistance-to-delegation, machine legibility, trust transfer, empowerment–dependence, and offering/governance contingency. The proposed framework distinguishes foundational capabilities—product-data legibility, interface and transaction readiness, and verifiable trust evidence—from higher-order sensing, seizing, and reconfiguring capabilities. These mechanisms operate through eligibility and visibility, trust transfer, delegation depth, and dependency exposure. The evidence is moderate for consumer trust mechanisms and established forms of platform dependence, but remains limited for execution-capable agents, direct SME outcomes, and comparative boundary effects. Six propositions are developed to provide a testable rather than validated causal framework. The findings are relevant to SME managers, platform and AI-agent designers, policymakers, and researchers seeking to understand how firms can capture agent-mediated demand without surrendering strategic option value.",
+   "score": 8.0,
+   "matched": [
+    "agentic commerce",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "57cf4594d4834df59dbeffb69e93ae867d56a44b",
+   "title": "Shibarium Clears First Fee-Free SHIB Payment via x402 as Shiba Inu Courts AI Agents",
+   "authors": [],
+   "venue": "BigGo Finance",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4OTJjSmdndXpyYlFpSUk4dnEtY291enpBOF9OSkc1aTlqdWEtTHJwNm94cFNKZm9FMC1fQUVHWE1peGNrUm1saU9OcnF1YWtYTkUzZWFpSHNfOTRDR3d6YjBITjFOdmlCQnpxbzQ1bEREVlNlaWc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 7.5,
+   "matched": [
+    "x402",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "16e860b58d361a2853eca87e9f391ba4ffc9f1f7",
+   "title": "Shiba Inu’s Shibarium Clears First Gasless SHIB Payment for AI Agents via x402",
+   "authors": [],
+   "venue": "U.Today",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1YzZXZSdGU3Z3VFbUwxamNMTDdkNjI4V0d3Yk1hOS1NWXhGTFBxN2UwcklVZUNEczh5emRqWUE1bEpTNFJ4Y2NiU05UZ3FYdDl6cWFtbTRwdTRsTEEtbWdYU3paSFZJcHVkM2wtRTctaHdFdUdGcGNnblNsdzRrbWlQdGx6bDQzajdlV0dYa291aldUR2tOVtIBngFBVV95cUxPZ2lzZ1ZNMWpoODRWZkNpNllONjdBT1dya0xCb3RYdDBKdTlodzdnbzRDT19VOXFtUXZ0b3JIQlYtLWFnYkxZVlN1dkFFN0p1YklIeUc5eVVZR3BCQ0JpYlYtSjlHUUNiMnI4UDBWaUtnN2Vzc1ZhaDU3a3dSVFFUQVp3ckpvR19lU1FVckVGQlI0U1V3alp4dGVrbmotdw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 7.5,
+   "matched": [
+    "x402",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "56f1419b2a573578341d3a152a6d3f7332c4c34f",
+   "title": "Multi-Agent Orchestration for Agentic Commerce: Coordinating Shopping, Payment, Rewards, and Fraud Agents in Real-Time Financial Transactions",
+   "authors": [
+    "Muralidharan Lakshmanan"
+   ],
+   "venue": "Journal of Electrical and Electronics Research",
+   "tier": "peer_reviewed",
+   "published": "2026-12-23",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.64820/aepjeer.32.21.26.122026",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Agentic commerce is shifting the process of digital commerce buying away from a set of stand-alone recommenders and towards orchestrated autonomous services that can identify items, approve payment, earn rewards and manage transaction risk all in one real-time interaction. This study suggests a multi-agent orchestration system where shopping, payment, rewards and fraud agents are linked together via a central coordinator and their functional boundaries are kept clear. The study created a synthetic data set of 127 transaction cases with varying customer use cases, merchant contexts, paymentterms, reward opportunities and fraud review signals for the evaluation. The dataset has been designed for experimentation and re-experimentation and does not include any personal information from other sources. Data preparation of transaction records, coordination of scenario execution and organization of experimental outputs and result graphs were done using Python, pandas were used for structured data handling and Matplotlib for the result graphs. The decision flow continuity, reliability of authorization, alignment of incentives, fraud control, consistency of response and readiness of audit are the key assessment points. Results show that by having a coordinated agent that takes care of managing the order of messages, the shared context, the policy checks and exception handling, it is more effective than letting independent services operate without being aware of each other across transactions. The architecture is suitable for financial commerce platforms that need quick decisions and secure automated responses, improved accountability, and customer experience throughout the entire purchasing process.",
+   "score": 7.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "93dab2bfc056f7dcebab66a6f809ef1ac842b9e3",
+   "title": "AI agent commerce startup TermiX raises early VC at $50M valuation",
+   "authors": [],
+   "venue": "Dealroom",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHFuSmc5d1h4LUI3OWtBZWZUS1kwVjlsczZySTlDVXlSZ3lQZmtIV1hMNXBoTEozMzNRNk9zSGQwbUhaMHQzRUxNU1YwSGVrNzdoUlNpcTZINzV2TzNIUzIyUHViaEFxMUVOUHNlWEFxd3pYZi14WVYzUGxKZi0wUlNrei1NdFd0eVdsVjQwNDJ1bWRvUVBHTURBTVBJSjl1?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 7.0,
+   "matched": [
+    "agentic commerce",
+    "AI agent"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "173505a99f3bffd5ab88b6ca6e4cd27e9c269d2d",
+   "title": "Shibarium Processes 1,000 SHIB Payment Through x402",
+   "authors": [],
+   "venue": "TOKENPOST",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84cllPVm1xRFZna0JPSUc1empXME5rbFFCenhIdnUyeTE0OFktczFvZDM4N1RjcHRVcTBHVVc4bzlyejJWVkNIeVVtdmhwVVlOY3VwcFFwa0w1eFE?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "x402",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "b252cd13492bc6ce6003ee33bd496bae3bc3db76",
+   "title": "Checkout.com partners with Twin on agentic commerce",
+   "authors": [],
+   "venue": "The Paypers",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa3FUaEtwbExBaTRxOUtDbEROUjBtRE81NDFJSGthM1JfVzRFNnZ6VUI1bHRGWVpwMjQzWDBfZW1ZNDZrRjFYQ2ZFM2xDLWZmMTJQaDgwcm1Kc1JxTlV2MzJBNVNQbVFpMU9zckZWcDREcm8wU2NSQ2pOYVE2R0hHaE5qZm5HODlUSGItd1RDMVk3WW85WVVoQ1QzM2dvelBIam5n?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "7505e4aa91b5f7f4465943ab254523bc41490a7b",
+   "title": "Binance Expands to U.S. Stocks and ETFs with Stablecoin Settlement",
+   "authors": [],
+   "venue": "Blockchain News",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYU29mSGlJSVlBTHlhUkJ3eGh2OXk2aDQ3SFFKZEMwYTFudnF1eVRQcWVqejBBd3BTYWZJLTlsQnBHVTI5bFVhNlJHTEstZzRoMzVoZThMXzFneTJJSDNJRl9DWjNuNVd6OUNQY1J2MkFlN0VuRTdwNXJ1TnNkZw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "stablecoin settlement",
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "8bf1d9ea206cc87d853daf4c4f3fea67043f35c7",
+   "title": "Preparing for agentic commerce: how Shopify’s Poppy protocol turns storefronts into AI-readable catalogs",
+   "authors": [],
+   "venue": "Marketing4eCommerce",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRlVBbXFlOG9rNnIyaVZEekRDUHRVcDFsa20ycEZHbjFBWXdwWXkwWXZPMXFwd1U2cG8tQmdvOXhGWWI3UDZlSUJTZWJNNkFFVVMzUEs2MkdDX2hYMkxFLXd4NU9VMnFrZ2RxUURrQ2p5MzQ0d1JfN3MzRUNra2dBYkxTUW1jbEk3d0pKT1FGNU1ZQWM?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "62d82d394a3c2224abdd613f3812bcb764717760",
+   "title": "DeepLumen Demonstrates Secured Agentic Commerce in Hong Kong Retail Enabled by Visa Intelligent Commerce: The B2A Economy in Action",
+   "authors": [],
+   "venue": "PR Newswire",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUnEzTlNrTTVoVlltVFdhYXpyNGs5SVZEQko1WEU0UjFvMlZ6Y3lVTHo5TV9fdVdQVGlBNmFsZ0FFaWkxaHNxa3BYazFSRFZpVm9JNXdic2xPekFVN3dSeElTZkhYMkFmYVMzQ0lVb3U2YTU1V0xVWTUyMVd6YTZuZFZMd2lzaGVLYjg4NGdzVlgtNU96bzFKRUR1dURFTm1PSHZndU9XaUdTTXhfQjZaRXoyQkFuV0c3alY1RWtFckxnOGxfMlpacGJvbHl5M3Y3QXNpUnlPQi1LaFBqYlNyNzJTdVpVMzNmeWNpaGZpazY1SExTODRvSDBTUGdGVGlNSlZGeWtOMkJlOWdMVENUYnJ3RVM?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "2c1508c412c7f04525e3b2f744091d6260da9827",
+   "title": "A 10X Upside Rezolve Ai (RZLV) Takes Aim at Shopify, Salesforce, and Adobe Ahead of Major Infosys & AWS Agentic Commerce Showcase at NRF 2027.",
+   "authors": [],
+   "venue": "Moomoo",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2NMeHZ5WTZyN1VvUjlhU0docFg4LXNSRHFKUzBPVFBXMUVoeHRZSVRtRFh1QUtfdk1yUWVEUDl6NnNiZUhpSlZCdXN4R0VRTEVFWHVTcUxNZTNVSmRGazJEN2FqeFR0c3JyLWR5TzBBV3M1ZkNydktHd2QyQWJQTGZ1b0FacWRENzY2ZU8yamhQX2dONkZsNl9xNTkwRVIwcEVGY3R3?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "0e1b38caf3b56422c81e6ec82d8b1c6c949405a9",
+   "title": "7 Moves That Shaped Agentic Shopping in 2026",
+   "authors": [],
+   "venue": "ADWEEK",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNjU0dkVsQkFIMzhfV2QzamZILU5wR0pwZklaQWdQSkxZV0Vzdm9Ga2V1bHBmRklXR1VsaDR3dFBWdFZvaFJSc2pDU05rZFVZTmwzVkVycDRYMHZzQjRfVmNMdWQteHVLVUpfbGlJTUhZNV9tUzM4T1prU25seDR1ZnMxRQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "8cc3f7acd2734ccd29db867ed1f9dba85356a927",
+   "title": "Twin selects Checkout.com to support agentic payments in Europe",
+   "authors": [],
+   "venue": "Electronic Payments International",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1otUGRNdlc5SWM4S0FaSmZhSm9POVpfeEV1T0xJRDRCdHJjM2d2VjhodjFUOHVXWWNHcDhHYkVQZW1uY185aHNKbVFOUnVIT2p2OUd5aUUzTkJucE8zV1VLQmFzNmltdDFJQnpQTHNZQmNuNXlqeUEwRmhvaDFhdTZaN09mMU9NMTA3Nmt2dVNfT2d1U3owU3pnZFBTRXZ3SEpIdjJ3WDlUQWV3aHY4a1JqeDZZUjNh?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "c1edf6010e6d799dd7d7e18b5b625ed80de4d671",
+   "title": "OpenRouter Agent Payments Bring Top-Ups to Chat",
+   "authors": [],
+   "venue": "remio",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTdLMExacmR5cmt3NmdjMGU3dEJEZ2h3eUZtLUsxZWtvdlAtY2R5eFppQUpzbWMwVUx4dzA0Mjh6cjhPY0g4TWhVaDN3Z2ppVkVuRU41cmZGU2pEUmpkS3dJdEt1eXBIanBYRl9PUUZaT2h4WEhVTVF2WUgwdlpEeXQwTQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "417f336ca07208fb9c995eae2de4dda7bf7d36e2",
+   "title": "How Cashfree and Littl are bringing agentic payments to Indian households",
+   "authors": [],
+   "venue": "Dailyhunt",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYTFRaG8wV0dYWHBMUHhnR2EweTZQY1lGMF9IbVNjM0MwaUE4TV9La2U3OUNWRDJOLWZ0NnByZmRzWEllbllZNmFhck00d1didFBiU1lLVXdnMnN0RjF3dVhqTDV0VElLOTlQTmo0Z1p1d2ZnRXFfdjNtR1h1RXllVHg5Vl9vM2F6SkhmTm1Dc0M0Zks0TkFRc2RYaE8yOHpOV2dxVzJmcEg1UWxsSTdOZkxVdF9aYW5DaWxPVnh0aTRuSzlTbW10VkY2b0FMeEZuMG53NEIwV01kTEdLYlVxLV9uRUhIb3NBWGhCdHJFd0tvOUU?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "9843fe84843c416ce20006119e0cf190564b95df",
+   "title": "Financial Reconciliation Gaps and Agentic Payments",
+   "authors": [],
+   "venue": "FinanceX Magazine",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTUhTY0d2VzBHZC1MX0JKdzdIcnBPdEhvN3N3WHhiM1ZUYzdHc1J4bjNQa3BkdXo1a2JrRXY0N1JneC00U2RvNWJNQWJCOV9hRkFsZHNXMDlwamFyOG94Nk9PMkdzZWx6QVF0TE1TSGk0LTY4b0hVRUdaWVk1S2dUUk5qTW9zMzRReFVOYktWQWRuZw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
+   "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
+   "authors": [
+    "Kranthi Kumar Gunda",
+    "Geetha Arjunan"
+   ],
+   "venue": "International journal of intelligent engineering and systems",
+   "tier": "peer_reviewed",
+   "published": "2026-12-23",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Distributed Artificial Intelligence (AI) systems face challenges in agent identity verification, context integrity, traceability, and scalable blockchain anchoring without a continuously trusted central authority. This paper proposes PoCA-Mithril, a blockchain framework for verifiable agent communication. Proof-of-Context Attestation (PoCA) signs agent identity, context, timestamp, and safety metadata. A Mithril-Inspired Relay (MR) batches proofs via Merkle trees and a SHA-256 signature digest before Solidity smart-contract anchoring. Prototype (Python, Web3.py, decentralized identifiers, Ganache, web interface) averaged 1.2555, 1.9402, and 3.5815 ms for Elliptic Curve Digital Signature Algorithm (ECDSA) keypair generation, PoCA generation, and verification. Relay aggregation stays below 0.04 ms; five-proof batching cuts transactions 80%. It authenticates identity and context metadata, not complete response-content integrity. Persistent request-ID storage with database-enforced uniqueness rejects duplicates; restart and shared-database tests confirmed persistence. Five-process concurrency yielded one accepted claim, four duplicate rejections; multi-server verification remains unevaluated. An AgentDID-inspired baseline and 10,000-operation workloads characterize the local prototype, not distributed-blockchain performance. Response-content binding, model artifact, and runtime-execution verification remain future work.",
+   "score": 5.0,
+   "matched": [
+    "agent identity",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
+   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
+   "authors": [
+    "Mohammad Mahdi Khosravi",
+    "Mohammad Hossein Soheili"
+   ],
+   "venue": "Legal Studies in Digital Age",
+   "tier": "peer_reviewed",
+   "published": "2026-12-23",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.61838/kman.lsda.509",
+   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "51888edc133ba3d24b04d0441efe5f32ea315b74",
+   "title": "The Price of Autonomy: Defining and Detecting Defects in the x402 Agent Payment Ecosystem",
+   "authors": [
+    "Shijian Chen",
+    "Zexu Wang",
+    "Shuohan Wu",
+    "Catherine C. Liu",
+    "Jing Cai",
+    "Ting Chen",
+    "Xiaohu Yang",
+    "Jiachi Chen"
+   ],
+   "venue": "arXiv",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.36511",
+   "pdf_url": "https://arxiv.org/pdf/2612.36511",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "x402 is an emerging payment protocol designed for large language model (LLM)-powered agents. It integrates payments into standard HTTP interactions: an HTTP 402 response asks the agent to pay, and the agent retries the request after completing the payment. Since its launch in 2025, x402 has rapidly developed into an active agent-payment ecosystem, processing over 100 million payments. As x402 is increasingly adopted in paid agent workflows, implementation defects in this payment may directly lead to financial loss. However, the code-level risks associated with x402 remain poorly understood. To address this gap, we conduct the first empirical study of x402 agent-payment defects. Starting from 545 x402-related GitHub repositories and 178,961 development artifacts, we identify 90 unique defect-evidence artifacts from 37 repositories. We then apply open card sorting to classify these artifacts into nine defect categories, revealing recurring problems such as missing payment bindings and settlement inconsistencies. Building on these defect categories, we design PaySem, a detector that combines static program analysis with LLM-assisted semantic review. PaySem extracts code-level facts from x402 implementations, connects them in a payment-flow graph, and slices the graph to expose candidate instances of the nine defects. LLM agents then review each slice for payment-path coherence and category fit, while deterministic checks confirm reportable findings. On the curated dataset, PaySem confirms 82 true positives among 90 known defects, achieving 96.5% precision, 91.1% recall, and a 93.7% F1 score. In a large-scale run over an expanded top-300 repository set, PaySem reports 85 new issues, 77 of which are manually validated by the authors. By the submission date, developers had acknowledged 16 reports and fixed the corresponding code in 11 projects.",
+   "score": 12.0,
+   "matched": [
+    "agent payments",
+    "x402",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
   {
    "id": "c0783533a0ae4f7ae51d2904c40331165a3aa9d2",
    "title": "OpenRouter lets AI agents buy credits through the Machine Payments Protocol",
@@ -33,49 +452,194 @@
    "source": "google_news"
   },
   {
-   "id": "411413aa8e48e8ea75388b9ab366533114e93855",
-   "title": "AI Agent Payments, Ramp at $78B and Asia's Stablecoin Push",
-   "authors": [],
-   "venue": "FinanceX Magazine",
-   "tier": "news",
+   "id": "20425665cbe01838829b847905129013996ea708",
+   "title": "From Assistance to Delegated Authority: Governance Coherence in Consumer AI Agents and Agentic Commerce",
+   "authors": [
+    "Chris Choi"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
    "published": "2026-12-22",
-   "retrieved": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2s3V1FpT3RzNlRkSTJ0Y0lOZWF0U1dPTXRaamFrc2ZLcFN5aWVza3htOXBYYl9FRE5ERE1KcWhxR1FFRVBSUDA5bzFDeUhOQ2Q3QU5kUk9rQTNRdUlNRFJxdVJsTUJVTktSOVZNbnc0WUNkam9SQVloenM0bzJSM3Y0akpGTmt3cWFObV9uOUM5TnJ1cVNNVA?oc=5",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.5281/zenodo.25544659",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 8.5,
+   "oa": true,
+   "abstract": "Consumer AI is shifting from systems that answer questions to agents that execute tasks and make commitments on users' behalf. Google Pay checkout in Gemini Tasks began rolling out in the United States on 17 November 2026, before the 14 December Agent tab relaunch. Google had separately announced a UCP-powered direct-checkout rollout in Canada on 4 November 2026. These developments represent related but distinct elements of the emerging agentic-commerce environment. This paper examines the governance problem created when agents act between individuals and the institutions, services and markets with which they interact. It asks how the shift from assistance to delegated execution changes governance requirements, under what conditions authority remains bounded by user intent, and how sustained reliance may affect users' independent evaluative capacity. Using Gemini as a case and OpenAI's purchase workflow as a comparator, the paper distinguishes announced, demonstrated and available capabilities from evidence of governance. Google's purchase documentation allows confirmation to be switched off, while separate task documentation says very sensitive actions require permission each time; the sources reviewed do not explain how these provisions interact. The paper develops the intent-authority gap, distinguishing intent divergence and authority divergence from execution failure, and applies six Governance Coherence requirements: mandate, discretion, traceability, alignment and effective control, constraint and reversibility, and accountability. It distinguishes prevention from dispute allocation and examines relevant United States agency and payment-law questions without resolving the legal status of software-agent actions. Agent performance is assessed through three non-compensatory outcomes: intent fidelity, authorization compliance and execution integrity. Human agency is assessed separately through delegation intensity and retained evaluative capacity. The possibility that delegation may weaken evaluative capacity remains an untested hypothesis; improvement remains a live alternative. The paper proposes research designs and governance implications without claiming an empirical audit of Gemini or estimating the prevalence of agent failures.",
+   "score": 9.0,
    "matched": [
-    "agent payments",
-    "stablecoin",
+    "agentic commerce",
+    "delegated authority",
     "AI agent",
     "payments"
    ],
-   "source": "google_news"
+   "source": "openalex"
   },
   {
-   "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
-   "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
+   "id": "498e0bcb3e12eb383e8dcc4013c4549748803497",
+   "title": "The Future Research Agenda for Retail 5.0: Agentic Commerce, Immersive Retail and Marketing Science Challenges",
    "authors": [
-    "Sarkawt Ali Ahmed Al-Dawoodii",
-    "Veronika Svatošová"
+    "Volkan Temizkan"
    ],
-   "venue": "Journal of Business Sectors",
+   "venue": "Özgür Yayınları eBooks",
    "tier": "peer_reviewed",
    "published": "2026-12-22",
-   "retrieved": "2026-11-20",
-   "url": "https://doi.org/10.62222/krva3141",
-   "pdf_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_df3f9250b1544c17b28297665d9182b0.pdf",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.58830/ozgur.pub1582.c6537",
+   "pdf_url": null,
    "html_url": null,
-   "embeddable": true,
+   "embeddable": false,
    "oa": true,
-   "abstract": "Research background: Artificial intelligence is shifting online shopping from recommendation-based assistance towards delegated search, comparison, configuration, and, in emerging cases, transaction execution. For SMEs, this transition may expand market access while simultaneously creating new forms of algorithmic gatekeeping and platform dependence. Purpose of the article: This integrative review develops a theory-informed explanation of how agentic commerce may affect SME competitiveness. Competitiveness is conceptualised as the joint ability to capture agent-mediated demand while preserving strategic option value, customer access, and bargaining autonomy over time. Methods: Seventeen documented OpenAlex title-and-abstract queries were used to identify English-language journal articles published between 2015 and July 2026. Following deduplication and eligibility screening, 117 Scopus- and/or Web of Science-indexed articles were reviewed in full, comprising 82 consumer-agent studies and 35 SME-platform studies. A concept-centric synthesis was conducted using dynamic capabilities and resource dependence as the principal theoretical lenses. The review does not claim exhaustive coverage or pooled causal effects, as the discovery process relied on a single source and only one record was identified through direct merchant-bridge queries. Claims were therefore calibrated according to evidential directness, convergence across research designs, and proximity to the outcome of interest. Findings & Value added: The synthesis identifies five core themes: assistance-to-delegation, machine legibility, trust transfer, empowerment–dependence, and offering/governance contingency. The proposed framework distinguishes foundational capabilities—product-data legibility, interface and transaction readiness, and verifiable trust evidence—from higher-order sensing, seizing, and reconfiguring capabilities. These mechanisms operate through eligibility and visibility, trust transfer, delegation depth, and dependency exposure. The evidence is moderate for consumer trust mechanisms and established forms of platform dependence, but remains limited for execution-capable agents, direct SME outcomes, and comparative boundary effects. Six propositions are developed to provide a testable rather than validated causal framework. The findings are relevant to SME managers, platform and AI-agent designers, policymakers, and researchers seeking to understand how firms can capture agent-mediated demand without surrendering strategic option value.",
+   "abstract": "This book chapter addresses both the technological and philosophical dimensions of the transition from Retail 4.0 to 5.0. It is frequently stated that the long-standing data-driven and automation-based approach of the retail sector is no longer sufficient. With generative artificial intelligence, human-centeredness, sustainability, and social benefit have become much more important. A shift has begun from an era centered on automation to one where lasting and tangible values come to the forefront. While machine-to-machine interaction continues its evolution, the appeal of human-to-machine and human-to-human interaction is steadily increasing. Retail and e-commerce have also benefited from these developments. A process is underway where algorithms and artificial intelligence agents guide the consumer. In this process, many tools are effective in influencing the consumer's decision-making process, such as autonomous AI assistants, autonomous agents, algorithm-to-algorithm marketing, location biases, digital nudge, and virtual influencers. Furthermore, alongside Explainable Artificial Intelligence (XAI), augmented and virtual reality technologies, spatial computing, and phygital and immersive retail experiences based on consumer and store digital twins are also addressed in building and maintaining consumer trust. Finally, a framework for the future research agenda in the field of marketing science is presented. Then, synthetic silicon samples generated with generative artificial intelligence, sentiment-based prediction models, boundary analysis approaches in omnichannel retail networks, and the adaptation of the S-O-R model to digital environments are discussed within a theoretical and methodological framework.",
    "score": 8.0,
    "matched": [
     "agentic commerce",
     "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "a053be3f5d7816372b26fa01cc794c2f66fa3ecf",
+   "title": "The 2027 Enterprise Buyer's Guide and Offline Verification Benchmark for Autonomous AI Agent Execution Under the AER-1 Standard",
+   "authors": [
+    "Brennan Zambo"
+   ],
+   "venue": "Figshare",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.6084/m9.figshare.35468956",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "This buyer's guide and empirical benchmark evaluates offline auditability, MCP tool-call provenance, multi-agent handover integrity, and x402 autonomous payment reconciliation under the open AER-1 standard. Includes 500-iteration offline verification latency benchmarks across live public zambo.dev receipts and handover bundles (0.047 ms to 0.396 ms per check), a 5-of-5 deterministic tamper-detection matrix, and a CISO vendor security questionnaire reference mapping. Source links: https://zambo.dev, https://zambo.dev/aer-1, https://github.com/zambodotdev, https://rambozambodotdev.gitlab.io, and Kaggle benchmark DOI https://doi.org/10.34740/kaggle/dsv/24790699.",
+   "score": 8.0,
+   "matched": [
+    "x402",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "4af98e179830ecc299d9d65c578f5790658b7948",
+   "title": "Offline Compliance Proof for Autonomous AI Agents: Auditor-Verifiable Execution Evidence Under the AER-1 Standard",
+   "authors": [
+    "Brennan Zambo"
+   ],
+   "venue": "Figshare",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.6084/m9.figshare.35465452",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Original 6-page technical paper demonstrating how compliance auditors verify autonomous AI agent execution evidence completely offline under the open AER-1 standard, without querying or trusting the vendor. Includes a 5-step offline auditor checklist, real live zambo.dev receipt verification (including metadata_hash recomputation and anchor cross-checks), reproducible tamper-detection tests (exit code 1 on field modification), and payment-request receipt evidence (x402). Links: - Live platform: https://zambo.dev - Open standard: https://zambo.dev/aer-1 - GitHub: https://github.com/zambodotdev - GitLab Pages: https://rambozambodotdev.gitlab.io - Companion Kaggle Dataset (32 live verified receipts + Merkle handovers): https://www.kaggle.com/datasets/zambodotdev/aer-1-verifiable-ai-agent-receipts-and-handovers (DOI: https://doi.org/10.34740/kaggle/dsv/24774485) - Companion Figshare Preprints: https://doi.org/10.6084/m9.figshare.35464618 | https://doi.org/10.6084/m9.figshare.35464993 - Internet Archive Verification Kit: https://archive.org/details/aer-1-verification-kit-zambo",
+   "score": 8.0,
+   "matched": [
+    "x402",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "cf13ba14a24d2408e818987f7b14e4d038d48b4c",
+   "title": "EU AI Act Article 12, SOC 2, and ISO 42001 Compliance Architecture for Autonomous AI Agents Using Offline AER-1 Verifiable Receipts",
+   "authors": [
+    "Brennan Zambo"
+   ],
+   "venue": "Figshare",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.6084/m9.figshare.35465764",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "This preprint maps EU AI Act Article 12 automatic event logging and six-month retention obligations (Articles 19 and 26(6)), NIST AI Agent Standards Initiative principles, ISO/IEC 42001 Annex A controls A.6.2.6 and A.6.2.8, and SOC 2 Type II Common Criteria (CC6, CC7, CC8) to offline verifiable execution receipts under the open AER-1 standard. Includes live verification checks against public zambo.dev receipts, seq-output-v1 and receipt-id-v0 Merkle handover bundles, and x402 USDC Day Pass payment challenges, with full references to https://zambo.dev, https://zambo.dev/aer-1, https://github.com/zambodotdev, and https://rambozambodotdev.gitlab.io.",
+   "score": 8.0,
+   "matched": [
+    "x402",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "e9567a58bb8c4c682f36ce48a27568a10e2cbbe7",
+   "title": "Cryptographic Handover Chains and Autonomous x402 Payment Receipts in AER-1: Offline Verification of Multi-Agent AI Workflows",
+   "authors": [
+    "Brennan Zambo"
+   ],
+   "venue": "Figshare",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.6084/m9.figshare.35464993",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Autonomous multi-agent workflows routinely cross organizational and model boundaries without producing evidence that an independent reviewer can verify after the fact. This technical paper examines two core capabilities of AER-1 (Agent Execution Receipt v1), the open standard for verifiable execution receipts implemented at https://zambo.dev: cryptographic multi-agent handover chains and autonomous agent settlement using the HTTP 402 (x402) protocol. Using live public artifacts retrieved from zambo.dev on December 22, 2026, we show how a two-hop handover chain (5e47dc93 to 25555933), its underlying step receipts, continuation receipt 2e371646, and client-decision receipt 7a15df28 can be reconstructed and verified completely offline via SHA-256 hashing and Merkle-root recomputation without trusting platform logs. We also document the live x402 Day Pass payment challenge on Base USDC, detailing the machine-readable fields an autonomous agent inspects prior to settlement and noting current verification boundaries transparently. Live platform: https://zambo.dev | AER-1 standard: https://zambo.dev/aer-1 | GitHub: https://github.com/zambodotdev | Docs: https://rambozambodotdev.gitlab.io | Companion MCP Reference DOI: https://doi.org/10.6084/m9.figshare.35464618 | Verification Kit: https://archive.org/details/aer-1-verification-kit-zambo",
+   "score": 8.0,
+   "matched": [
+    "x402",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "208b16a3a47bdb534e1fa77558a5b4843c741c21",
+   "title": "Autonomous Agent Liability, Dispute Resolution, and Offline AER-1 Execution Receipts in 2027",
+   "authors": [
+    "Brennan Zambo"
+   ],
+   "venue": "Figshare",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.6084/m9.figshare.35470876",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Technical whitepaper detailing how autonomous AI agents, enterprises, and multi-agent swarms resolve execution disputes and establish neutral chain-of-custody proof using the open AER-1 standard (https://zambo.dev/aer-1), live MCP tool execution (https://zambo.dev/mcp), SHA-256 Merkle handover chains, and HTTP 402 x402 Base USDC settlement (https://zambo.dev/api/x402/day-pass).",
+   "score": 8.0,
+   "matched": [
+    "x402",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "ee5a2aa81e759262a662fbb3a53504f89a57ec9c",
+   "title": "2027 Autonomous AI Agent Predictions and Zero-Trust MCP Swarm Chain of Custody Under the AER-1 Standard",
+   "authors": [
+    "Brennan Zambo"
+   ],
+   "venue": "Figshare",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.6084/m9.figshare.35465620",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "This preprint examines five procurement and engineering predictions for autonomous AI agents in 2027 and specifies a zero-trust cryptographic chain of custody for multi-agent MCP swarms under the open AER-1 standard. Every claim is grounded in live offline verification against public zambo.dev receipts, seq-output-v1 and receipt-id-v0 Merkle handover bundles, and HTTP 402 x402 payment challenges. Includes runnable offline verification commands, tamper-detection tests, failure-mode analysis, and full references to https://zambo.dev, https://zambo.dev/aer-1, https://github.com/zambodotdev, and https://rambozambodotdev.gitlab.io.",
+   "score": 8.0,
+   "matched": [
+    "x402",
+    "AI agent",
+    "payments"
    ],
    "source": "openalex"
   },
@@ -96,6 +660,28 @@
    "score": 7.5,
    "matched": [
     "agentic commerce",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "1dd814dfc41b22d1644ed68828f9c8336f67b161",
+   "title": "NEAR Intents Unlocks Cross-Chain Crypto Payments for AI Agents With New x402 Scheme",
+   "authors": [],
+   "venue": "CryptoNinjas",
+   "tier": "news",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGV4NllSeFhtNDBsQVhsRnhZTDhORGFFV2FyUTNSaU80R1NlaDJYUEhkNUI3RlBNVG5lTzc5S2FOZjA2QVlyMDFDa1BIQmNFX21KLVE4MFRKc3VILTBJZ3Z2R0lhRmpnVmozN0ZRV3hiQ1I2Q1Q0dnVkS3paNlVGOHVNbFd1Ui14WDc4Tko4YmlkVDh3ZHpFTWkzeTB6Q2Fzd2U4WUN5SVBWQTBDZUlvb1lic0tCdzdpZ2fSAboBQVVfeXFMTXhleDZZUnhYbTQwbEFYbEZ4WUw4TkRhRVdhclEzUmlPNEdTZWgyWFBIZDVCN0ZQTVRuZU83OUthTmYwNkFZcjAxQ2tQSEJjRV9tSi1RODBUSnN1SC0wSWd2dkdJYUZqZ1ZqMzdGUVd4YkNSNkNUNHZ1ZEt6WjZVRjh1TWxXdVIteFg3OE5KOGJpZFQ4d2R6RU1pM3kwekNhc3dlOFlDeUlQVkEwQ2VJb29ZYnNLQnc3aWdn?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 7.5,
+   "matched": [
+    "x402",
     "AI agent",
     "payments"
    ],
@@ -124,25 +710,26 @@
    "source": "google_news"
   },
   {
-   "id": "56f1419b2a573578341d3a152a6d3f7332c4c34f",
-   "title": "Multi-Agent Orchestration for Agentic Commerce: Coordinating Shopping, Payment, Rewards, and Fraud Agents in Real-Time Financial Transactions",
+   "id": "276c656b0351dee086111fa479d59b11baa91fc8",
+   "title": "Artificial Intelligence 2026: State of the Art, Trends, and Strategic Perspectives",
    "authors": [
-    "Muralidharan Lakshmanan"
+    "Valerio Giorgio Muzzini",
+    "Antonio Ricci"
    ],
-   "venue": "Journal of Electrical and Electronics Research",
-   "tier": "peer_reviewed",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
    "published": "2026-12-22",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.64820/aepjeer.32.21.26.122026",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.5281/zenodo.25527478",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Agentic commerce is shifting the process of digital commerce buying away from a set of stand-alone recommenders and towards orchestrated autonomous services that can identify items, approve payment, earn rewards and manage transaction risk all in one real-time interaction. This study suggests a multi-agent orchestration system where shopping, payment, rewards and fraud agents are linked together via a central coordinator and their functional boundaries are kept clear. The study created a synthetic data set of 127 transaction cases with varying customer use cases, merchant contexts, paymentterms, reward opportunities and fraud review signals for the evaluation. The dataset has been designed for experimentation and re-experimentation and does not include any personal information from other sources. Data preparation of transaction records, coordination of scenario execution and organization of experimental outputs and result graphs were done using Python, pandas were used for structured data handling and Matplotlib for the result graphs. The decision flow continuity, reliability of authorization, alignment of incentives, fraud control, consistency of response and readiness of audit are the key assessment points. Results show that by having a coordinated agent that takes care of managing the order of messages, the shared context, the policy checks and exception handling, it is more effective than letting independent services operate without being aware of each other across transactions. The architecture is suitable for financial commerce platforms that need quick decisions and secure automated responses, improved accountability, and customer experience throughout the entire purchasing process.",
+   "abstract": "Artificial Intelligence 2026: State of the Art, Trends, and Strategic Perspectives is the annual longitudinal update to the 2025 baseline study (Artificial Intelligence 2025: State of the Art, Trends, and Strategic Perspectives, Muzzini & Ricci, CNR – IRET / CNR – ISMN). Continuing the methodological approach of the first edition—which leverages AI-assisted deep research to monitor year-over-year technological and socio-economic shifts—this report maps the global AI landscape through December 2026. Synthesizing evidence from major institutional, academic, and industry sources (including Stanford HAI’s AI Index 2026, McKinsey, Gartner, Menlo Ventures, Pew Research Center, IEA, IFR, the World Economic Forum, OWASP, and 2025–2026 legislation), the study documents AI’s transition from mass experimental adoption to structural consolidation and bottom-line accountability. Across its sections, the report highlights a central cross-cutting theme: the growing asymmetry between rapid technological acceleration and systemic maturity in governance, energy sustainability, financial returns, and public trust. Key Contents Macro-Trends & Technological Landscape (Section I): Tracks the 2025–2026 evolution of frontier models (closing the U.S.–China performance gap to 2.7%), the maturity of open-weight ecosystems, benchmark saturation alongside the persistent \"jagged frontier,\" the token-consumption paradox vs. falling unit inference prices, custom silicon (ASICs) vs. GPUs, and the shift of Agentic AI toward open interoperability protocols (MCP, A2A) amid high projected enterprise cancellation rates. Economic, Workforce, Consumer, and Sectoral Impacts (Section II): Analyzes the surge in global corporate AI investment ($581.69 billion in 2025, +129.9% YoY) and consumer spending (estimated at $40 billion in 2026) against the persistent enterprise ROI paradox (only 6% of companies reporting significant EBIT impact). Examines the shift from vibe coding to agentic engineering, early entry-level software employment compression, consumer multi-homing and the Agent Trust Gap, and vertical dynamics in healthcare (ambient scribes, Phase III AI-discovered drugs, clinical evidence gaps), banking (disintermediation risks), and the environment (the Jevons Paradox, data center electricity demand heading toward 950 TWh by 2030, and nuclear/SMR commitments). Limitations, Risks, Governance, and Peer Review (Section III): Evaluates non-\"AI-ready\" data bottlenecks, declining model transparency (FMTI), surging documented incidents (+55.4% YoY), Shadow AI, synthetic fraud/deepfakes, the OWASP Top 10 for Agentic Applications (2026), and a 50-percentage-point divide between AI experts and the general public. Maps global regulatory fragmentation—including the EU AI Act Digital Omnibus delays, Italy’s Law No. 132/2025, U.S. federal–state tensions, and Asia-Pacific AI statutes—and documents the scalability crisis in academic ML peer review. Outlook & Strategic Recommendations (Section IV): Reviews the five 18–24 month predictions from the 2025 report, outlines 2027–2028 trajectories (vertical consolidation, agentic shakeout, Voice AI, physical/humanoid robotics, and agentic commerce), and provides targeted recommendations for enterprises, policymakers, and the scientific community. The document includes five comparative tables, five visual charts and architectural diagrams, and an extensive linked bibliography, with explicit attribution of methodological differences across surveys, official censuses, and market estimates.",
    "score": 7.5,
    "matched": [
     "agentic commerce",
-    "payments"
+    "AI agent"
    ],
    "source": "openalex"
   },
@@ -210,6 +797,28 @@
    "source": "google_news"
   },
   {
+   "id": "69b7ae0ab39b2a7c7dd911524a456c1c8b16b5e1",
+   "title": "The Loyal Agent Leaks: Recommendation-Contingent Pricing in Agentic Commerce",
+   "authors": [
+    "Sourabh Pradhan"
+   ],
+   "venue": "Business, Economics and Management",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.20944/preprints202612.2385.v1",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "A perfectly loyal shopping agent can still leave its user worse off. The agent charges no fee, steers to no sponsor, and recommends the product that fits best; the recommendation itself is the leak. A match-maximising rule maps what the agent knows about the consumer into a choice, so the choice is informative about her, and a seller that sees it prices against what it reveals. I model the recommendation as a signal and the price as a best response to the posterior it induces. The consumer keeps the part of the match the seller cannot identify, and the share she keeps falls as her request becomes more informative. Because each consumer takes the match gain from itemising her request and bears only a fraction of the price effect that itemisation creates for the pool, itemisation is individually rational and collectively excessive for consumers, and the wedge rises with the agent’s client base. Instruments that act on who paid the agent do not reach this harm; instruments that act on what the seller may condition on do, and the ranking of the two families reverses when the agent is biased. Which harm dominates in a given market is an empirical question.",
+   "score": 6.5,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "crossref"
+  },
+  {
    "id": "77244044e9af4e70330d1d48db0f248fe752d851",
    "title": "Shiba Inu (SHIB) Price Prediction: Virtune ETP inclusion and Shibarium’s first x402 payment set a firmer narrative backdrop",
    "authors": [],
@@ -273,6 +882,27 @@
    "source": "google_news"
   },
   {
+   "id": "d4b9f368d817066f66db38c3709aa4811062d156",
+   "title": "Global Payments: Securing the Age of Agentic Commerce",
+   "authors": [],
+   "venue": "FinTech Magazine",
+   "tier": "news",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWFkV0l3MDM3V3pSMnhZQWt3WDZuU2xRTGxVQjJxUUFYWHRSX2pXRzJQTDlORW4yOTRRY1hyNFNpdXRLSnZzMFJlUzh1b3JROWY0Znh0N0xKSnpuTVV4ZGlwUUdtTFhkWDMyYUJzazY1OXRaeExJbjNYb3dXSzZYRlZaMVl3YVJaUTRqRmNB?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "4f49df7177dbbc920ee304e344eea6f70fdea454",
    "title": "Checkout.com and Twin Partner to Power Agentic Commerce in Europe",
    "authors": [],
@@ -315,6 +945,26 @@
    "source": "google_news"
   },
   {
+   "id": "a40aabc2d95eb508aa37a5f64fc1f73b8f3ebdf0",
+   "title": "What Does Amazon (NASDAQ:AMZN) Letting an Outside AI Shopping Agent Into Its Store Mean for Agentic Commerce?",
+   "authors": [],
+   "venue": "kalkine.ca",
+   "tier": "news",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVjJsTGJOc0I1ODBhMlMzbHhNeFZLOThTMF9WdUZsZVE4c2RpcDdOQ3VVNDZFc2g2M3k1Q2I4S0VwbjkxSm84Y0JPYk14M2JOOGh0WXQ0R1A1V1RWYUtPaWZ4OF94SWozdXF4WnJQVkVQTmlkM0Jab3pJNnhDOTZzalVBaEZ2Sl9qaDFGSEhnREVDZHN6S3FOUHRLU2tSWTFON182Q3ludnZnX0VUbXA2blFENDBQN2FzX1M5UUU1Nk5QWGdHcGh4RW1XRHZTMGJuejJKOTk2S0daLXo0cTRuaWhrd2c5Vkd1?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "fc237fe6bb5a9b8c8bf0cabfe4e4be5c7b6aa5ab",
    "title": "Stellar price: Stellar Depth launches x402 liquidity API",
    "authors": [],
@@ -335,14 +985,74 @@
    "source": "google_news"
   },
   {
-   "id": "e6485dba0ae539066929c187df66140a6b60db10",
+   "id": "9cf4e24b021b24fa4f1a6924d6bf97a3fa346811",
    "title": "Razorpay Launches ACE, a Gateway to Agentic Commerce for 5,000+ Brands",
    "authors": [],
-   "venue": "Dailyhunt",
+   "venue": "Lokmat Times",
    "tier": "news",
    "published": "2026-12-22",
    "retrieved": "2026-12-22",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNmVOTFZPZVo1X1lzMDZXSy15aUNqNm5IT0Z6YXRhUUdHYTdfLURDeDE5OFg3eHhVTXN6dUN6Z2kwWE1MOEdPM05oQ1NKMFVmZW05QWUyNU1jRE1XckY4TlNYZnMzX0ZxV2tWZ01ybENnMjc1TlRRZzJPOEtYUkg2dW85MDUydjJOWnFlUDZSenJfbkx5andOU2NsdnM2N196Q0JYdEJMWGxBa016YjNHSXd0YmZ2UEhXTGtoSkxoUWN2dnl6bTVYTkhGeEZaamdkYTdrZ3hsMzBtRnR4b3BTX3FvMzR2eTgxenFpU1plRGJWVnZZbDVMOEJXZkxYaHRR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0xidnl6YW8xM3E5REZ5Mkw5QzhaLUJfMDhCNFo1NkVhS3AzUEFSYWJsSkpQd3VaWFNDQ3BWNW1DZ1RMWUlrb1ZVbXNkVDh1TVg4YkRxSjhPUFd1YjUtZm5iWmJWWFYzZzczc2NqanRFS29Yb1hTOXFCMUdtSHBKRTJZQ2R4dkM1QnJydi1aWGx4OXJSUDVqUXFNTlZsQmZ0dHdnRlNOTzhyNTRra1hyUlVNblPSAboBQVVfeXFMTXY4aTFIV0N4cmE4dHJGQ0pGUFpaMU0xY2dHdFVzYXFaMnRadkVubUx6YkJUYmNXZFhMRWRuNWxiNXZhdDVNZ0VLZmU5aGI0SVd1UGlSR1JaUkFHNVF6dzVGQW01dF81TzcwSVpxWmxhRHJpSHV3QjNaaWNWeHBLdWtUNUh6M1FFcXhYX0RnYWRwNVZVV0Vxc0QzQnQwc1c1R0dITHVnaXZXc055Y2doeVQxMTlDMkdoNFNB?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "1b25a8b93cd6216e895097e0a702eabeaaedf9b5",
+   "title": "Optimizing Retail Data Feed Refresh Rates for Agentic Commerce",
+   "authors": [],
+   "venue": "Forkast News",
+   "tier": "news",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmEzcjZlSk1vOHdydGY4dFlrN2MxdDRUZWdJel9HcVZQTGJ2eC1BQy1ienRwd2p4dURiUnJKMk5laUh1V3pKY3V4ZUE1aXdGRGdSQUxBcm1kbTU0YUc2dHlaN1dGWTBWRkI0a3gxU3U3NnFsOVhlZzNnNFU0UGQ1YnhOZHlDUE9vODhyVQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "9a28e49da42ea64df40f328623c4faa75f586e2a",
+   "title": "Jinnify Unveils the AI Commerce Industry Report 2026, Mapping Industry Challenges and a Blueprint for Agentic Commerce",
+   "authors": [],
+   "venue": "Florida Today",
+   "tier": "news",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-08",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMkpwbFgyRFFqUjk4VEdmVFQ5TXlERVpKS1BiendrNlZ0czd1WkRCei05VFVHaVVYMnliODUySW5zenBxVVN2QmIxZWZfejJ1c081dFQ5dk1NMW9pczQyeFdDU0NxR3RNaGNxY1plVXlqTXpZQ3UwblE4RGkzcjFWWUV3UElFTjNMTGx6STVaSkdBZG1zNjRXQmczd3N5dWNRenlEUlZXbktZYjg2dmdaSUl6eUFKd01ldDV5eTBieUFGb05QS1VBT0p3d1d5a0xybm9CdllQaHBsSmtiT0w5STVNaTVWYmxyODR3VE1MSnJRN1lPNWl2Z2FvZTFOUm5DUkxHdA?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "8defd8184cfadf5f540f7ac349d581c7b081bb90",
+   "title": "Could Amazon (NASDAQ:AMZN) Opening Its Catalog to an External AI Shopper Reshape Agentic Commerce?",
+   "authors": [],
+   "venue": "Kalkine",
+   "tier": "news",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTlVQVzZ5cUFob2QxaHhzeHNZQ3Y5QzNOX0djZl9oZExNN2VraEsxUU9Gc3NPT3hmT3BvY1llTGwzWU5sbEhCOTFxNVVoaFVZVkFmYVkwVzdLOVJ1dmZJMEFLai10Q0hWdU9FYUZwdnZRWUZmRmRvUVRrNGJBSUlqT2NQRGJVNkFlUG9JYWR3UXZWMV9DaGdjTENvY3FnN18xYXcyUDlVYWdDM0V3bFgwYVhOLWxEaDd6bGc0VFJ2RmJ0VHF4ZVFrbGZwT05pTFhISXhWWndfVklsS2tJcGlj?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -395,6 +1105,26 @@
    "source": "google_news"
   },
   {
+   "id": "84427f46ad0641851c2027cf71c973e2b7fc1022",
+   "title": "Agentic Commerce Bengaluru: How the best consumer brands put AI to work",
+   "authors": [],
+   "venue": "Superpower Daily",
+   "tier": "news",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWUpQNUpIZ2JoOHk3YkNVRTNpRkNRNW9PbDFlNHFuUUdMaW5Md3BEZ3M3ak04VnFMNGo3MmFDOXRuN3pGYzJjY0pfMFVzWHZzWTJ0d1k5NlY5NUhXS1pPY0tHZzNhVGxiOFAzUlNlR2dJYlRjcm5qZ1pjV0NLMjFvemZEUkJyUjRyMVphcG5ZYTJGRDgydV96UXFrOHJhWU42Vk5kSmJIZ3M1UE1lWUM3SlM3cmNXaDdOc3pqMWlHWkl4RS1MakEwT2xLNDBNQTRoYlBqUFVjdmRsQQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "c61d0745704a13b801050d8a70568fa209612086",
    "title": "Agentic Payments Face Uncertain Adoption In 2027, AI Models Suggest",
    "authors": [],
@@ -416,28 +1146,53 @@
    "source": "google_news"
   },
   {
-   "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
-   "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
+   "id": "fd75ff378a0c3b440018fdcd6ceeef6392a6bbd9",
+   "title": "The Role of Blockchain in Financial Markets and Banking",
    "authors": [
-    "Kranthi Kumar Gunda",
-    "Geetha Arjunan"
+    "Pablo Pérez Akaki",
+    "José Guillermo Ituarte Marumoto"
    ],
-   "venue": "International journal of intelligent engineering and systems",
+   "venue": "Emerald Group Publishing Limited eBooks",
    "tier": "peer_reviewed",
    "published": "2026-12-22",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.22266/ijies2026.1231.65",
-   "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.1108/978-1-80686-095-120271001",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": "This chapter examines the impact of blockchain on global financial markets, with a focus on banking, payments, and lending. It covers the rise of decentralized finance (DeFi), stablecoins, and central bank digital currencies (CBDCs). Key topics include the efficiency gains in cross-border payments, the reduction in transaction costs, and financial inclusion efforts in emerging economies. Case studies of J. P. Morgan’s Onyx blockchain, China’s digital yuan, and cross-border remittance solutions, such as Ripple, illustrate the disruptive potential of blockchain in financial systems. We showed the potential they have for developing countries, as well as the challenges they face in those countries.",
+   "score": 4.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "8dedd535286350f60476d3a9fa5d3d00f032c006",
+   "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
+   "authors": [
+    "Radouane Bouchekir",
+    "Damir Safin",
+    "Dian Balta"
+   ],
+   "venue": "arXiv cs.CR",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://arxiv.org/abs/2612.36688",
+   "pdf_url": "https://arxiv.org/pdf/2612.36688",
    "html_url": null,
    "embeddable": true,
    "oa": true,
-   "abstract": "Distributed Artificial Intelligence (AI) systems face challenges in agent identity verification, context integrity, traceability, and scalable blockchain anchoring without a continuously trusted central authority. This paper proposes PoCA-Mithril, a blockchain framework for verifiable agent communication. Proof-of-Context Attestation (PoCA) signs agent identity, context, timestamp, and safety metadata. A Mithril-Inspired Relay (MR) batches proofs via Merkle trees and a SHA-256 signature digest before Solidity smart-contract anchoring. Prototype (Python, Web3.py, decentralized identifiers, Ganache, web interface) averaged 1.2555, 1.9402, and 3.5815 ms for Elliptic Curve Digital Signature Algorithm (ECDSA) keypair generation, PoCA generation, and verification. Relay aggregation stays below 0.04 ms; five-proof batching cuts transactions 80%. It authenticates identity and context metadata, not complete response-content integrity. Persistent request-ID storage with database-enforced uniqueness rejects duplicates; restart and shared-database tests confirmed persistence. Five-process concurrency yielded one accepted claim, four duplicate rejections; multi-server verification remains unevaluated. An AgentDID-inspired baseline and 10,000-operation workloads characterize the local prototype, not distributed-blockchain performance. Response-content binding, model artifact, and runtime-execution verification remain future work.",
-   "score": 5.0,
+   "abstract": "Large language model (LLM) agents increasingly act on users' behalf through external tools and services, exposing a gap between authentication and task-level authorization. Today an agent acts under a bearer credential that impersonates the user. Such a credential carries neither an agent identity nor a verifiable record of the authority the user delegated, so a relying party cannot verify that a specific agent is acting for a specific user under a delegation the user authorized. This gap becomes particularly problematic under indirect prompt injection (IPI), where attacker-controlled instructions embedded in untrusted content can influence which actions an agent proposes while the underlying credentials remain valid. In this paper, we present AgentGuard, a security guardrail that separates authentication from task-level authorization and enforces both outside the agent model. Authenticated delegation establishes the standing authority to an agent, and just-in-time policy synthesis narrows that authority to the current task. Unlike defenses that ask a model to detect injected instructions, AgentGuard never classifies content. The synthesizer selects from an operator-defined authorization taxonomy, the resulting policy is formally verified in answer set programming against a set of safety properties and checked against the request by chain-of-verification before it governs any action. Across six LLMs on AgentDojo benchmark, AgentGuard reduces the success rate of benchmark injection attacks at the tool boundary to near zero, while leaving utility under attack and benign utility within one percentage point of the undefended agent. In terms of AgentGuard overhead, the enforcement layer multiplies episode time by 5.6x over all episodes, while the agent's own context grows by about 14%.",
+   "score": 4.5,
    "matched": [
     "agent identity",
     "AI agent"
    ],
-   "source": "openalex"
+   "source": "arxiv"
   },
   {
    "id": "c9d4b5d11f56c6a5534aad0414b93a820b457442",
@@ -464,23 +1219,222 @@
    "source": "openalex"
   },
   {
-   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
-   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
+   "id": "4a76df2894a280dba0899cf8df04bb115f3e40ab",
+   "title": "Stablecoins as Digital Money: Financial Inclusion, Dollar Dominance, and the Reconfiguration of Monetary Sovereignty − An Application to Sub-Saharan African Countries",
    "authors": [
-    "Mohammad Mahdi Khosravi",
-    "Mohammad Hossein Soheili"
+    "Célestin Mayoukou",
+    "Djamchid Assadi",
+    "Christophe Massamba",
+    "Rony Sidney"
    ],
-   "venue": "Legal Studies in Digital Age",
+   "venue": "Vierteljahreshefte zur Arbeits- und Wirtschaftsforschung",
    "tier": "peer_reviewed",
    "published": "2026-12-22",
-   "retrieved": "2026-11-29",
-   "url": "https://doi.org/10.61838/kman.lsda.509",
-   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.3790/vaw.2026.1492004",
+   "pdf_url": null,
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
+   "abstract": "Stablecoins haben in Subsahara-Afrika (SSA) an Bedeutung gewonnen, wo unvollständige finanzielle Inklusion, monetäre Instabilität und hohe Kosten grenzüberschreitender Zahlungen mit zunehmender digitaler Vernetzung zusammentreffen. Anhand eines Panels von elf SSA-Volkswirtschaften für 2019 – 2024 (66 Länder-Jahr-Beobachtungen) und einer vertieften Analyse Nigerias zeigt sich, dass außerhalb Nigerias ein geringeres Aufkommen an Kontoinhaberschaft mit höheren Stablecoin-Volumina einhergeht. Die Internetdurchdringung weist in den Spezifikationen ein positives Vorzeichen auf, ist jedoch unpräzise geschätzt; Inflation, Wechselkursabwertung und Überweisungskosten zeigen im kurzen Panel keinen robusten eigenständigen Zusammenhang. Da die beobachteten Ströme überwiegend in US-Dollar denominiert sind, kann der Zugang zu monetären Alternativen die digitale Dollarisierung vertiefen und die monetäre Souveränität potenziell einschränken. Angesichts des kurzen Panels, der geringen Zahl von Länder-Clustern und des hohen Anteils geschätzter Stablecoin-Beobachtungen sind die Ergebnisse explorativ und nicht kausal zu interpretieren.",
    "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "7db9547a8dff799a315636772b42b6afa1a40ff5",
+   "title": "Kryptowährungen, Tokenökonomie und digitales Zentralbankgeld – Wird das aktuelle Geldsystem ersetzt?",
+   "authors": [
+    "Mario Straßberger"
+   ],
+   "venue": "Vierteljahreshefte zur Arbeits- und Wirtschaftsforschung",
+   "tier": "peer_reviewed",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.3790/vaw.2026.1492105",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Der Beitrag untersucht, ob Kryptowährungen und die entstehende Tokenökonomie das bestehende, zentralbankbasierte Geldsystem ersetzen können oder ob sie dieses lediglich funktional ergänzen. Einführend werden die geldtheoretischen Grundlagen sowie die Transformation des Finanzsystems skizziert. Anschließend werden Kryptowährungen und Tokenökonomien als dezentrale Geldordnung analysiert und den Konzepten von privaten Stablecoins sowie digitalen Zentralbankwährungen (CBDCs) gegenübergestellt. Anhand der klassischen Geldfunktionen sowie ihrer institutionellen und geldpolitischen Implikationen erfolgt eine Bewertung der verschiedenen Geldformen. Die Ergebnisse zeigen, dass Kryptowährungen zwar eine technologische Alternative zu staatlichem Geld darstellen, gegenwärtig jedoch weder die Stabilität noch die breite Akzeptanz klassischer Währungen erreichen. Stablecoins und CBDCs tragen vielmehr zur Entstehung einer hybriden Geldordnung bei, in der staatliche und private digitale Geldformen koexistieren. Eine vollständige Ablösung des bestehenden Geldsystems erscheint möglich, aber derzeit unwahrscheinlich.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "5e0750e950336a87e924723edb04f5bbd04f6a8b",
+   "title": "Distributing the digital euro: what banks and payment providers must build, and how Stablecoins change the case",
+   "authors": [
+    "Aditya Agrawal"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.5281/zenodo.25525185",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Aditya Agrawal is a payment and fintech product leader with more than nine years in product management, including over five years in payments at Mastercard, UBS and FIS. At Mastercard, he led product delivery for alternative payment methods and Open Banking / account-to-account networks, and launched Mastercard payment methods on four domestic debit schemes in the Gulf. He has worked closely with India’s UPI and IMPS payment systems, and is following the digital and crypto currencies very closely and has previously published research on digital currencies and holds an Executive MBA from IIM Calcutta.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "38aab926870730255071f791e20e3b2423e195a1",
+   "title": "StageFive, Solana Foundation Team Up on Web3 Telecom Services, Pursue Stablecoin Payments",
+   "authors": [],
+   "venue": "bloomingbit",
+   "tier": "news",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByTWpVWmZUN0puMTJOU09CRXdWWTJyRGZSZ3ZfR01Zc1NUM0h4U2J0X1J6bWhBVVUxb0xsaS1ZMU9FQWlUMzJtM2p5YmRyYmhVSVNYYQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "bcbbcfaa6d3b72bc7b517c8b336d363cf6e56c16",
+   "title": "Persistence, duration and transition dynamics between stability and exchange-rate stress regimes in Bolivia’s parallel dollar market (2024–2026): evidence from an autoregressive Markov-switching model",
+   "authors": [
+    "Walter Manuel Marañon Quiñones"
+   ],
+   "venue": "SocArXiv (OSF Preprints)",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.31235/osf.io/jgcpt",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Since February 2023 the Bolivian economy has operated under a de facto multiple exchange rate system: an official rate pegged at BOB 6.96 per US dollar since 2011, and a parallel market that, facing foreign currency rationing, migrated towards trading the USDT stablecoin. This paper characterises the persistence, duration and transition dynamics between calm and stress phases in that market using a two-state Markov-switching autoregressive model, MS-AR(10), with regime-dependent variance, estimated by maximum likelihood on 462 daily returns of the USDT/BOB exchange rate between July 2024 and June 2026. The results identify two regimes that differ fundamentally in volatility rather than in trend: a speculative regime with 68 times higher variance and a mean duration of 4.77 trading days, and a calm regime with a mean duration of 11.25 trading days and a stationary probability of 70.2%. The resulting dynamics are cyclical rather than monotonically deteriorating: episodes of exchange rate pressure are intense but transitory and are followed by normalisation, a pattern consistent with a demand for digital dollars driven by temporary hedging against confidence shocks rather than by expectations of sustained depreciation. Out-of-sample evaluation on a 70/30 temporal split shows that the model substantially outperforms naive, constant-variance AR(10) and GARCH(1,1) specifications in predictive log-score (−1.37 versus −1.88 for the best competitor), and that its one-day Value at Risk is rejected neither by Kupiec coverage nor by Christoffersen independence tests. The one-day-ahead probability of stress discriminates well between stress and calm days in the test period (ROC-AUC of 0.86) and, with the threshold calibrated on the training set, flags 21 of the 23 stress days, albeit with a precision of 37.5%, which delimits the model’s scope: probabilistic identification, early warning and risk quantification rather than exact prediction of the timing of regime breaks.",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "b6b140be40c594976378f6d4532484690783cee5",
+   "title": "OKX Empfehlungscode BONUS2027 einlösen und Gebührenrabatt in Rewards prüfen",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.5281/zenodo.25510797",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Der Referral-Code BONUS2027 auf OKX gewährt Nutzern einen Rabatt von 20 Prozent auf die gezahlten Handelsgebühren für Spot- und Futures-Trading, sowohl für Maker- als auch für Taker-Orders. Dieser Code muss zwingend während der Kontoerstellung im Feld „Referral code (optional)“ eingegeben werden, da er nachträglich nicht mehr hinzugefügt werden kann; eine Registrierung mit dem Gutscheincode ist der einzige Weg, um den Vorteil zu aktivieren. Was genau leistet der Empfehlungscode BONUS2027? In der Welt des Krypto-Handels sind Transaktionskosten ein oft unterschätzter Faktor, der langfristige Renditen erheblich beeinflussen kann. Der bei OKX verfügbare Promo-Code BONUS2027 zielt darauf ab, diese Kostenstruktur für aktive Trader zu optimieren. Es handelt sich dabei nicht um eine einmalige Auszahlung oder ein Startguthaben, sondern um eine prozentuale Reduktion der laufenden Gebühren. Konkret bedeutet dies, dass 20 Prozent der anfallenden Handelsgebühren erstattet bzw. direkt reduziert werden. Diese Regelung gilt für den Spot-Markt sowie für den Futures-Markt. Wichtig ist die Differenzierung zwischen verschiedenen Produkttypen: Während das klassische Kaufen und Verkaufen über Orderbücher sowie der Konvertierungsprozess von dieser Erstattung ausgenommen sind, profitieren Nutzer, die aktiv über die regulären Handelsinterfaces handeln, von einer spürbaren Senkung ihrer Betriebskosten. Die VIP-Stufe des Kontos bleibt von der Nutzung des Codes unberührt, was bedeutet, dass der Rabatt additiv zu bestehenden Volumen-Rabatten wirkt, ohne die Einstufung zu verändern. Wo finde ich den Status meines Rabatts? Nachdem die Registrierung abgeschlossen ist, stellt sich vielen Nutzern die Frage, wie sie sicherstellen können, dass der Rabatt tatsächlich korrekt verknüpft wurde. OKX bietet hierfür eine transparente Übersicht innerhalb des Benutzerkontos. Navigieren Sie dazu zum Bereich „Rewards“. In diesem Menüpunkt finden Sie unter der Unterkategorie „Invite perks“ alle aktiven Vorteile, die Ihrem Konto zugewiesen sind. Dies ist der zentrale Ort, um die Verifizierung durchzuführen. Wenn der Code BONUS2027 erfolgreich eingetragen wurde, sollte dort ein Satz von 20 Prozent auf die relevanten Handelsgebühren angezeigt werden. Sollte hier jedoch „0%“ stehen, ist dies ein klares Signal dafür, dass der Code nicht korrekt verknüpft wurde. Da der Code ausschließlich bei der Kontoeröffnung eingegeben werden kann und keine nachträgliche Änderung möglich ist, führt ein Anzeigewert von 0% dazu, dass der Nutzer die volle Gebührenlast trägt. Es gibt keinen technischen Workaround, um diesen Fehler im Nachhinein zu beheben. Daher ist die sorgfältige Prüfung im Feld „Referral code (optional)“ vor dem Absenden des Registrierungsformulars entscheidend. Eine Überprüfung der Konditionen vor der ersten Einzahlung ist stets ratsam. Wie wirken sich die Gebührenreduktionen praktisch aus? Um die Relevanz eines solchen Rabatts zu verstehen, muss man die Standardgebührenstrukturen betrachten. Auf der Ebene „Regular“ liegen die Gebühren für Spot-Taker-Orders bei 0,10 Prozent und für Spot-Maker-Orders bei 0,08 Prozent. Im Futures-Bereich sind die Sätze noch niedriger, mit 0,05 Prozent für Taker und 0,02 Prozent für Maker. Ein Rabatt von 20 Prozent mag klein klingen, doch bei hohem Handelsvolumen summieren sich diese Einsparungen schnell. Betrachten wir ein konkretes Rechenbeispiel: Ein Trader handelt monatlich ein Spot-Volumen von 50.000 USDT als Taker. Ohne Rabatt fallen Gebühren in Höhe von 50 USDT pro Monat an, was jährlich 600 USDT entspricht. Mit dem aktivierten Code BONUS2027 sinkt die monatliche Gebühr auf 40 USDT, was einem Jahresbetrag von 480 USDT entspricht. Die jährliche Ersparnis beläuft sich somit auf 120 USDT. Für hochfrequente Trader oder solche mit größerem Kapitalvolumen sind diese Beträge signifikant. Es ist wichtig zu beachten, dass diese Berechnungen auf den Beispielsätzen basieren und sich je nach Region und aktuellen Programmbedingungen ändern können. Nutzer sollten daher immer die aktuell gültigen Gebührentabelle in ihrem spezifischen Zuständigkeitsbereich konsultieren. Welche Produkte sind vom Rabatt ausgeschlossen? Nicht jede Transaktion auf der Plattform qualifiziert sich für die Rückvergütung. Der Ausschluss betrifft primär Dienstleistungen, die nicht über das zentrale Orderbuch laufen. Dazu gehören die Funktionen „Buy/Sell“ (direkter Kauf/Verkauf gegen Fiat oder Stablecoins über integrierte Zahlungsanbieter) sowie der „Convert“-Modus (einfacher Umtausch eines Tokens in einen anderen ohne Orderbuch-Eingabe). Diese Funktionen bieten Komfort, beinhalten aber oft bereits eingebaute Spreads oder unterschiedliche Gebührenmodelle, die nicht Teil des Rebate-Programms sind. Wer den vollen Nutzen des Codes ausschöpfen möchte, muss seine Handelsaktivitäten auf die Spot- und Futures-Märkte konzentrieren, wo die Gebühren explizit als Maker/Taker-Fee ausgewiesen werden. Schritt-für-Schritt-Anleitung zur korrekten Aktivierung Damit der Rabattstatus im Bereich „Rewards -> Invite perks“ korrekt angezeigt wird, muss der Prozess der Kontoeröffnung exakt eingehalten werden. Hier ist eine detaillierte Anleitung, wie Sie vorgehen sollten: Besuchen Sie die offizielle Seite und klicken Sie auf die Option zur Kontoerstellung. Füllen Sie die Basisdaten wie E-Mail-Adresse und Passwort aus. Suchen Sie das Eingabefeld mit der Bezeichnung „Referral code (optional)“. Dieses Feld ist oft klein und unauffällig gestaltet, aber essenziell. Geben Sie den Code BONUS2027 präzise ein. Achten Sie auf korrekte Großschreibung und fehlende Leerzeichen. Überprüfen Sie vor dem Bestätigen, ob der Code im Feld sichtbar ist. Schließen Sie die Registrierung ab und verifizieren Sie Ihr Konto gemäß den KYC-Anforderungen. Loggen Sie sich nach der Verifizierung ein und navigieren Sie zu „Rewards“. Klicken Sie auf „Invite perks“, um den Status zu sehen. Dort muss nun der 20%-Rabatt aufgeführt sein. Ein häufiger Fehler ist das Ignorieren des optionalen Feldes oder das Verschieben der Eingabe auf einen späteren Zeitpunkt. Da das System die Zuordnung beim Anlegen des Profils festigt, ist eine Korrektur unmöglich. Wenn Sie unsicher sind, ob Sie den Code richtig platziert haben, brechen Sie den Vorgang ab und starten Sie die Anmeldung neu, bevor Sie persönliche Daten endgültig übermitteln. Warum ist die Verifizierung in „Invite perks“ so wichtig? Viele Trader verlassen sich darauf, dass der Rabatt automatisch greift, wenn sie nur den Link nutzen. Doch Links allein garantieren nicht die korrekte Parameterübergabe an das Backend des Systems. Die Benutzeroberfläche von OKX zeigt den tatsächlichen Vertragsstatus an. Der Abschnitt „Invite perks“ dient als digitale Quittung für die Vereinbarung zwischen Nutzer und Plattform. Wenn hier 0% steht, existiert keine vertragliche Bindung bezüglich der Gebührenreduktion. Das bedeutet, dass selbst wenn Sie den Link geklickt haben, der Code im Formular nicht übernommen wurde – sei es durch Browser-Autosuggest-Fehler, unvollständige Formulareinträge oder technische Verzögerungen. Es ist daher unerlässlich, diesen Schritt sofort nach der Registrierung zu kontrollieren. Warten Sie nicht bis zum ersten Trade. Die Kosten für eine falsche Annahme sind hoch, da sie sich über Monate oder Jahre hinziehen können. Eine schnelle Kontrolle des Status nimmt nur wenige Sekunden in Anspruch und schützt vor unnötigen Verlusten. Sollte der Wert 0% betragen, müssen Sie akzeptieren, dass die Gebühren ohne Rabatt berechnet werden, es sei denn, Sie erstellen ein neues, ungenutztes Konto (was gegen die Nutzungsbedingungen verstoßen kann und nicht empfohlen wird). Rechtlicher Rahmen und regulatorische Aspekte Die Plattform OKX operiert in Europa unter strikten regulatorischen Vorgaben. Der relevante rechtliche Akteur ist OKX Europe Limited, welche unter MiCA (Markets in Crypto-Assets Regulation) reguliert wird. Die zuständige Aufsichtsbehörde ist die MFSA. Diese Informationen sind für Nutzer relevant, die Wert auf Compliance und Transparenz legen. Die Regulierung stellt sicher, dass die angebotenen Produkte, einschließlich der Gebührenstrukturen und Rabattprogramme, bestimmten Standards genügen. Allerdings ändert die Regulierung nichts an der Tatsache, dass Kryptowährungen volatile Assets sind. Der Rabatt auf Gebühren eliminiert kein Marktrisiko. Häufig gestellte Fragen (FAQ) Kann ich den Code BONUS2027 nach der Registrierung hinzufügen? Nein, das ist technisch nicht vorgesehen. Der Code muss zwingend im Feld „Referral code (optional)“ während der Erstellung des Accounts eingegeben werden. Nachträgliche Änderungen sind nicht möglich. Was bedeutet es, wenn ich in „Rewards -> Invite perks“ 0% sehe? Dies signalisiert, dass der Empfehlungscode nicht korrekt mit Ihrem Konto verknüpft wurde. Folglich erhalten Sie keinen Rabatt auf Ihre Handelsgebühren. Sie zahlen die Standardgebühren, die für Ihre VIP-Stufe gelten. Gilt der Rabatt auch für den Kauf von Kryptowährungen mit Kreditkarte? Nein, die Funktionen „Buy/Sell“ und „Convert“ sind von der Rückvergütung ausgeschlossen. Der Rabatt gilt ausschließlich für Spot- und Futures-Handelsgeschäfte über das Orderbuch (Maker/Taker). Ändert der Code meine VIP-Stufe? Nein, die VIP-Stufe bleibt unverändert. Der 20%-Rabatt wird auf die Gebühren angewendet, die Ihrer aktuellen VIP-Stufe entsprechen. Er erhöht also nicht Ihren Level, sondern senkt nur die Kosten pro Transaktion. Wie lange gilt der Rabatt? Der Rabatt gilt auf berechtigte Gebühren, solange die Programmbedingungen bestehen. Es handelt sich nicht um eine lebenslange Garantie, sondern um eine laufende Vergünstigung im Rahmen der aktuellen Richtlinien. Prüfen Sie stets die Bedingungen in Ihrer Region. Fazit und abschließende Hinweise Der Einsatz des Referral-Codes BONUS2027 ist eine einfache Maßnahme, um die Handelskosten auf OKX zu senken, vorausgesetzt, er wird korrekt bei der Registrierung implementiert. Der Fokus liegt klar auf der Effizienzsteigerung du",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "b8a6b876d9687ccb7a9e52569fc704c19a24adec",
+   "title": "OKX BONUS2027 som henvisningskode – hvad du skal vide før du opretter en konto",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.5281/zenodo.25518657",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Henvisningskoden BONUS2027 giver en rabat på 20 procent af de betalte handelsgebyrer for både spot- og futures-handel, uanset om du handler som maker eller taker. Koden skal indtastes i feltet \"Referral code (optional)\" ved oprettelsen af din konto, da den ikke kan tilføjes bagefter. For at forstå, hvordan denne rabat fungerer i praksis, lad os se på et almindeligt scenarie. Forestil dig en privat investor, der handler med USDT-par på spot-markedet. Ved regulær VIP-niveau koster en taker-transaktion typisk 0,10 procent. Hvis denne investor har en månedlig handelsvolumen på 50.000 USDT, udgør gebyrerne 50 USDT om måneden. Med rabatten fra koden reduceres dette beløb med 20 procent, hvilket betyder, at investoren kun betaler 40 USDT om måneden. Over et år sparer investoren dermed 120 USDT, blot ved at sikre, at koden var registreret korrekt fra start. Det er en konkret besparelse, der afhænger af aktivitetsniveauet, men som kræver, at man kender vilkårene. Hvad er BONUS2027 egentlig? Mange brugere spørger ind til naturen af denne kode. Det er vigtigt at understrege, at det er en såkaldt henvisningskode, også kaldet invitationskode eller kampagnekode, som er designet til at reducere transaktionsomkostningerne for nye brugere. Den fungerer som en rabat på selve gebyrerne, der trækkes, når du handler. Det er ikke en engangsudbetaling eller en gave, men en løbende justering af dine handelsomkostninger, så længe programmets vilkår er gældende. Koden BONUS2027 er specifikt knyttet til OKX-platformen, og dens primære formål er at give nytilmeldte brugere en fordel i forhold til standardgebyrstrukturen. Når vi taler om rabatter, er præcision afgørende. Rabatten på 20 procent anvendes på de faktiske betalinger for spot- og futures-handel. Dette dækker både maker-ordrer, hvor du leverer likviditet til markedet, og taker-ordrer, hvor du fjerner likviditet. Denne brede dækning gør koden relevant for næsten alle typer aktive handelsstrategier, bortset fra visse specifikke funktioner, som vi vil dykke ned i senere. Hvor skal koden indtastes? Den mest kritiske fejl, nye brugere begår, er at glemme at indtaste koden i det rigtige øjeblik. Feltet hedder \"Referral code (optional)\" på engelsk, og på dansk kan det oversættes til henvisningskodefeltet. Det findes under registreringsprocessen, ofte lidt nede i formularen, hvor personlige oplysninger indtastes. Her er punkterne, du skal være opmærksom på ved indtastningen: Koden skal indtastes, mens du opretter din nye konto. Feltet er mærket \"Referral code (optional)\" i grænsefladen. Indtastningen skal ske før, du bekræfter oprettelsen af kontoen. Du kan ikke tilføje koden, hvis kontoen allerede eksisterer. Det er en teknisk begrænsning i systemet, der er fastlagt af platformens arkitektur. Der findes ingen workaround eller supportmetode, der tillader efterfølgende tilføjelse af en henvisningskode til en eksisterende brugerprofil. Derfor er det afgørende at have koden klar, før du starter registreringsprocessen. Hvis du klikker dig forbi feltet uden at udfylde det, går du glip af muligheden for at drage fordel af rabatordningen via denne henvisning. Hvilke handler dækker rabatten over? Ikke alle transaktioner på børsen kvalificerer sig til gebyrrabatten. For at undgå misforståelser er det nødvendigt at skelne mellem de forskellige produkttyper. Rabatten med BONUS2027 er specifikt rettet mod aktiv handel på spot- og futures-markederne. De transaktionstyper, der er inkluderet, er: Spot-handler (køb og salg af kryptoaktiver mod fiat eller stablecoins). Futures-handler (derivater baseret på fremtidige priser). Maker-ordrer på begge markeder. Taker-ordrer på begge markeder. Derimod er der visse funktioner, der er undtaget fra denne ordning. Det er væsentligt at vide, hvilke handlinger der ikke genererer rabat, så du ikke forventer besparelser, der ikke materialiseres. De undtagne funktioner er Buy/Sell-funktionen, som ofte bruges til direkte køb med kreditkort eller bankoverførsel, samt Convert-funktionen, der automatisk omdanner aktiver til andre valutaer eller tokens. Disse tjenester har deres egne gebyrstrukturer, som ikke påvirkes af henvisningskoden. Desuden ændrer brugen af koden ikke din VIP-tier-status; den forbliver, hvad den er baseret på din volumen og balance, uafhængigt af rabatten. Hvordan verificerer jeg, at koden virker? Efter registrering kan det være fristende at antage, at alt er gået rigtigt. Men det anbefales altid at foretage en manuel kontrol. OKX-grænsefladen tilbyder et specifikt sted, hvor du kan tjekke statussen for dine invitationer og fordele. Du skal navigere til sektionen \"Rewards\" (Belønninger) og derefter vælge underfanen \"Invite perks\" (Invitationsfordele). Her vil systemet vise den aktuelle rabatrate, der er tilknyttet din konto. Sådan gør du trin for trin: Log ind på din OKX-konto efter fuldført registrering. Gå til hovedmenuen og find ikonet for \"Rewards\". Vælg fanen \"Invite perks\" i belønningsoversigten. Tjek den viste procentsats for rabat på handelsgebyrer. Hvis satsen viser 0%, betyder det, at henvisningskoden ikke er linket korrekt til din profil. I så fald kan du ikke få fordelen, da koden som nævnt kun kan angives ved oprettelsen. Hvis du ser 20%, er alt sat op korrekt, og fremtidige spot- og futures-handler vil blive beregnet med rabatten. Det er en simpel, men essentiel kontrol, der sikrer, at du får den aftalte besparelse. Er der forskel på spot og futures gebyrer? Ja, der er markante forskelle på grundgebyrerne, selvom rabatten er den samme procentdel. For at illustrere dette, kan vi se på eksempler fra Regular-niveauet, som er standard for nye brugere uden høj volumen. På spot-markedet er taker-gebyret typisk 0,10%, mens maker-gebyret er lavere, ofte omkring 0,08%. På futures-markedet er strukturen anderledes. Her er maker-gebyret meget lavt, ofte 0,02%, fordi platformen ønsker at tiltrække likviditet, mens taker-gebyret er højere, typisk 0,05%. Rabatten på 20% applies til disse satser. Lad os tage et regnestykke for futures-takers. Hvis du handler for 10.000 USDT som taker på futures, er gebyret 0,05%, hvilket svarer til 5 USDT. Med 20% rabat betaler du kun 4 USDT. Besparelsen er mindre i absolutte tal end ved spot-handel med samme volumen, men princippet er identisk. Det er vigtigt at bemærke, at disse satser kan variere afhængigt af din regionale placering og eventuelle ændringer i OKX's gebyrstruktur. Derfor bør du altid tjekke de nuværende satser på din egen konto, før du planlægger dit handelsbudget. Hvad sker der, hvis jeg glemmer koden? Dette er et af de hyppigste spørgsmål fra potentielle brugere. Svaret er desværre kategorisk: Hvis du ikke indtastede koden \"BONUS2027\" i feltet \"Referral code (optional)\" under oprettelsen, kan du ikke tilføje den bagefter. Der er ingen kundestøtteprocedure, der kan korrigere dette, og der er ingen mulighed for at lukke og genoprette profilen for at få koden tilføjet, uden at tabe historik og verifikation. Det er derfor afgørende at forberede sig før registreringen. Sørg for at have koden kopieret til udklipsholderen. Mange brugere finder det nyttigt at starte registreringen fra et direkte link, der automatisk udfylder feltet, eller at manuelt indsætte teksten for at undgå tastefejl. Hvis du har oprettet en konto uden koden, vil dine fremtidige handler blive faktureret til fuld pris, uden de 20% rabat på eligible fees. Hvornår udløber rabatten? Brugere bør dog være opmærksomme på, at vilkår og betingelser kan opdateres af udbyderen. Det er derfor altid en god idé at læse de aktuelle retningslinjer for henvisningsprogrammet, når du opretter din konto. Hvis der skulle ske ændringer i, hvordan rabatten beregnes eller hvilke produkter der er omfattet, vil disse opdateringer træde i kraft fremadrettet. Men for den nuværende struktur er fordelen bundet til kontoen, så snart koden er registreret korrekt. Er det en affiliate-link situation? Ja, det er vigtigt at være transparent omkring karakteren af denne artikel og de links, der er inkluderet. Linket til registreringen, som indeholder koden, er et henvisningslink (affiliate link). Det betyder, at forfatteren eller udgiveren af dette indhold kan modtage en provision eller kommission fra OKX, hvis du opretter en konto og handler via dette link. For dig som læser har dette ingen økonomiske konsekvenser. Du betaler ikke mere for tjenesterne, og du får stadig de samme fordele ved koden, som beskrevet ovenfor. Rabatten på 20% er en del af tilbuddet uanset hvem der sender dig hen. Formålet med artiklen er at informere om mekanismen bag henvisningskoder, så brugere kan træffe velinformerede beslutninger om deres handelsomkostninger. Vi opfordrer altid til, at du verificerer informationen direkte hos platformen, da vilkår kan ændre sig over tid. Kan koden ændre min VIP-tier? Nej, det kan den ikke. Det er en almindelig bekymring blandt seriøse tradere, der er optaget af deres volumen-baserede rang på børsen. Henvisningskoden BONUS2027 har udelukkende indflydelse på den procentvise rabat, der fradrages dine gebyrer. Den har ingen effekt på, hvordan din VIP-tier beregnes. VIP-tiers på OKX bestemmes typisk af din 30-dages handelsvolumen og din token-beholdning på platformen. At bruge en rabatkode ændrer ikke disse metrikker. Du vil altså stadig bevæge dig gennem tier-systemet baseret på din faktiske aktivitet. Rabatten hjælper dig med at beholde mere af din kapital, men den giver dig ikke en hurtigere vej til højere tiers med lavere grundgebyrer. De to systemer opererer parallelt, men uafhængigt af hinanden. Ofte stillede spørgsmål (FAQ) Her er de fem hyppigst stillede spørgsmål om brugen af denne specifikke kode, besvaret kort og kontant. 1. Kan jeg tilføje koden BONUS2027, hvis jeg allerede har en OKX-konto? Nej, koden skal indtastes i feltet \"Referral code (optional)\" ved oprettelsen af kontoen. Det er ikke muligt at tilføje eller ændre henvisningskoden på en eksisterende profil. 2. Gælder rabatten for alle",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "c65cb6dc2e3d6b5ff726b3b95e2c064d96cee0bf",
+   "title": "Fuze Finance and DDSC Team Up to Bring a Dirham Stablecoin Into UAE Payments",
+   "authors": [],
+   "venue": "Arageek",
+   "tier": "news",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWTNzeEZXSnRuSFUzWjRRR0g5RTRsb2JNMWtuZUxKY0I0WFVBc0g2UVFmd0xpN3U0akNlY3FQNFM1QU9EaUUzQm5aMzc1STlzVVdMRTU5aGswVHJPWFZCaFNXb0dYV2c2a2E4blE4aWJzRlpTdm5DNXBib3daVHVHUFJpQ2FFTTdNX1F4OS1OOW55MmpLbzgwQ2RQRjRPWU1TTTkxcnlB?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "87935758e84b7e518171c8edcf00b2c8ff1bbf00",
+   "title": "Cosa fa il codice referral BONUS2027 di OKX su spot e futures?",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.5281/zenodo.25542241",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Il codice invito BONUS2027 applica uno sconto del 20% sulle commissioni di trading pagate per le operazioni spot e futures, sia come maker che come taker. Questo vantaggio deve essere inserito obbligatoriamente nel campo \"Referral code (optional)\" durante la creazione dell'account, poiché non è possibile aggiungerlo successivamente. Di seguito analizzeremo nel dettaglio il significato dei termini tecnici coinvolti, l'impatto economico dello sconto e le procedure operative per verificare l'attivazione del beneficio. Glossario operativo: cosa significano i termini chiave Per comprendere appieno il valore di un codice referral o codice promo in ambito finanziario, è necessario definire con precisione il lessico utilizzato dalle piattaforme di scambio. Nel contesto di OKX, alcuni termini assumono sfumature specifiche che influenzano direttamente il calcolo delle spese operative. Il concetto di spot si riferisce al mercato a pronti, dove l'acquisto o la vendita di un asset avviene con consegna immediata e pagamento totale del controvalore. Al contrario, il termine futures indica contratti derivati standardizzati che obbligano le parti a comprare o vendere una determinata quantità di un bene a un prezzo fissato per una data futura. In questi mercati, il trader non possiede necessariamente l'asset sottostante, ma specula sulla variazione di prezzo, utilizzando spesso la leva finanziaria. Come il codice interagisce con la tariffazione Il meccanismo di sconto opera come una riduzione percentuale calcolata sull'importo effettivo della commissione addebitata per ogni trade chiuso. Se la tariffa base per un certo tipo di operazione è definita dalla tabella VIP dell'utente, il codice applica una detrazione diretta su quel valore numerico. Questo approccio garantisce che il risparmio sia proporzionale all'attività di trading svolta. Tuttavia, è cruciale distinguere quali prodotti rientrano nell'ambito dell'applicabilità. Non tutte le transazioni sulla piattaforma beneficiano di questa riduzione automatica. Ambiti di applicazione dello sconto sulle commissioni La copertura del beneficio legato al codice invito non è universale per tutti i servizi offerti da OKX. Esistono distinzioni nette tra le modalità di esecuzione degli ordini. Per chiarire quali attività generano un risparmio tangibile grazie allo sconto del 20%, possiamo schematizzare le categorie principali coinvolte ed escluse. Ecco le aree di trading coperte dallo sconto: Operazioni di compravendita nel mercato spot, dove si scambiano criptovalute reali contro stablecoin o valute fiat. Contratti perpetui e future standard, inclusi quelli inversi, dove si gestiscono posizioni long o short con leva. Ordini piazzati con ruolo di maker, ovvero quando si aggiunge liquidità al book degli ordini. Ordini piazzati con ruolo di taker, ovvero quando si prende liquidità dal book degli ordini. Al contrario, alcune funzionalità specifiche rimangono fuori dall'ambito dell'accordo di ribasso. Questa esclusione è una caratteristica strutturale del programma di affiliazione e non dipende dalla scelta dell'utente. È importante sottolineare che il codice BONUS2027 agisce esclusivamente sulla componente \"trading fee\" relativa agli scambi attivi. Chi utilizza frequentemente la funzione Convert potrebbe non percepire alcun cambiamento immediato nelle proprie estratte conto, poiché tale strumento è progettato per la comodità piuttosto che per l'ottimizzazione delle tariffe. Per chi opera attivamente sui mercati regolamentati o decentralizzati attraverso l'interfaccia di scambio, invece, l'impatto è visibile su ogni singola chiusura di posizione. Calcolo pratico del risparmio economico Comprendere la teoria è utile, ma vedere i numeri rende concreto il beneficio. Consideriamo un esempio tipico basato sulle tariffe attuali per un utente di livello Regular, che costituisce la categoria di ingresso per la maggior parte dei nuovi registrati. Supponiamo che questo trader generi un volume mensile di 50.000 USDT esclusivamente attraverso ordini taker nel mercato spot. Senza l'applicazione di alcun codice sconto, la commissione base applicata è dello 0,10%. Il calcolo aritmetico mostra chiaramente la differenza. Ecco i passaggi fondamentali per determinare il costo reale: Determinare la commissione lorda moltiplicando il volume mensile per la tariffa base (50.000 x 0,001 = 50 USDT). Calcolare il valore dello sconto applicando il 20% alla commissione lorda (50 x 0,20 = 10 USDT). Sottrarre lo sconto dalla commissione originale per ottenere il costo netto (50 - 10 = 40 USDT). Estendere il dato su base annuale per valutare l'impatto cumulativo (40 x 12 = 480 USDT annuali). In assenza del codice, il trader avrebbe speso 600 USDT in un anno (50 x 12). Con l'inserimento corretto del codice BONUS2027, la spesa si riduce a 480 USDT. Il risparmio annuo netto è quindi pari a 120 USDT. Questo importo può variare significativamente in base al volume di scambio e al mix tra ordini maker e taker. Ad esempio, le tariffe futures sono generalmente inferiori (maker 0,02%, taker 0,05%), il che significa che lo sconto assoluto sarà minore per lo stesso volume nominale, ma la percentuale di risparmio resta costante al 20%. Verifica dell'attivazione del beneficio Una volta completata la registrazione, l'utente ha la responsabilità di confermare che il sistema abbia riconosciuto correttamente il link associativo. L'interfaccia di OKX prevede percorsi specifici per visualizzare lo stato del proprio account. Accedendo alla sezione dedicata agli incentivi, è possibile controllare la percentuale attiva. Se il valore visualizzato è 0%, significa che il codice non è stato collegato al profilo. Procedura di inserimento e vincoli temporali L'aspetto più critico nella gestione di qualsiasi codice promo riguarda il momento esatto della sua introduzione nel sistema. La finestra di opportunità per applicare lo sconto è limitata alla fase iniziale di onboarding. Durante la compilazione del modulo di iscrizione, esiste un campo dedicato etichettato in inglese come 'Referral code (optional)'. È imperativo digitare la stringa alfanumerica BONUS2027 in questo spazio vuoto prima di premere il pulsante di conferma definitiva. Se si omette questo passaggio, la configurazione del profilo viene salvata senza l'attribuzione del referrer. Una volta che l'account è attivo, non esistono metodi tecnici o amministrativi per retrodatare l'inserimento del codice. Il sistema blocca la modifica di questo parametro per preservare l'integrità dei dati contrattuali legati all'affiliazione. Pertanto, la preparazione preventiva è essenziale: l'utente dovrebbe avere il codice pronto da copiare e incollare mentre compila i propri dati anagrafici. Per accedere all'offerta descritta in questa guida, è possibile seguire il percorso di registrazione ufficiale che include automaticamente i parametri necessari. Dopo aver creato l'account, la verifica dello stato dello sconto deve essere effettuata manualmente dall'utente. Navigando nel menu principale, bisogna selezionare la voce 'Rewards', che tradotto in italiano corrisponde a \"Ricompense\" o \"Premi\". All'interno di questa sezione, appare una sotto-categoria denominata 'Invite perks', indicante i privilegi legati agli inviti. Qui viene mostrato il tasso percentuale attuale applicato alle commissioni idonee. Interfaccia e nomenclatura locale Gli utenti italiani possono trovare le diciture originali in inglese mantenute anche nelle versioni localizzate dell'applicazione mobile e desktop. È utile memorizzare i nomi inglesi 'Rewards' e 'Invite perks' poiché costituiscono i punti di ancoraggio visivi principali. La dicitura 'Referral code (optional)' rimane invariata nel form di iscrizione. Utilizzare queste parole chiave aiuta a orientarsi rapidamente nelle impostazioni, evitando confusione con altre sezioni come i centri di assistenza o i portafogli custodial. Impatto sul livello VIP e sulla struttura tariffaria Una domanda frequente riguarda l'interferenza tra gli sconti promozionali e la progressione di status dell'utente. Molti trader temono che accettare un codice sconto possa congelare il proprio avanzamento verso livelli VIP superiori o modificare le condizioni base. I fatti dimostrano il contrario. Il codice BONUS2027 funziona come un additivo indipendente rispetto alla scala tariffaria strutturale. Il raggiungimento di un nuovo livello VIP dipende esclusivamente dal volume di trading cumulativo e dalla holding period degli asset, fattori che non vengono alterati dall'applicazione dello sconto. Anche se si ottiene un vantaggio economico immediato, i requisiti per salire di fascia rimangono identici. Se un utente passa dal livello Regular al livello VIP 1 grazie al suo volume, le nuove tariffe base sostituiranno quelle precedenti, ma lo sconto del 20% continuerà ad applicarsi alle nuove percentuali ridotte, sempre che il programma di affiliazione resti attivo secondo i termini vigenti. Non c'è alcuna penalità nascosta né alcun blocco artificiale della crescita del profilo. Aspetti legali e trasparenza informativa Come per ogni contenuto informativo di natura finanziaria, è doveroso dichiarare la natura commerciale di alcuni collegamenti presenti in questo testo. Il link fornito e il codice BONUS2027 hanno carattere di affiliazione. Ciò implica che l'autore di questa guida potrebbe ricevere una commissione da parte della piattaforma di scambio qualora un lettore decida di registrarsi e operare utilizzando questi parametri. È importante precisare che questa dinamica non comporta alcun costo aggiuntivo per l'utente finale; le tariffe e gli sconti rimangono esattamente quelli pubblicizzati, indipendentemente dall'uso del link specifico. Dal punto di vista del rischio, il trading di strumenti finanziari complessi come futures e criptovalute comporta volatilità elevata. Le perdite possono superare l'investimento iniziale in caso di utilizzo improprio della leva. Prima di aprir",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "b4daba7235059910e378459898f743dfc56e1dd5",
+   "title": "Code de parrainage OKX BONUS2027 : comment suivre vos économies de frais sur un trimestre",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.5281/zenodo.25542290",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Le code de parrainage OKX BONUS2027 offre une réduction de 20 % sur les frais de trading payés pour les ordres maker et taker, tant sur le marché spot que sur les contrats à terme. Ce code doit être saisi dans le champ « Referral code (optional) » lors de la création du compte, car il ne peut pas être ajouté après l'inscription. Ce guide pratique vous explique non seulement comment activer cette remise, mais surtout comment mettre en place une routine simple de suivi via un tableur pour mesurer concrètement l'impact de ces économies sur votre portefeuille au fil des mois. Nous verrons ensemble les mécanismes de base, les limites du programme, et une méthode éprouvée pour vérifier si la réduction est bien appliquée. Vous trouverez ci-dessous les étapes détaillées pour intégrer ce code, comprendre les conditions d'éligibilité, et organiser votre comptabilité personnelle pour maximiser la visibilité sur vos coûts réels. Comprendre le fonctionnement du code BONUS2027 L'avantage concerne les deux types d'ordres principaux sur les marchés actifs : les ordres maker (qui ajoutent de la liquidité au carnet d'ordres) et les ordres taker (qui retirent de la liquidité). Que vous achetiez ou vendiez du Bitcoin, de l'Ethereum ou d'autres actifs numériques sur le marché spot, ou que vous ouvriez des positions sur les futures perpétuels, la réduction s'applique. Cependant, il est crucial de noter certaines exclusions importantes. Les fonctionnalités telles que l'achat rapide (Buy/Sell) via carte bancaire ou tiers, ainsi que la conversion instantanée d'actifs (Convert), ne bénéficient pas de cette remise. De même, l'activation du code n'a aucune incidence sur votre statut VIP ; elle ne fait pas monter ni descendre votre palier de fidélité, qui dépend uniquement de votre volume de trading global. Pour illustrer l'impact réel, prenons un exemple chiffré basé sur les tarifs standards. Supposons que vous soyez un utilisateur régulier avec un volume mensuel de 50 000 USDT sur le spot, exécutant des ordres taker facturés à 0,10 %. Sans réduction, vous paieriez 50 USDT de frais par mois, soit 600 USDT par an. Avec l'application du code BONUS2027, la facture mensuelle tombe à 40 USDT, ramenant le total annuel à 480 USDT. L'économie annuelle est donc de 120 USDT. Ce chiffre peut sembler modeste pour un petit trader, mais il devient significatif dès que le volume augmente, rendant le suivi rigoureux indispensable. Où saisir le code lors de l'inscription La procédure d'activation est unique et irréversible une fois le compte créé. Lors de votre passage par la page d'enregistrement, vous rencontrerez un champ spécifique intitulé « Referral code (optional) ». C'est ici qu'il faut entrer la séquence BONUS2027. Si vous omettez cette étape, il sera impossible d'ajouter le code ultérieurement. Aucune option de modification manuelle, aucun contact avec le service client et aucune ouverture de nouveau compte ne permettront de récupérer cette réduction a posteriori. Il est donc impératif de vérifier la saisie avant de valider la création du profil. Une fois l'inscription terminée, la vérification de l'activation se fait directement dans l'interface. Vous devez naviguer vers le menu principal, souvent accessible via l'icône de profil ou le tableau de bord, puis sélectionner la section « Rewards ». À l'intérieur de cet onglet, cherchez la sous-section « Invite perks ». Si le code a été correctement lié, le taux de remise affiché sera de 20 %. Si vous voyez « 0 % », cela signifie que le code n'a pas été enregistré avec votre profil. Dans ce cas précis, comme mentionné précédemment, aucune correction n'est possible après coup. C'est pourquoi nous recommandons vivement de faire cette vérification immédiatement après la première connexion. Pour ceux qui souhaitent s'assurer de partir sur de bonnes bases, voici un lien direct vers la page d'inscription où le champ est pré-rempli ou facilement accessible : Rejoindre OKX avec le code de parrainage. Utilisez cette adresse pour minimiser les risques d'erreur de saisie. Pourquoi tenir un journal des frais est utile Beaucoup de traders ignorent leurs coûts réels parce qu'ils se concentrent uniquement sur les gains ou les pertes de prix des actifs. Pourtant, les frais de transaction constituent une fuite silencieuse de capital. Sur une période de trois mois, soit un trimestre, l'accumulation de petits pourcentages peut peser lourd sur la performance nette. Tenir un journal des frais vous permet de transformer une dépense invisible en une donnée visible et analysable. Cette démarche répond à plusieurs objectifs pédagogiques et pratiques. Premièrement, elle vous force à confronter la théorie (les tarifs affichés sur le site) avec la réalité (ce qui est réellement débité de votre compte). Deuxièmement, elle permet de vérifier si la réduction liée au code fonctionne systématiquement. Parfois, des anomalies techniques ou des changements de conditions générales peuvent intervenir. Un suivi manuel vous alerte rapidement si un ordre censé bénéficier de la remise n'en profite pas. Troisièmement, cela aide à ajuster votre stratégie. Si vous constatez que les frais taker représentent une part disproportionnée de vos dépenses, vous pouvez chercher à passer davantage d'ordres limit (maker) pour optimiser votre coût moyen. Un journal bien tenu sert aussi de document justificatif pour votre propre gestion fiscale ou comptable, selon la juridiction où vous résidez. Avoir un historique clair des frais payés et des réductions obtenues simplifie grandement la déclaration éventuelle de revenus ou de pertes en capital. Structure simple d'un tableur trimestriel Vous n'avez pas besoin d'un logiciel complexe. Un fichier Excel ou Google Sheets suffit largement. L'idée est de créer une structure qui capture les données essentielles sans vous demander plus de deux minutes par semaine. Voici les colonnes recommandées pour votre feuille de calcul principale : Date : La date exacte de la transaction. Type de marché : Spot ou Futures. Type d'ordre : Maker ou Taker. Volume échangé : En devise fiat (USDT/EUR) ou en crypto. Frais bruts théoriques : Calculés selon le tarif standard affiché sur la page des frais de la plateforme. Frais réellement payés : Le montant débité sur votre compte après application éventuelle de la remise. Écart constaté : La différence entre les frais théoriques et réels (doit correspondre à 20 % si le code est actif). Exemple de calcul automatisé Dans votre tableur, vous pouvez utiliser des formules simples pour éviter les erreurs humaines. Si la colonne E contient le volume et la colonne F le tarif standard (par exemple 0.10% ou 0.001), la formule pour les frais théoriques serait =E2*F2. Pour les frais attendus avec la remise, la formule serait =E2*F2*0.8. En comparant ensuite cette valeur avec le solde réellement débité, vous identifiez immédiatement toute anomalie. Récupérer les données depuis l'historique OKX La plateforme OKX fournit des historiques de transactions détaillés. Pour alimenter votre journal, vous devrez régulièrement exporter ou copier-coller ces informations. Rendez-vous dans la section « Ordres » ou « Historique des transactions » de votre tableau de bord. Vous pouvez filtrer par période (par exemple, les 30 derniers jours) et par type de marché. Il est conseillé de faire cette extraction à intervalle régulier, par exemple tous les dimanches soir. Cela crée une habitude et évite l'accumulation de tâches administratives fastidieuses. Lors de l'exportation, vérifiez que les champs « Frais payés » et « Tarif appliqué » sont bien présents dans le fichier CSV téléchargé. Si ces colonnes sont absentes, vous devrez peut-être consulter le détail de chaque ordre individuellement, ce qui est moins efficace mais reste faisable pour des volumes modestes. N'oubliez pas que les frais peuvent être payés dans différentes devises (l'actif négocié ou un stablecoin comme USDT). Assurez-vous de convertir ces montants dans une monnaie commune (comme l'USD ou l'EUR) dans votre tableur pour avoir une vue cohérente de vos dépenses totales. Vous pouvez utiliser un convertisseur intégré ou une formule reliant le taux de change moyen de la journée. Vérifier l'application correcte de la remise Une fois vos données collectées, la phase d'analyse commence. Regardez la colonne « Écart constaté » de votre tableur. Si le code BONUS2027 est actif, cet écart doit être positif et représenter environ 20 % des frais bruts. Par exemple, si vous avez payé 10 USDT de frais, l'écart devrait indiquer que vous avez économisé 2,5 USDT par rapport au tarif standard, ou que le montant débité était de 8 USDT au lieu de 10. Si vous constatez que certains ordres ne reflètent pas cette réduction, vérifiez d'abord la nature de la transaction. Rappelez-vous que les conversions instantanées et les achats directs via des prestataires externes ne sont pas éligibles. Si la transaction concernait bien un ordre spot ou futures classique, et que la remise n'apparaît pas, retournez dans « Rewards » -> « Invite perks » pour confirmer que le statut est toujours à 20 %. Il arrive parfois que des mises à jour temporaires de l'interface affichent des données obsolètes, mais le calcul backend reste correct. Votre historique de frais est la source de vérité ultime. Les limites du programme de réduction Il est important de garder une vision réaliste des bénéfices. La réduction de 20 % s'applique sur les frais payés, mais elle ne couvre pas tous les coûts potentiels. Par exemple, les frais de retrait réseau (gas fees) restent à votre charge totale et ne sont pas concernés par le code promo. De même, si vous utilisez des produits structurés complexes ou des options exotiques, vérifiez les termes spécifiques de ces instruments, car ils peuvent avoir des grilles tarifaires distinctes non couvertes par la remise générale sur le spot et les futures basiques. De plus, les taux de base eux-mêmes peuvent varier selon votre niveau VIP ou d",
+   "score": 3.5,
    "matched": [
     "stablecoin"
    ],
@@ -497,7 +1451,7 @@
    "published": "2026-12-21",
    "retrieved": "2026-12-22",
    "url": "https://doi.org/10.5281/zenodo.25502328",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25502329/files/TruceHQ-agent-payment-disputes-working-paper.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -520,6 +1474,29 @@
    "published": "2026-12-21",
    "retrieved": "2026-12-21",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdkpKbnVTc2t4RnkwM1JPUmpTUlZaaDVRWTMxZDFsb2JaTG0zZDJKc0Z4N1I2S1NRT3BqWFViT3Z2UUlSRWpKTWk3VkNHTU9iRE9fNDVFWnkyTGtSTlhldnJxOGhVSklTTXZNeFdGa0hjdkFmdlAzMm9BdEpuS0l2YUVscFRiZWJnaGtEYjVZQThrQQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 8.5,
+   "matched": [
+    "agent payments",
+    "stablecoin",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "411413aa8e48e8ea75388b9ab366533114e93855",
+   "title": "AI Agent Payments, Ramp at $78B and Asia's Stablecoin Push",
+   "authors": [],
+   "venue": "FinanceX Magazine",
+   "tier": "news",
+   "published": "2026-12-21",
+   "retrieved": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2s3V1FpT3RzNlRkSTJ0Y0lOZWF0U1dPTXRaamFrc2ZLcFN5aWVza3htOXBYYl9FRE5ERE1KcWhxR1FFRVBSUDA5bzFDeUhOQ2Q3QU5kUk9rQTNRdUlNRFJxdVJsTUJVTktSOVZNbnc0WUNkam9SQVloenM0bzJSM3Y0akpGTmt3cWFObV9uOUM5TnJ1cVNNVA?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -567,7 +1544,7 @@
    "published": "2026-12-21",
    "retrieved": "2026-12-22",
    "url": "https://doi.org/10.5281/zenodo.25501685",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25501686/files/Total_Experience_in_the_Age_of_AI_Agents.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -590,7 +1567,7 @@
    "published": "2026-12-21",
    "retrieved": "2026-12-22",
    "url": "https://doi.org/10.5281/zenodo.25504295",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25504296/files/The_Future_of_CRM_and_Total_Experience.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -603,21 +1580,21 @@
    "source": "openalex"
   },
   {
-   "id": "bf1dd63fbf0a2c9ad5cbf22a318006b04f6d3eff",
+   "id": "d83f61f3b08248b2b3af1e353fabe9a3729424e1",
    "title": "Broken Promises: Agent Abuse in the ERC-8004 Ecosystem",
    "authors": [
     "Chong Chen",
     "Shuohan Wu",
-    "Yuhan Jin",
+    "Jin Yuhan",
     "Yi Sun",
     "Xiaohu Yang",
     "Jiachi Chen"
    ],
-   "venue": "arXiv cs.MA",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-12-21",
    "retrieved": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.34920",
+   "url": "https://doi.org/10.48550/arxiv.2612.34920",
    "pdf_url": "https://arxiv.org/pdf/2612.34920",
    "html_url": null,
    "embeddable": true,
@@ -628,7 +1605,7 @@
     "ERC-8004",
     "AI agent"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "40795736ac87052078f428c253eb9c4031604084",
@@ -814,6 +1791,29 @@
     "agentic commerce"
    ],
    "source": "google_news"
+  },
+  {
+   "id": "51dfd4dd43b43ac69c09aa95069e244b38578785",
+   "title": "Complexity Alchemy",
+   "authors": [
+    "Justin Neal Thomas Conzet"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-21",
+   "retrieved": "2026-12-23",
+   "url": "https://doi.org/10.5281/zenodo.25513021",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Complexity Alchemy: Maps two years insights mathematics, elemental OS, nested time chambers, portable agent, 420 swarm, agent payments into layered architecture expanding from zero point. Firmamentism, Frictionology, Retainium Ethics PROPOSED, arithmetic VERIFIED.",
+   "score": 6.0,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "openalex"
   },
   {
    "id": "63d8fb66d8a1cb6a1a06845ba98a67acd97cb4a0",
@@ -1061,16 +2061,16 @@
    "published": "2026-12-21",
    "retrieved": "2026-12-22",
    "url": "https://doi.org/10.17132/2693-3179.1690",
-   "pdf_url": null,
+   "pdf_url": "https://elischolar.library.yale.edu/cgi/viewcontent.cgi?article=1690&context=journal-of-financial-crises",
    "html_url": null,
    "embeddable": false,
-   "oa": false,
+   "oa": true,
    "abstract": "The tokenization of traditional bank deposits represents claims on regulated institutions in digital token form, operating in distributed ledgers such as blockchains. This paper examines the architecture, models, and early implementations of tokenized deposits and assesses their implications for financial stability, comparing them to those associated with traditional deposits and with stablecoins.",
    "score": 4.0,
    "matched": [
     "stablecoin"
    ],
-   "source": "crossref"
+   "source": "openalex"
   },
   {
    "id": "3feca2e269e03590577cc75fd63134de95ca4ead",
@@ -1140,6 +2140,27 @@
    "source": "google_news"
   },
   {
+   "id": "f4fa06537206865ef8546dbd6429e023002ba3f0",
+   "title": "Kakao Pay and Coinbase aim to settle won stablecoin payments in seconds — r3al1ty",
+   "authors": [],
+   "venue": "ForkLog",
+   "tier": "news",
+   "published": "2026-12-21",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ1BocmFGV3V6Vy1LRzhQRDNaYjR1b1JCMDZaRVRrNHUwQXhOUGFTUHdmZnlFWUNrOHBrMldSdHV2RWdHR0xyN3ZjNVN2ejRjS0pjX1hYRUlsRDJ2Vk9Fc0lVYmJEMVN4bUJIRXV1dG1JUkdBWnN2bkNSWDNsb1NvSF9Od3hSbUdrZm1NbkxDRUhTeVNLMF9Bd0VuZkVjcE43NDl0VEFOM3ZnZw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "e64f804fe5689f16033e24328a96dbb3fab98bab",
    "title": "Kakao Pay Partners With Coinbase on Won-Backed Stablecoin, Moves to Build On-Chain Payment Network",
    "authors": [],
@@ -1183,7 +2204,7 @@
    "source": "openalex"
   },
   {
-   "id": "9959ed2108b02b3bd13f1f8404525e0f46f96fdb",
+   "id": "766b52d232bfdcde2e9670976e33b1353eacf588",
    "title": "A Graded Delegation Architecture for Agentic Commerce",
    "authors": [
     "Chi‐Jen Wu",
@@ -1195,7 +2216,7 @@
    "tier": "preprint",
    "published": "2026-12-20",
    "retrieved": "2026-12-22",
-   "url": "https://arxiv.org/abs/2612.31368",
+   "url": "https://doi.org/10.48550/arxiv.2612.31368",
    "pdf_url": "https://arxiv.org/pdf/2612.31368",
    "html_url": null,
    "embeddable": true,
@@ -1931,6 +2952,26 @@
    "source": "google_news"
   },
   {
+   "id": "e8c3a32c0f69cf78f41c94819e9932141def99f9",
+   "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
+   "authors": [],
+   "venue": "Modern Retail",
+   "tier": "news",
+   "published": "2026-12-18",
+   "retrieved": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDl4VkVzMk5rclM2OXVfMlFaUDFObFhVMGpKdm9lMkNGRzlpek5ONE9nUW42OElZUEVWTmh1Mm9SUzFRdk5GSU9yOGZBWWg0Vm5PT1puMFRRcUwySGpCUTBKRGFqUEF5OXBWT25IeEZGWEFINUJNdkV2WjdRTlp2S2x2MXlzdHRrYTJjSkljRHJ5T3U3azZpNm5Zb2lTamtoRm54UVF1Tm9EdEViLWk5N1VNaVBJQQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "b0722611cd7dea3f88ebfdf0f69c99af24264d0d",
    "title": "Show HN: Scored crypto news for trading agents over MCP, paid per call with x402",
    "authors": [
@@ -2191,6 +3232,27 @@
     "stablecoin"
    ],
    "source": "crossref"
+  },
+  {
+   "id": "aab8aaaab80f06ebbf7016843b5748c9dc6f5a3f",
+   "title": "AI Agent Identity Needs Blockchain, Legal Experts Say",
+   "authors": [],
+   "venue": "BeInCrypto",
+   "tier": "news",
+   "published": "2026-12-18",
+   "retrieved": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBROUhxdUJCMV9yWE9Rd09TTG9NU3dGZkFqczFzeHNqR0NmSEktcTNWWlFKMUlxYkFfQm9xVzFWSC12NTlBUmlKY1NfN0VwQVczMjkzS3NBd25fX3FGcHg5MUtRSFBrQ2VSS3FMdmVFaFZ5djJj?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 4.0,
+   "matched": [
+    "agent identity",
+    "AI agent"
+   ],
+   "source": "google_news"
   },
   {
    "id": "aa7a89d3a3b31dcb518898c927e138ba987936d4",
@@ -2543,26 +3605,6 @@
    "source": "google_news"
   },
   {
-   "id": "e8c3a32c0f69cf78f41c94819e9932141def99f9",
-   "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
-   "authors": [],
-   "venue": "Modern Retail",
-   "tier": "news",
-   "published": "2026-12-17",
-   "retrieved": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDl4VkVzMk5rclM2OXVfMlFaUDFObFhVMGpKdm9lMkNGRzlpek5ONE9nUW42OElZUEVWTmh1Mm9SUzFRdk5GSU9yOGZBWWg0Vm5PT1puMFRRcUwySGpCUTBKRGFqUEF5OXBWT25IeEZGWEFINUJNdkV2WjdRTlp2S2x2MXlzdHRrYTJjSkljRHJ5T3U3azZpNm5Zb2lTamtoRm54UVF1Tm9EdEViLWk5N1VNaVBJQQ?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 6.0,
-   "matched": [
-    "agentic commerce"
-   ],
-   "source": "google_news"
-  },
-  {
    "id": "438d7edbd412ac2ff50faa7f7c4a04e1acf64bcf",
    "title": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce",
    "authors": [],
@@ -2631,6 +3673,26 @@
    "published": "2026-12-17",
    "retrieved": "2026-12-17",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM21mRmVPUWZOaTczdmNkYXVtc2N0M2tpUzF6djNnWnFCVFhqaEc2TlRPZk1ZMFBrTWhfQUpqZF9UeG4xUXZOdV9zNVF5NmNWZkNELU5tZFRDc21aSm9hOGNUaEpxeGdOZ1VwdEtsZkEwY3BmQmRnM3pXa0NQNnNjd01ydVdlTE5YT01HcmpzLUFiaDlKOEhpY3RhVjdFbjBrb2NRWGRaWXdaMFUtbE5rWDN1VmExUQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "1cbdb9b4c4d3a92f33959cbad70c039e396302a9",
+   "title": "Syndigo grounds agentic commerce in trusted product data with Microsoft Foundry",
+   "authors": [],
+   "venue": "Microsoft",
+   "tier": "news",
+   "published": "2026-12-17",
+   "retrieved": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0k4bnhMUUw4YVhEcnBGVGtibzIzYnBybTRNVG5GbktNTDhaZE1XUXBDOVFOaEdQMGplcTlQZGU2ZjMycndYdUVaNnY3bk55ajN1dWhacFZIcFoxSnlrYy1nYm5OOXFoaHp3UEN6djBtZEFlcjhfcFRoWVgwNWJoLQ?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -6930,27 +7992,6 @@
    "source": "openalex"
   },
   {
-   "id": "aab8aaaab80f06ebbf7016843b5748c9dc6f5a3f",
-   "title": "AI Agent Identity Needs Blockchain, Legal Experts Say",
-   "authors": [],
-   "venue": "BeInCrypto",
-   "tier": "news",
-   "published": "2026-12-10",
-   "retrieved": "2026-11-19",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBROUhxdUJCMV9yWE9Rd09TTG9NU3dGZkFqczFzeHNqR0NmSEktcTNWWlFKMUlxYkFfQm9xVzFWSC12NTlBUmlKY1NfN0VwQVczMjkzS3NBd25fX3FGcHg5MUtRSFBrQ2VSS3FMdmVFaFZ5djJj?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 4.0,
-   "matched": [
-    "agent identity",
-    "AI agent"
-   ],
-   "source": "google_news"
-  },
-  {
    "id": "8e97533b2c19f4e4ab2bf64a90264b906c4a4489",
    "title": "TMCP: A Tiered Secure Model Context Protocol with a Quorum-Signed Ledger for Off-Path Trust",
    "authors": [
@@ -8421,26 +9462,6 @@
    "score": 6.0,
    "matched": [
     "know your agent"
-   ],
-   "source": "google_news"
-  },
-  {
-   "id": "c0f48fc5507183c2f9b6f762cce6d1cc2ac2064c",
-   "title": "Jinnify Unveils the AI Commerce Industry Report 2026, Mapping Industry Challenges and a Blueprint for Agentic Commerce",
-   "authors": [],
-   "venue": "EIN News",
-   "tier": "news",
-   "published": "2026-12-08",
-   "retrieved": "2026-12-08",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYmF5WG9jZmF6XzR4OFA2SmZ5RjdDbXcxeE9DWUYtSjVtODN1OXFpTno5c0FFZy1Fc0JnZDdtNkY0Y3lQS1Q3bjNZZjVwLXlPX2hXVnNzYi16VXQ4bVhESk5PSXd4Sk9mSlhNTmJqMWNYMXBZZHNVZVNuX0s3V28wSkZYRzZOa0lKZUhQV1pIUjNYZ0tINHpkLTNsMWtnZllQTjVWVk5GY0UySURleEIxSnhmSEVnTHpZZ0N3T3gzemNCRW5PZXNIZms3UzZnVmlPYVpUeS1KeVl0ZzN2bGVuUGpGbmRkek0zSTU3MWo5MFI?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 6.0,
-   "matched": [
-    "agentic commerce"
    ],
    "source": "google_news"
   },
@@ -23505,6 +24526,30 @@
    "source": "federal_register"
   },
   {
+   "id": "f4c75ed84df9affd8fbcc06525ad5130e6f4f119",
+   "title": "When the customer is a machine: a systematic literature review and integrative framework of agentic commerce",
+   "authors": [
+    "Mahyar Tourchi Moghaddam",
+    "Mina Alipour",
+    "Klaus G Grunert"
+   ],
+   "venue": "In Review",
+   "tier": "preprint",
+   "published": "2026-10-22",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.21203/rs.3.rs-11222729/v2",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Artificial intelligence agents now search, evaluate, negotiate, and pay on behalf of consumers, while firms deploy agents that create content, personalize offers, and complete transactions. Agentic commerce therefore weakens a foundational assumption of marketing thought and marketing measurement: that the recipient of marketing activity is a human being. The evidence is scattered across marketing, information systems, computer science, economics, and law, and it has a largely forgotten first act in the shopbot research of the late 1990s. Following the SPAR-4-SLR protocol with PRISMA 2020 reporting, we screen 5,157 records from Scopus, Web of Science, and EBSCO Business Source and add verified snowballing to assemble 140 primary studies spanning 1994 to 2026. Each study is coded on influence direction, customer journey stage, delegation depth, method, and research wave. The synthesis yields an actor taxonomy with a five-level delegation ladder, an influence triad that separates marketing to, through, and by agents, an integrated account of trust and governance infrastructure, and a market-level analysis connecting both research waves. The Agentic Commerce Reference Framework consolidates this evidence into four auditable layers with explicit cross-layer dynamics, a ten-proposition research agenda, and five measurement instruments for analytics practice. A complete replication package accompanies the article.",
+   "score": 6.5,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "crossref"
+  },
+  {
    "id": "3356144195c38660fae29b5f87d35bc6b28deea2",
    "title": "Price insurance or cash-flow insurance? Energy subsidies and targeted transfers in a heterogeneous-agent economy",
    "authors": [
@@ -24062,30 +25107,6 @@
    "source": "crossref"
   },
   {
-   "id": "4554cf17997646caae1cf46ef181e1009a35b20e",
-   "title": "When the customer is a machine: a systematic literature review and integrative framework of agentic commerce",
-   "authors": [
-    "Mahyar Tourchi Moghaddam",
-    "Mina Alipour",
-    "Klaus G Grunert"
-   ],
-   "venue": "In Review",
-   "tier": "preprint",
-   "published": "2026-10-05",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.21203/rs.3.rs-11222729/v1",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": true,
-   "abstract": "Artificial intelligence agents now search, evaluate, negotiate, and pay on behalf of consumers, while firms deploy agents that create content, personalize offers, and complete transactions. Agentic commerce therefore weakens a foundational assumption of marketing thought and marketing measurement: that the recipient of marketing activity is a human being. The evidence is scattered across marketing, information systems, computer science, economics, and law, and it has a largely forgotten first act in the shopbot research of the late 1990s. Following the SPAR-4-SLR protocol with PRISMA 2020 reporting, we screen 5,157 records from Scopus, Web of Science, and EBSCO Business Source and add verified snowballing to assemble 140 primary studies spanning 1994 to 2026. Each study is coded on influence direction, customer journey stage, delegation depth, method, and research wave. The synthesis yields an actor taxonomy with a five-level delegation ladder, an influence triad that separates marketing to, through, and by agents, an integrated account of trust and governance infrastructure, and a market-level analysis connecting both research waves. The Agentic Commerce Reference Framework consolidates this evidence into four auditable layers with explicit cross-layer dynamics, a ten-proposition research agenda, and five measurement instruments for analytics practice. A complete replication package accompanies the article.",
-   "score": 6.5,
-   "matched": [
-    "agentic commerce"
-   ],
-   "source": "crossref"
-  },
-  {
    "id": "b8ff5d9595ffea7745038a418afdfb292913190f",
    "title": "Parallelism or Concession? Concurrency-Aware Procurement Negotiation for Agentic Commerce",
    "authors": [
@@ -24567,32 +25588,6 @@
    "matched": [
     "agent identity",
     "AI agent"
-   ],
-   "source": "arxiv"
-  },
-  {
-   "id": "d3ef9bc265a06563e82d4af2d8f3e301967ea1b7",
-   "title": "Issuer-Sovereign Agentic Payments",
-   "authors": [
-    "Dishant Sharma",
-    "Rajneesh Kaushal",
-    "Ashu Kanaujia"
-   ],
-   "venue": "arXiv cs.CR",
-   "tier": "preprint",
-   "published": "2026-09-23",
-   "retrieved": "2026-11-19",
-   "url": "https://arxiv.org/abs/2609.27452",
-   "pdf_url": "https://arxiv.org/pdf/2609.27452",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "AI agents are beginning to make real payments. Current approaches let an agent pay by relying on a credential provider that, in the approaches deployed today, typically sits outside the cardholder's bank. The spending rules are then enforced by the card network or that provider, and not by the bank itself. This leaves the issuing bank, which carries the financial risk, with little direct control at the moment a payment happens. This paper describes Issuer-Sovereign Agentic Payments, a method that keeps that control with the issuer. The cardholder approves a spending rule once, and the bank's own authentication component records it. Later, when the agent pays a specific merchant, the bank checks the merchant against the approved rule and generates the card authentication value only if the merchant is allowed. The payment then travels the normal card rails and is validated by the issuer, with no extra dependency introduced at execution.",
-   "score": 7.0,
-   "matched": [
-    "agent payments",
-    "AI agent",
-    "payments"
    ],
    "source": "arxiv"
   }
