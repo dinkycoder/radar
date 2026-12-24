@@ -1,14 +1,38 @@
 {
- "generated_at": "2026-12-23T17:48:08Z",
+ "generated_at": "2026-12-24T17:36:58Z",
  "errors": [],
  "counts": {
-  "peer_reviewed": 144,
-  "preprint": 244,
+  "peer_reviewed": 148,
+  "preprint": 258,
   "institutional": 5,
-  "news": 760,
+  "news": 776,
   "regulatory": 11
  },
  "items": [
+  {
+   "id": "11d0cc50d76eb881d995a13a5867b252b563bf9b",
+   "title": "Toward a General Theory of Process Governance: Accountable Specification, Independent Authority, and Consequence Closure Across Human, Machine, and Hybrid Execution, with an Existence Proof in Governed Agentic Commerce",
+   "authors": [
+    "Rao Mikkilineni",
+    "Sharma V Prasad"
+   ],
+   "venue": "Computer Science and Mathematics",
+   "tier": "preprint",
+   "published": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.20944/preprints202612.2564.v1",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "A process is a purpose-directed function realized through interacting tasks and entities under specified requirements, constraints, rules, and best practices. This article develops an executor-independent theory of process governance in which the object of governance is the commitment made by a process owner, not the intelligence or technology performing the work. For AI-enabled business models in which agents commit the firm, the theory specifies what must remain governed as executors change. Drawing on business process governance, the General Theory of Information, cybernetics, security architecture, and accountability theory, we extend a relational process model with a ratified constitution, action-specific independent authorization, enforceable effect boundaries, authoritative episodic memory, and accountable consequence closure. We propose eight invariants with falsifying conditions, a lifecycle model, and a compositional rule for processes that span organizations. We then report an implementation in agentic commerce at two scopes: one owner's governed network connected through proxies to the AP2 and Verifiable Intent reference code, and a federation of independently ratified owners under a scheme-level specification. Scripted scenarios on simulated counterparties exercise all eight invariants. The demonstration is an author-produced existence proof of the architecture. It does not establish standards conformance, adversarial robustness, or production performance.",
+   "score": 9.5,
+   "matched": [
+    "agentic commerce",
+    "AP2"
+   ],
+   "source": "crossref"
+  },
   {
    "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
    "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
@@ -18,7 +42,7 @@
    ],
    "venue": "Journal of Business Sectors",
    "tier": "peer_reviewed",
-   "published": "2026-12-23",
+   "published": "2026-12-24",
    "retrieved": "2026-11-20",
    "url": "https://doi.org/10.62222/krva3141",
    "pdf_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_df3f9250b1544c17b28297665d9182b0.pdf",
@@ -32,6 +56,243 @@
     "AI agent"
    ],
    "source": "openalex"
+  },
+  {
+   "id": "56f1419b2a573578341d3a152a6d3f7332c4c34f",
+   "title": "Multi-Agent Orchestration for Agentic Commerce: Coordinating Shopping, Payment, Rewards, and Fraud Agents in Real-Time Financial Transactions",
+   "authors": [
+    "Muralidharan Lakshmanan"
+   ],
+   "venue": "Journal of Electrical and Electronics Research",
+   "tier": "peer_reviewed",
+   "published": "2026-12-24",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.64820/aepjeer.32.21.26.122026",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Agentic commerce is shifting the process of digital commerce buying away from a set of stand-alone recommenders and towards orchestrated autonomous services that can identify items, approve payment, earn rewards and manage transaction risk all in one real-time interaction. This study suggests a multi-agent orchestration system where shopping, payment, rewards and fraud agents are linked together via a central coordinator and their functional boundaries are kept clear. The study created a synthetic data set of 127 transaction cases with varying customer use cases, merchant contexts, paymentterms, reward opportunities and fraud review signals for the evaluation. The dataset has been designed for experimentation and re-experimentation and does not include any personal information from other sources. Data preparation of transaction records, coordination of scenario execution and organization of experimental outputs and result graphs were done using Python, pandas were used for structured data handling and Matplotlib for the result graphs. The decision flow continuity, reliability of authorization, alignment of incentives, fraud control, consistency of response and readiness of audit are the key assessment points. Results show that by having a coordinated agent that takes care of managing the order of messages, the shared context, the policy checks and exception handling, it is more effective than letting independent services operate without being aware of each other across transactions. The architecture is suitable for financial commerce platforms that need quick decisions and secure automated responses, improved accountability, and customer experience throughout the entire purchasing process.",
+   "score": 7.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "4a93212b2eb4873da947c3f03544519eca74279a",
+   "title": "Agentic checkout needs delivery, not just payment",
+   "authors": [],
+   "venue": "The Paypers",
+   "tier": "news",
+   "published": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUpLWE9xX0xQMk9DV214d0dSc3JXaThVbnhXb1N4WmZvXzRNOEF2ZXB6WS1Wc2tHMHFWNXE5WFJnMV80SndWZXdRR2ZQTW1YbmpCTmR4aVdsRFladDRJSklfNTBsTGVreXNEU005Q1VzX2dtWHdkWjVsenREOTJreGh0THVmaEd2U21PcmdWOHQwcFhqTzRTb2ctMjBjM0VBZ3dNbWtuUS1FZE5IRzh1MHlzUVJKOHRaZDZIU0s5OA?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "9abf67ee22ca871ba2a479d584ce3cf99b47e538",
+   "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
+   "authors": [],
+   "venue": "Yahoo Finance",
+   "tier": "news",
+   "published": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZnQTBLVkFRZ05ELU1UaGNEZnJiM1hSV2UyekxfTnBrZVBhRHpQdXA2T0laMnZQWGVNWFctZUk0WVI4SjUzNzEyb0tOOWZZS1VtRXZKWEthQzE5YUsyX3ZMMmEtRk42cy1fUzN4b0dGa0tDODBteVZMNlkwdmVlWjh6WG8wYl9ULWlNWDZlX0RyazFjWU9ld1VvNl9jMUJPbFJ6R1hBdw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "5f94a55b3aabf86fa4b9f13a16396a541ea44f38",
+   "title": "Know Your Agent in Crypto: How AI Wallet Identity Works in 2027",
+   "authors": [],
+   "venue": "CoinGabbar",
+   "tier": "news",
+   "published": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOUJ3UlVLb1F4QzN4YldrS1lnYjhycHF3VWx0ZHV6UFFydDFpSGZ3cVY5MV9uM3lqRUE4V1BKZk1iYU9OYjU0dkhJbmFSbkRPdy0zdmVNQUV5SEtkZkozRmpuaThTVnhZRi1pazFBZTRRSEN2VENDd3R4Ujd1MkF6b1RoWjllV20zZ1lvYw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "know your agent"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "6cbf9121efd35355fc8a5b46f382e119212c2e94",
+   "title": "Business-to-Agent Commerce gets a Real-World Test in Hong Kong Retail",
+   "authors": [],
+   "venue": "FinanceX Magazine",
+   "tier": "news",
+   "published": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNGxkQkxNdk84XzdsTnd1Y3VqV0hGQlZ5cWkzTDRwQWRHLUZ3SkloWFdNRFlHX2tXclRmYzQ4RkozbWMtOXBBZzBaUjIxa1FQeUh1YjRWNk5BNUdDSVg3YVBnVGR0MkhnT2F3QU1NNGVobHZNWnA4SGN0eTE1VTBTMFZINXBrc0s2UDRYR2pKdHp3RlpvZlRKbHI2V2RpXy1LZUZDTm84R2JHY2c?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "cce5c5693605a74ae8e87605c9656b9e9f40bfc3",
+   "title": "Sui Launches Public Beta for On-Chain Agent Payments",
+   "authors": [],
+   "venue": "Coinfomania",
+   "tier": "news",
+   "published": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOREtkejU4SDY4RnhMdUFwV0U3eVFzc3RTQzN1VXVzLWpQTmg4T00tN3hWMzNja2ZDRlQ5WXBIb21tNUdVM0lySlJIdWQ0cEFNMlhGVTFPNDkwRjNlZEhYQ0FxT1lBTnhUSUZzZXAwRmVNd01iblZxQnBFNzlRa0JkYVdCNA?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "ba42b459aa5473bb2b49c4a3adbddb681d123bb9",
+   "title": "BankThink There is a huge charge-back problem looming over agentic payments",
+   "authors": [],
+   "venue": "American Banker",
+   "tier": "news",
+   "published": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2hqT2ptTVlQYmk4UkNkXzQzY0dhWWtDQnhwVmhiQVRlQlVpUnU2X1BLbXZyY3dOYWZ5c1BpTjhYSkdoQmJpdC1sNkRIRnpTN2RVdjE3ZVotM19sa0FRNlNhclBFbTc2SlJvakFXTElwYXlhejRlbzRDcUpOUFI1a3ZuV19oX0VpaVp6ZC1wRjJUbmN6SHd6T3N0aHozb09CWlRnb2Jqcw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
+   "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
+   "authors": [
+    "Kranthi Kumar Gunda",
+    "Geetha Arjunan"
+   ],
+   "venue": "International journal of intelligent engineering and systems",
+   "tier": "peer_reviewed",
+   "published": "2026-12-24",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Distributed Artificial Intelligence (AI) systems face challenges in agent identity verification, context integrity, traceability, and scalable blockchain anchoring without a continuously trusted central authority. This paper proposes PoCA-Mithril, a blockchain framework for verifiable agent communication. Proof-of-Context Attestation (PoCA) signs agent identity, context, timestamp, and safety metadata. A Mithril-Inspired Relay (MR) batches proofs via Merkle trees and a SHA-256 signature digest before Solidity smart-contract anchoring. Prototype (Python, Web3.py, decentralized identifiers, Ganache, web interface) averaged 1.2555, 1.9402, and 3.5815 ms for Elliptic Curve Digital Signature Algorithm (ECDSA) keypair generation, PoCA generation, and verification. Relay aggregation stays below 0.04 ms; five-proof batching cuts transactions 80%. It authenticates identity and context metadata, not complete response-content integrity. Persistent request-ID storage with database-enforced uniqueness rejects duplicates; restart and shared-database tests confirmed persistence. Five-process concurrency yielded one accepted claim, four duplicate rejections; multi-server verification remains unevaluated. An AgentDID-inspired baseline and 10,000-operation workloads characterize the local prototype, not distributed-blockchain performance. Response-content binding, model artifact, and runtime-execution verification remain future work.",
+   "score": 5.0,
+   "matched": [
+    "agent identity",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
+   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
+   "authors": [
+    "Mohammad Mahdi Khosravi",
+    "Mohammad Hossein Soheili"
+   ],
+   "venue": "Legal Studies in Digital Age",
+   "tier": "peer_reviewed",
+   "published": "2026-12-24",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.61838/kman.lsda.509",
+   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "dc8f7ef0541c06b750a1e9e82307a5840b6d7323",
+   "title": "Do Reserve Disclosures Move Stablecoin Markets? Event-Study Evidence from USDT and USDC",
+   "authors": [
+    "Tae-Woong Ham",
+    "Se-Hak Chun"
+   ],
+   "venue": "FinTech",
+   "tier": "peer_reviewed",
+   "published": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.3390/fintech0004675558",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Stablecoin issuers publish reserve reports to assure holders of redemption at par; whether markets respond is unclear. We study USDT and USDC over April 2021–March 2025 using a rule-based sample of 54 routine disclosures (15 USDT, 39 USDC) and four stress episodes (the U.S. Commodity Futures Trading Commission (CFTC) order and the Terra, FTX, and Silicon Valley Bank (SVB) shocks). Circle’s undated attestations are dated by signature or file-creation proxies. Routine disclosures produce no detectable cumulative abnormal returns (CARs; USDT CAR(−5,+5) = +0.85 basis points (bp), p = 0.73; USDC +0.23 bp, p = 0.64), and equivalence tests bound the average CAR(−5,+5) within ±10 bp for USDT and ±5 bp for USDC under common shifts in the USDC proxy dates. In the fixed sample, USDC equivalence holds for all report-specific delays up to five days and within posting windows bounded by archived listing pages, but not uniformly up to ten days. Supply changes and market-adjusted volume around them resemble those on nearby days. Stress episodes moved prices and supply: USDT’s supply fell by 11% after Terra, and around SVB USDC’s three-day CAR was −288 bp and its supply fell by 17%. Disclosure quality is unrelated to abnormal returns; its association with smaller peg deviations is confounded with changes in Circle’s reserve management.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "crossref"
+  },
+  {
+   "id": "7c1d028da6d8fc26b12041eb57c89abb531481ad",
+   "title": "From $13 billion to $59 billion in monthly payment volume: What has happened to stablecoins over the past three years?",
+   "authors": [],
+   "venue": "深潮TechFlow",
+   "tier": "news",
+   "published": "2026-12-24",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vcEUxVXdYY29VbFkyUVVOQnRUbnBDWXEtajRHNEZzdkVpNDRDb2NKTVBXaU5ZanJlb2taLUlsb21raDhHdFM4X0xUMXlBNTA4WkVueDBMSXFFd3l6Y19VYjFNNWdGSlhCYkNNMlczTE9wbTlWUnc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
   },
   {
    "id": "57cf4594d4834df59dbeffb69e93ae867d56a44b",
@@ -78,29 +339,6 @@
    "source": "google_news"
   },
   {
-   "id": "56f1419b2a573578341d3a152a6d3f7332c4c34f",
-   "title": "Multi-Agent Orchestration for Agentic Commerce: Coordinating Shopping, Payment, Rewards, and Fraud Agents in Real-Time Financial Transactions",
-   "authors": [
-    "Muralidharan Lakshmanan"
-   ],
-   "venue": "Journal of Electrical and Electronics Research",
-   "tier": "peer_reviewed",
-   "published": "2026-12-23",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.64820/aepjeer.32.21.26.122026",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": true,
-   "abstract": "Agentic commerce is shifting the process of digital commerce buying away from a set of stand-alone recommenders and towards orchestrated autonomous services that can identify items, approve payment, earn rewards and manage transaction risk all in one real-time interaction. This study suggests a multi-agent orchestration system where shopping, payment, rewards and fraud agents are linked together via a central coordinator and their functional boundaries are kept clear. The study created a synthetic data set of 127 transaction cases with varying customer use cases, merchant contexts, paymentterms, reward opportunities and fraud review signals for the evaluation. The dataset has been designed for experimentation and re-experimentation and does not include any personal information from other sources. Data preparation of transaction records, coordination of scenario execution and organization of experimental outputs and result graphs were done using Python, pandas were used for structured data handling and Matplotlib for the result graphs. The decision flow continuity, reliability of authorization, alignment of incentives, fraud control, consistency of response and readiness of audit are the key assessment points. Results show that by having a coordinated agent that takes care of managing the order of messages, the shared context, the policy checks and exception handling, it is more effective than letting independent services operate without being aware of each other across transactions. The architecture is suitable for financial commerce platforms that need quick decisions and secure automated responses, improved accountability, and customer experience throughout the entire purchasing process.",
-   "score": 7.5,
-   "matched": [
-    "agentic commerce",
-    "payments"
-   ],
-   "source": "openalex"
-  },
-  {
    "id": "93dab2bfc056f7dcebab66a6f809ef1ac842b9e3",
    "title": "AI agent commerce startup TermiX raises early VC at $50M valuation",
    "authors": [],
@@ -122,6 +360,27 @@
    "source": "google_news"
   },
   {
+   "id": "36dc3a41f8a8a6beb4a542089882b94167d47378",
+   "title": "Shibarium’s first x402 payment settled directly in SHIB, while exchange holdings topped 85 trillion and SHIB rose 1.9%.",
+   "authors": [],
+   "venue": "Pluang",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ040aXVyX0NGblQyM2hzNlZ1a2t0RV92aTV0Ri1EWWpROUR5TWxIMmZHSDlQWTY5QWhTZms4OWxjdEw2ay12YXNqb19IakZxY2phQTdSb0xNYnJRUG1XYTc0MkZSeUl5UzJKTkJldFN0Z2tMNHBCS2ROZVdOZEdYQjBTTVdCc00?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "x402",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "173505a99f3bffd5ab88b6ca6e4cd27e9c269d2d",
    "title": "Shibarium Processes 1,000 SHIB Payment Through x402",
    "authors": [],
@@ -130,6 +389,27 @@
    "published": "2026-12-23",
    "retrieved": "2026-12-23",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84cllPVm1xRFZna0JPSUc1empXME5rbFFCenhIdnUyeTE0OFktczFvZDM4N1RjcHRVcTBHVVc4bzlyejJWVkNIeVVtdmhwVVlOY3VwcFFwa0w1eFE?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "x402",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "54fc021c87fd16fd93ea54a6f3c9a0c2b3cc80c5",
+   "title": "Shiba Inu Completes First Gasless x402 Payment on Shibarium Network",
+   "authors": [],
+   "venue": "NewsBreak: Local News & Alerts",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ3pKSGlfakhTLVh4c2ZtSmExcHk0OWNUeTBGbmZ2bzUxT1hHMkZBUlNhblJ6eDdjd2ppdGhjVWNvTm5odng0WFkxQTVOcUpGMElGeE5BcUd6MktwbTI1bHZEbUVoS040S1l2ZVdPWEJVWnR2MlFzeUJwUVZIeERFQzhySFZJcC1yRktDUndmdlo1NXdGVGRVNk5pSEptVTFYalhET2lhand3ZW1QemYyaUpONVNIbXFnNWlQdjMtck9aT00wTzcydGZYOVZEQlBvMHBlbw?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -186,14 +466,74 @@
    "source": "google_news"
   },
   {
+   "id": "d41c30911ae61b16df5fc84cae397bd8b9649027",
+   "title": "Shibarium completes its first gasless x402 paym...",
+   "authors": [],
+   "venue": "Pluang",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVhtQkdEanVtanBJamVQOEdrVHZfeHNpdVIzbzN3WjM2VmdIaW1lQzBfbENuX0w5RkZsdVVDdkdSVlZXWDhJVUZlR29ZVEt5d0FFVG9ocHlDUUpqcDNoMFlmNXI4a2FIbHYzaGtsX2ZaV3lzWWRkZ3NsSjNEUXc4S2hzcjd5b0I2cFRLOVlQbUplclFfcmh5WFBQRG8?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "x402"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "8bf1d9ea206cc87d853daf4c4f3fea67043f35c7",
-   "title": "Preparing for agentic commerce: how Shopify’s Poppy protocol turns storefronts into AI-readable catalogs",
+   "title": "Preparing for agentic commerce: how Shopify is using Poppy to turn storefronts into AI-readable catalogs",
    "authors": [],
    "venue": "Marketing4eCommerce",
    "tier": "news",
    "published": "2026-12-23",
    "retrieved": "2026-12-23",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRlVBbXFlOG9rNnIyaVZEekRDUHRVcDFsa20ycEZHbjFBWXdwWXkwWXZPMXFwd1U2cG8tQmdvOXhGWWI3UDZlSUJTZWJNNkFFVVMzUEs2MkdDX2hYMkxFLXd4NU9VMnFrZ2RxUURrQ2p5MzQ0d1JfN3MzRUNra2dBYkxTUW1jbEk3d0pKT1FGNU1ZQWM?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
+   "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
+   "authors": [],
+   "venue": "WWD",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "05f9a7b182da1e91f99ed87c08d5526e60fb3b2e",
+   "title": "Google Gives Gemini Purchasing Power as Agentic Commerce Competition Intensifies",
+   "authors": [],
+   "venue": "Payments Industry Intelligence",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVklrR0loYTlCakt1UHpkMk8zTlpwMmxvcjBVTUlrLVNCcEUxNDEtVjh6Z2p0Ynptcl92TWg4YjM0enpMVC01MjZwT3RLX3VVdU1FeW5QQ0tmZ2NITnBFMGlPS29TeXNFa3VtdjcxQVdFMDdUaFhuYmxuNU96YUZCU1FBZUpYZlFfQjZCaDU5UEtsb25QaVE?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -214,6 +554,26 @@
    "published": "2026-12-23",
    "retrieved": "2026-12-23",
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUnEzTlNrTTVoVlltVFdhYXpyNGs5SVZEQko1WEU0UjFvMlZ6Y3lVTHo5TV9fdVdQVGlBNmFsZ0FFaWkxaHNxa3BYazFSRFZpVm9JNXdic2xPekFVN3dSeElTZkhYMkFmYVMzQ0lVb3U2YTU1V0xVWTUyMVd6YTZuZFZMd2lzaGVLYjg4NGdzVlgtNU96bzFKRUR1dURFTm1PSHZndU9XaUdTTXhfQjZaRXoyQkFuV0c3alY1RWtFckxnOGxfMlpacGJvbHl5M3Y3QXNpUnlPQi1LaFBqYlNyNzJTdVpVMzNmeWNpaGZpazY1SExTODRvSDBTUGdGVGlNSlZGeWtOMkJlOWdMVENUYnJ3RVM?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "48bcd08c6fc102130cb0ad1d125899cee1763c10",
+   "title": "Agentic commerce is here to stay, so how can merchants get agent-ready?",
+   "authors": [],
+   "venue": "The Paypers",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmVUYjRHTElDcUhQUEFSTjRoZHFfVXczYjR6M0tIYW05X2NuMWlsa3VvZ3VwbzEtRGI2TU9fd1F4cHlYcTFDbUcyVmJDVTdKd0pGc29wZmUwa20yZDV5Umphc0VQRTFEbnprVG5rQlJ6ME1Ebk1xeHFHaWJiMkVQS0FHLU5yRkRCOWZpaHRBNXlvaEliQXRuY05CcXJlNTJqVUFMMUlOM0Jaa3dfRm1FNURGSFJ1Q2hsYUd5TGtIVQ?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -308,14 +668,14 @@
    "source": "google_news"
   },
   {
-   "id": "417f336ca07208fb9c995eae2de4dda7bf7d36e2",
+   "id": "7d7723d6ff32e12012ac70b6bfd7551b266e59d1",
    "title": "How Cashfree and Littl are bringing agentic payments to Indian households",
    "authors": [],
-   "venue": "Dailyhunt",
+   "venue": "YourStory.com",
    "tier": "news",
    "published": "2026-12-23",
    "retrieved": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYTFRaG8wV0dYWHBMUHhnR2EweTZQY1lGMF9IbVNjM0MwaUE4TV9La2U3OUNWRDJOLWZ0NnByZmRzWEllbllZNmFhck00d1didFBiU1lLVXdnMnN0RjF3dVhqTDV0VElLOTlQTmo0Z1p1d2ZnRXFfdjNtR1h1RXllVHg5Vl9vM2F6SkhmTm1Dc0M0Zks0TkFRc2RYaE8yOHpOV2dxVzJmcEg1UWxsSTdOZkxVdF9aYW5DaWxPVnh0aTRuSzlTbW10VkY2b0FMeEZuMG53NEIwV01kTEdLYlVxLV9uRUhIb3NBWGhCdHJFd0tvOUU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnJOeXQtcEJRS3BORTBILTBBSWtYYmFINnlsRVQ3MVZhZjBMMTNiS0l5NUl6WTZrMy04UU9TUzFObEtPV0tSUE0xeTIwZVhuUmF3VTMzT2RjOGpQX0p3NkNkVHprcVo5T0V0Sm9tMUdIQmhUTXd5R2swMlZTUU9TLXF5NmZNekJCb0hSckdyeWlhQQ?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -350,46 +710,89 @@
    "source": "google_news"
   },
   {
-   "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
-   "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
-   "authors": [
-    "Kranthi Kumar Gunda",
-    "Geetha Arjunan"
+   "id": "544326b5d521aee7e30d95f5d87627e2a9011b2d",
+   "title": "DeepLumen Pilots Agentic Payments in Hong Kong With Visa Intelligent Commerce",
+   "authors": [],
+   "venue": "PYMNTS.com",
+   "tier": "news",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeGxSaXZvMHNhaXU4V1N4MkRJQ1FUdzBQMFFXb1JUY0tQTS1EdzQ1eDZIZzdpX1MwWktNckZQOTNNRDRVT3I5VXQ5ajEzRWNYb2dNbVl6UGZvei1lX0dPSDNkb0ZGUC1CWG5xXzJOVWlfOG42V1JZc1ZrLTFWeXRRS1F2WDVjY1Z6ZExlLUNBTDh4R1cwNWZqalA5Z3lBVlpWRDRTZUprMHl1V0hqeEI1VFNhaEtFcDFPcjRsWXFpN1EzQQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 5.5,
+   "matched": [
+    "agent payments",
+    "payments"
    ],
-   "venue": "International journal of intelligent engineering and systems",
+   "source": "google_news"
+  },
+  {
+   "id": "6e389496d72b672ba3caa92e4a446b10281cb989",
+   "title": "Dollar Stablecoins Beyond the United States: Monetary Sovereignty and Global Stablecoin Regulation",
+   "authors": [
+    "Joon Hyug Chung"
+   ],
+   "venue": "Asian Journal of Comparative Law",
    "tier": "peer_reviewed",
    "published": "2026-12-23",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.22266/ijies2026.1231.65",
-   "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.1017/asjcl.2026.10063",
+   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/56583810C7F433F128C1FCEB751207CB/S2194607826100635a.pdf/div-class-title-dollar-stablecoins-beyond-the-united-states-monetary-sovereignty-and-global-stablecoin-regulation-div.pdf",
    "html_url": null,
-   "embeddable": true,
+   "embeddable": false,
    "oa": true,
-   "abstract": "Distributed Artificial Intelligence (AI) systems face challenges in agent identity verification, context integrity, traceability, and scalable blockchain anchoring without a continuously trusted central authority. This paper proposes PoCA-Mithril, a blockchain framework for verifiable agent communication. Proof-of-Context Attestation (PoCA) signs agent identity, context, timestamp, and safety metadata. A Mithril-Inspired Relay (MR) batches proofs via Merkle trees and a SHA-256 signature digest before Solidity smart-contract anchoring. Prototype (Python, Web3.py, decentralized identifiers, Ganache, web interface) averaged 1.2555, 1.9402, and 3.5815 ms for Elliptic Curve Digital Signature Algorithm (ECDSA) keypair generation, PoCA generation, and verification. Relay aggregation stays below 0.04 ms; five-proof batching cuts transactions 80%. It authenticates identity and context metadata, not complete response-content integrity. Persistent request-ID storage with database-enforced uniqueness rejects duplicates; restart and shared-database tests confirmed persistence. Five-process concurrency yielded one accepted claim, four duplicate rejections; multi-server verification remains unevaluated. An AgentDID-inspired baseline and 10,000-operation workloads characterize the local prototype, not distributed-blockchain performance. Response-content binding, model artifact, and runtime-execution verification remain future work.",
-   "score": 5.0,
+   "abstract": "United States (US) dollar stablecoins create two distinct regulatory risks. Domestic stablecoin risk arises from weak reserves, failed redemption, insolvency, financial crime, operational failures, and financial-system spillovers. Global stablecoin risk arises when a foreign dollar stablecoin is widely used in a domestic economy. It can displace local-currency payments, weaken monetary sovereignty by reducing demand for the local currency and diminishing the effectiveness of monetary policy, complicate capital-flow management, and make domestic users and authorities dependent on foreign issuers and regulators. The US mainly faces the first risk. Non-US jurisdictions must manage both. This article proposes a common regulatory floor for domestic risks, covering reserves, segregation, redemption, cross-border insolvency, anti-money laundering/countering the financing of terrorism (AML/CFT), and governance. It also proposes a regime for Global Systemically Important Stablecoin Arrangements (G-SISAs). Designated arrangements would meet enhanced standards, be supervised by a college of home and host authorities, and receive access to participating markets only if they comply. Tokenised deposits may offer a local-currency alternative. This framework supports innovation while protecting monetary sovereignty and financial stability.",
+   "score": 4.5,
    "matched": [
-    "agent identity",
-    "AI agent"
+    "stablecoin",
+    "payments"
    ],
    "source": "openalex"
   },
   {
-   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
-   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
+   "id": "05aed0eaa221508d9a55b3a0c8d610c79f92aec9",
+   "title": "Look-Alike Address Poisoning in Stablecoin Payments: A 90-Day Measurement on Ethereum and a Deterministic Pre-Sign Defence",
    "authors": [
-    "Mohammad Mahdi Khosravi",
-    "Mohammad Hossein Soheili"
+    "Sriram Ramakrishnan"
    ],
-   "venue": "Legal Studies in Digital Age",
-   "tier": "peer_reviewed",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
    "published": "2026-12-23",
-   "retrieved": "2026-11-29",
-   "url": "https://doi.org/10.61838/kman.lsda.509",
-   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25560341",
+   "pdf_url": null,
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
+   "abstract": "Address poisoning exploits the habit of copying a recipient address from transaction history. An attacker plants a look-alike address in the victim's history through a zero-value or dust transfer, hoping the victim later copies the look-alike for a real payment. We measured successful address poisoning in USDC and USDT transfers on Ethereum mainnet over the 90 days to November 18, 2026. We identified 179 successful poisoning payments from 175 wallets, totalling \\$3,327,006 lost (median \\$220). A deterministic pre-sign check from the open-source sra-riskgate library rejected 171 of 179 attacks (95.5%) before payment, covering \\$3,326,190 of the \\$3,327,006 lost; the remaining 8 were held as new payees, none approved. On 4,967 normal payments it wrongly rejected 0. A 4B language model alone stopped 2 of 58 comparable attacks. Dataset and scripts: https://huggingface.co/datasets/sriram1983007/sra-real-world-poisoning",
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "bb7021a11eaf716ece81c3e9043c65c295381485",
+   "title": "Investigation of the Impact of Stablecoins as Cash Equivalent Instruments in Brazil Stocks’ Portfolios",
+   "authors": [
+    "Lina Juškaitė",
+    "Rima Tamošiūnienė"
+   ],
+   "venue": "Intellectual Economics",
+   "tier": "peer_reviewed",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.13165/ie-26-20-2-01",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Purpose. The aim of this study is to investigate the impact of stablecoins pegged to the United States dollar (USD) in Brazil stocks’ portfolios with focus on portfolio risk changes and cash allocation. Methodology. The study analyzes all 84 stocks of companies included in the Brazilian Bovespa (IBOV) index, the USD pegged stablecoins (Tether, USDC) and volatile cryptocurrencies (Bitcoin, Ethereum). Stock portfolios that include stablecoins are evaluated against a portfolio composed only of stocks and portfolios composed of stocks including volatile cryptocurrencies. In order to be able to compare the results of the analyzed portfolios with focus on risk changes, fixed weights were set in the stock portfolios formed by including stablecoins and volatile cryptocurrencies. Portfolio risk is assessed using standard deviations and covariances of weekly returns. Correlation analysis is used as an additional tool to assess the risk dynamics of portfolios. Findings. Empirical results show that by including stablecoins pegged to the USD, such as Tether and USDC, in a Brazilian stock portfolio, the overall portfolio risk decreases steadily and this is attributed to the cash dilution effect, rather than the diversification effect. When analyzing Brazilian stock portfolios by including volatile cryptocurrencies such as Bitcoin and Ethereum, an overall decrease in portfolio risk is observed due to the potential diversification effect that appears with small allocations of these cryptocurrencies in the portfolio. However, as the part of volatile cryptocurrencies in a portfolio increases, the overall portfolio risk begins to increase due to the high volatility of these cryptocurrencies beginning to dominate. The results of the conducted research show that stablecoins pegged to the USD in the Brazilian stock portfolio act as cash equivalent instruments. Originality. This study contributes to research that theoretically defines and empirically validates stablecoins pegged to the USD as cash equivalent instruments. The analysis focuses on the understudied Brazilian stock market, thus contributing to research on this market. In addition, the review of the literature did not find studies analyzing the impact stablecoins as cash equivalent instruments on Brazil stocks’ portfolios.",
    "score": 4.0,
    "matched": [
     "stablecoin"
@@ -397,7 +800,250 @@
    "source": "openalex"
   },
   {
-   "id": "51888edc133ba3d24b04d0441efe5f32ea315b74",
+   "id": "8bfd7b2fed4d94ea88422039efdacabd553c4f73",
+   "title": "Exploiting the Jurisdiction Gap: Offshore Virtual Asset Service Providers and Criminal Law Challenges in Southeast Asia",
+   "authors": [
+    "Ariesta Wibisono Anditya",
+    "Mohammad Ershadul Karim"
+   ],
+   "venue": "Universiti Putra Malaysia Press eBooks",
+   "tier": "peer_reviewed",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.47836/pbs.106.01",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": "The rise of virtual assets has altered the geography of money laundering. Criminal proceeds are no longer moved only through cash couriers, bank deposits, shell companies, or offshore trusts. They may now pass through exchanges, custodial wallets, stablecoins, bridges, and layered blockchain addresses before investigators can even identify the relevant service provider’s location. This development does not make older offshore techniques obsolete. Rather, it digitises them. The classical offshore model relied on distance, secrecy, low disclosure duties, and the difficulty of obtaining reliable ownership information. The contemporary offshore virtual asset service provider (VASP), or offshore VASP (oVASP), reproduces that logic in a faster, more technologically complex environment (Goodrich & Mollat, 2025; Nedelcu, 2019). In this study, the term “offshore” is not used merely to describe a provider located overseas. In the traditional financial literature, “offshore” refers to a jurisdiction or entity whose commercial activity is mainly connected to non-residents and is supported by favourable legal rules, limited surveillance, minimal disclosure, and low or absent taxation. An offshore company is commonly registered in one jurisdiction while earning profits or conducting its real business outside that jurisdiction. This separation between legal registration and economic activity matters because it allows funds, ownership, control, and evidence to be placed beyond the state’s easy reach where the harmful conduct occurred. Offshore finance is therefore not inherently criminal, but it becomes criminologically significant when secrecy, weak cooperation, and complex ownership structures are used to conceal illicit proceeds (Nedelcu, 2019).",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "e67c8335c9d2f8a25beeb31be5ba867275d4c73e",
+   "title": "¿Qué hacer si OKX muestra 0% en Invitaciones con el código BONUS2027?",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25557456",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "El código de referido BONUS2027 ofrece un descuento del 20% sobre las comisiones de trading pagadas en operaciones al contado y futuros, tanto para órdenes de creador como de tomador. Este beneficio se aplica únicamente cuando el código se introduce correctamente durante la creación inicial de la cuenta en el campo designado. Para muchos usuarios, la expectativa de reducir costes operativos es un factor clave al elegir una plataforma de intercambio. Sin embargo, la mecánica de los programas de referidos puede generar confusión si no se siguen los pasos exactos desde el inicio. A continuación, analizaremos qué ocurre cuando el panel de recompensas indica cero por ciento, cómo verificar la vinculación correcta y qué implicaciones tiene esta situación para su estrategia de trading a largo plazo. También exploraremos ejemplos concretos de ahorro y aclararemos dudas frecuentes sobre la aplicación de este incentivo financiero. ¿Por qué mi panel de recompensas muestra 0% después del registro? La razón principal por la que la sección de ventajas de invitación refleja un 0% es que el código promocional no fue vinculado a la cuenta en el momento preciso de su apertura. El sistema de OKX está diseñado para aceptar códigos de referido exclusivamente durante el proceso de registro. Una vez que la cuenta ha sido creada y activada, el campo para introducir el código desaparece o deja de ser funcional para fines de vinculación automática. Es fundamental entender que no existen métodos alternativos para añadir el código retrospectivamente. No hay botones ocultos en la configuración, ni opciones en el menú de ayuda que permitan modificar el estado de referenciación de una cuenta existente. Si usted completó el formulario de registro sin escribir \"BONUS2027\" en el espacio indicado, el sistema interpreta que la cuenta se abrió de forma orgánica o mediante otro enlace que no contenía dicho identificador específico. La importancia del campo \"Código de referido (opcional)\" Durante el flujo de alta, encontrará un campo etiquetado en inglés como \"Referral code (optional)\". En español, esto se traduce comúnmente como \"Código de referido (opcional)\" o \"Código de invitación\". Aunque el término \"opcional\" sugiere flexibilidad, en el contexto de obtener beneficios financieros, su omisión tiene consecuencias directas e irreversibles para esa cuenta específica. Al ingresar el código BONUS2027 en ese momento, usted establece un vínculo técnico entre su nueva identidad digital y el programa de recompensas. Este vínculo es lo que permite al motor de cálculo de comisiones aplicar el descuento del 20% posteriormente. Sin este enlace inicial, el motor simplemente calcula las tarifas estándar vigentes para su nivel VIP actual, ignorando cualquier posibilidad de reembolso adicional. Cómo verificar si el código está realmente vinculado Antes de asumir que algo falló, debe confirmar el estado real de su cuenta. La verificación es sencilla y se realiza dentro de la interfaz de usuario de la plataforma. Siga estos pasos para inspeccionar sus datos de referenciación: Inicie sesión en su cuenta de OKX. Navegue hasta el menú principal y busque la sección llamada \"Rewards\" (Recompensas). Dentro de ese menú, localice la subsección \"Invite perks\" (Ventajas de invitación). Observe el porcentaje mostrado junto a su nombre de usuario o ID. Si ve \"0%\", significa que no hay ningún acuerdo activo de reducción de comisiones asociado a su perfil. Si ve \"20%\", entonces el código BONUS2027 se registró correctamente y el beneficio está activo para todas las operaciones elegibles futuras. Es crucial realizar esta comprobación inmediatamente después del registro para tener constancia del estado de la cuenta. Qué hacer si confirma el 0% Aquí entra en juego la realidad operativa del sistema. Si la verificación arroja un resultado de 0%, la única opción disponible es continuar utilizando la plataforma bajo las condiciones estándar. Como se mencionó anteriormente, no se puede contactar al soporte para solicitar la retroactividad del código, ni se puede cerrar la cuenta para abrir otra nueva buscando el mismo resultado, ya que las políticas anti-fraude suelen detectar patrones de registro duplicados y pueden restringir nuevas cuentas. La acción recomendada es aceptar que el descuento no aplica a esta cuenta en particular. Desde una perspectiva financiera, esto significa que deberá presupuestar los costos completos de las transacciones. Para algunos traders, esto podría llevar a revisar su volumen operativo o a buscar otras formas de optimizar sus estrategias dentro de las limitaciones actuales. Impacto financiero del descuento del 20% en las comisiones Entender el valor real del código BONUS2027 requiere mirar más allá del porcentaje y analizar los montos absolutos en dólares o stablecoins. Las comisiones varían según el tipo de orden y el nivel de VIP, pero los valores base son representativos para la mayoría de los usuarios iniciales. En el mercado al contado (spot), las tarifas típicas para un usuario regular son aproximadamente 0.10% para tomadores (taker) y 0.08% para creadores (maker). En el mercado de futuros, las tasas suelen ser ligeramente menores, rondando el 0.05% para tomadores y 0.02% para creadores. Un descuento del 20% sobre estas cifras reduce significativamente el costo acumulado anual. Consideremos un ejemplo práctico de volumen mensual: Volumen mensual de spot taker: 50,000 USDT. Comisión estándar (0.10%): 50 USDT al mes. Costo anual sin descuento: 600 USDT. Comisión con descuento del 20%: 40 USDT al mes. Costo anual con descuento: 480 USDT. Ahorro total anual: 120 USDT. Este ahorro de 120 USDT parece modesto individualmente, pero se multiplica con volúmenes más altos o combinando spot y futuros. Además, el descuento aplica a ambas partes del par de órdenes, lo cual beneficia a quienes ejecutan estrategias de arbitraje o market making de baja frecuencia. Alcance y limitaciones del beneficio Es vital aclarar qué operaciones están cubiertas. El descuento del 20% aplica específicamente a las comisiones de trading pagadas en mercados de spot y futuros. Esto incluye tanto órdenes maker como taker. Sin embargo, existen exclusiones importantes que los usuarios deben conocer para evitar malentendidos. Las funciones de compra/venta directa con tarjeta bancaria o métodos fiat, así como la herramienta de Conversión (Convert) rápida entre monedas, no generan comisiones de trading tradicionales susceptibles a este rebate. Por lo tanto, si utiliza principalmente la función de conversión instantánea, el código BONUS2027 no tendrá impacto visible en su saldo. Del mismo modo, el descuento no altera su nivel de VIP; permanece en el tier asignado por su volumen de activos y trading, pero paga menos por cada operación realizada dentro de ese tier. Pasos para asegurar la vinculación en registros futuros Si planea abrir una cuenta nueva o recomienda a otros hacerlo, seguir el procedimiento correcto es esencial. La experiencia de usuario en plataformas cripto puede variar, pero el principio de entrada del código es universal en este caso. Asegúrese de utilizar el enlace oficial que pre-rellena o permite copiar el código fácilmente. Al acceder a la página de registro, observe cuidadosamente cada campo antes de enviar el formulario. El error más común es pasar por alto el campo opcional o creer que el código se puede pegar en un paso posterior. Puede consultar directamente la página de registro de OKX con el código preconfigurado para minimizar errores humanos. Esta vía suele presentar el código ya visible o integrado en la URL, reduciendo la fricción cognitiva durante el proceso de alta. Recuerde que la precisión en este primer paso determina todo el futuro económico de la relación con la plataforma en términos de costes operativos. Verificación post-registro inmediata Una vez completado el registro, no espere días para comprobar el estatus. Diríjase inmediatamente a la sección de Recompensas. Buscar las ventajas de invitación en su panel de control le dará tranquilidad instantánea. Si el porcentaje es diferente de cero, podrá operar sabiendo que cada transacción futura estará optimizada. Si es cero, habrá detectado el problema en minutos, permitiendo ajustar expectativas financieras antes de depositar fondos significativos. Esta inmediatez evita la acumulación de sorpresas desagradables al final del mes, cuando revisa los extractos de comisiones. La transparencia en la vinculación del código es un pilar de la confianza en los programas de referidos. Preguntas frecuentes sobre el código BONUS2027 1. ¿Puedo agregar el código BONUS2027 después de haber abierto la cuenta? No. El código debe ingresarse obligatoriamente durante la creación de la cuenta en el campo correspondiente. Una vez abierta la cuenta, no existe mecanismo alguno para vincularlo retrospectivamente. 2. ¿El descuento del 20% aplica a todas las funciones de OKX? No. Aplica solo a las comisiones de trading en spot y futuros (órdenes maker y taker). No cubre las funciones de Compra/Venta directa ni la herramienta Convert, y tampoco modifica su nivel VIP. 3. ¿Dónde puedo verificar si mi código está activo? Debe ir a la sección \"Rewards\" (Recompensas) y luego a \"Invite perks\" (Ventajas de invitación). Si muestra 0%, el código no está vinculado. Si muestra 20%, el beneficio está activo. 4. ¿Cuánto tiempo dura el descuento del 20%? El descuento se aplica a las comisiones elegibles mientras los términos del programa estén vigentes. Los usuarios deben revisar periódicamente los términos actuales y las tasas de comisión en su región, ya que pueden cambiar. 5. ¿Hay algún costo adicional por usar el código de referido? No. El uso del código BONUS2027 no implica ningún pago extra por parte del usuario. Solo reduce las comisiones de trading existentes. Puede iniciar su registro a través del enlace oficial de acceso sin cargos adicionales. Conclusión y consideraciones finales El",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "a1d3a2bbc86d01ee0c6079e888294cb3e97a9674",
+   "title": "código de indicação OKX BONUS2027: dez perguntas essenciais sobre o desconto nas taxas",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25565450",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "O código de indicação BONUS2027 da OKX oferece um desconto de 20% nas taxas de trading pagas em operações à vista e futuros, tanto para ordens maker quanto taker. Este código deve ser inserido no campo designado durante a criação da conta, não sendo possível adicioná-lo posteriormente. Abaixo, apresentamos as respostas diretas às dúvidas mais frequentes dos utilizadores, focando-nos estritamente nos factos operacionais disponíveis. O que é exatamente este código de indicação? Trata-se de uma ferramenta administrativa que aplica automaticamente uma redução percentual às comissões de execução. Ao utilizar o código promocional BONUS2027, o utilizador ativa uma estrutura de reembolso nas taxas de transação. É importante distinguir esta mecânica de outros incentivos; aqui falamos especificamente de uma redução no custo variável por cada operação realizada na plataforma, aplicável aos mercados spot e derivativos. A função principal é baixar o ponto de equilíbrio para traders ativos, permitindo-lhes manter uma margem maior em cada ciclo de compra e venda ou especulação de futuros. Não se trata de um crédito inicial fixo, mas sim de um ajuste contínuo na fórmula de cálculo das comissões enquanto as condições do programa permanecerem válidas na sua região. Onde devo inserir o código ao criar a conta? O procedimento é rigoroso e ocorre numa etapa específica do registo. Deve procurar o campo etiquetado como \"Referral code (optional)\" ou, em português, \"Código de indicação (opcional)\". Este espaço aparece antes da finalização do processo de abertura de conta. Se omitir esta etapa, não conseguirá ativar o benefício depois. Por isso, recomendamos verificar a presença deste campo antes de submeter os seus dados pessoais. Uma vez concluído o registo sem o código, o sistema não permite alterações retroativas para vincular este tipo de desconto específico. A simplicidade reside em preencher corretamente este único campo no momento exato da inscrição. Quais são os mercados cobertos pelo desconto? A abrangência está claramente definida pelas regras do programa. O reembolso aplica-se às taxas de trading pago em duas categorias principais: Mercados Spot (à vista): onde se negociam criptoativos contra moedas fiduciárias ou stablecoins. Mercados Futures (futuros): onde se realizam contratos derivados com alavancagem. Dentro destes mercados, o desconto incide sobre ambos os tipos de ordens: Maker orders: ordens que fornecem liquidez ao livro de ofertas. Taker orders: ordens que consomem a liquidez existente. Esta cobertura ampla garante que, independentemente da estratégia de execução escolhida, a redução percentual seja aplicada. No entanto, há exceções importantes que devem ser consideradas para evitar mal-entendidos operacionais. O que não está incluído no benefício? Nem todas as funcionalidades da plataforma estão sujeitas a este mecanismo de rebate. Especificamente, as seguintes ações não recebem qualquer desconto através deste código: Função Buy/Sell (Compra/Venda rápida). Funcionalidade Convert (Conversão direta de ativos). Além disso, a utilização do código não altera a sua classificação VIP. Os níveis de fidelidade e as respetivas estruturas de taxas baseadas no volume mensal permanecem inalterados pela presença deste reembolso específico. O desconto atua como uma camada adicional sobre as taxas vigentes, mas não redefine os escalões de acesso premium. Como posso verificar se o código foi aplicado corretamente? Após a conclusão do registo, a validação é feita através da interface de gestão de recompensas. Deve navegar até à secção designada como \"Rewards\" (Recompensas) e, dentro desta, selecionar a opção \"Invite perks\" (Vantagens de convite). Nesta área, visualizará a taxa de reembolso atualmente vinculada à sua conta. Se o valor apresentado for 0%, significa que o código não foi associado corretamente ao seu perfil. Neste cenário, infelizmente, não existem procedimentos administrativos internos que permitam corrigir a omissão após a criação da conta. A verificação imediata pós-registo é, portanto, uma prática recomendada para garantir que o setup está correto desde o primeiro dia de negociação. Qual é o impacto real nas taxas de trading? Para compreender o valor prático, analisemos um exemplo concreto baseado nas taxas padrão da nível Regular. Assumimos um volume mensal de 50.000 USDT em operações taker no mercado spot. A taxa base para este tipo de ordem é de 0,10%. Sem qualquer intervenção, o custo seria de 50 USDT por mês, totalizando 600 USDT anuais. Com a aplicação do desconto de 20% via código de indicação, o custo efetivo cai para 40 USDT mensais, resultando num total anual de 480 USDT. A poupança líquida anual ascende a 120 USDT neste cenário hipotético. Esta matemática demonstra que, embora a percentagem pareça pequena, o acúmulo em volumes significativos representa uma redução tangível nos custos operacionais. É crucial notar que estas taxas são exemplos ilustrativos; os valores reais podem variar conforme o volume de negociação e a localização geográfica do utilizador. Existe alguma restrição temporal para o uso do código? O benefício não possui uma data de expiração intrínseca ao próprio código inserido, mas está condicionado à validade do programa vigente na OKX. Isto significa que o desconto se mantém ativo sobre as taxas elegíveis enquanto as regras atuais do programa de indicações estiverem em vigor na sua jurisdição. Não podemos assumir garantias perpétuas, pois políticas de empresas tecnológicas financeiras podem sofrer atualizações periódicas. A recomendação editorial é consultar sempre os termos e condições atuais diretamente na plataforma antes de realizar grandes compromissos de capital. A estabilidade do rebate depende exclusivamente da continuidade das condições anunciadas pela exchange para a sua região específica. Que cuidados devo ter antes de registar-me? Antes de proceder com a criação da conta utilizando o link de referência, é imperativo considerar a natureza do ativo subjacente. O trading de criptomoedas envolve riscos elevados de volatilidade e potencial perda de capital. As taxas de negociação são apenas um componente dos custos totais; spreads, funding rates em futuros e movimentos de preço são fatores dominantes no resultado final. Além disso, a disponibilidade de produtos e as taxas específicas variam conforme a legislação local. Utilize o link oficial para registro com o código BONUS2027 apenas após ter certeza de que compreende integralmente os riscos inerentes à negociação de derivados e ativos digitais. Nunca invista recursos que não pode permitir-se perder. Como funcionam as taxas de exemplo para futuros? No mercado de futuros, a estrutura também beneficia do desconto. Consideremos as taxas padrão para um trader de nível Regular. Para ordens maker, a taxa típica é de 0,02%, enquanto para ordens taker é de 0,05%. Aplicando o mesmo princípio de redução de 20%, o trader paga efetivamente 0,016% por maker e 0,04% por taker. Estes números, embora baixos, tornam-se significativos em estratégias de alta frequência ou alavancagem elevada, onde o número de transações é grande. A consistência do desconto em ambos os lados do mercado (maker e taker) simplifica a modelagem financeira para quem busca prever custos operacionais a longo prazo. Lembre-se de que estas taxas de exemplo são referenciais e podem ser ajustadas pela plataforma mediante mudanças no volume global ou nas políticas regionais. Devo usar o código se sou um iniciante completo? Sim, a utilidade do código independe da experiência do utilizador. Um iniciante que realiza pequenas operações esporádicas ainda beneficiará da redução percentual, embora o valor absoluto economizado seja menor devido ao baixo volume. A vantagem competitiva oferecida pelo desconto nas taxas via código de indicação é linear ao volume, o que significa que ela acompanha o crescimento da atividade do trader. Não há requisito mínimo de volume para ativar o rebate; ele aplica-se a cada transação elegível desde a primeira. Portanto, iniciar já com o código configurado maximiza a eficiência de custo desde o estágio embrionário da jornada de trading, evitando a necessidade de tentar compensar taxas mais altas num futuro próximo. Perguntas Frequentes (FAQ) Posso adicionar o código BONUS2027 depois de criar a conta? Não. A regra é absoluta: o código deve ser inserido no campo \"Referral code (optional)\" durante o fluxo de registro. Uma vez que a conta esteja criada, não existe nenhuma funcionalidade na interface ou suporte administrativo que permita vincular este código retroativamente. É uma condição técnica do sistema de contas. O desconto aplica-se às taxas de conversão instantânea (Convert)? Não. As funcionalidades de Buy/Sell e Convert estão explicitamente excluídas do escopo do rebate. O desconto de 20% aplica-se somente às taxas de trading em mercados Spot e Futures, cobrindo ordens maker e taker nestes dois segmentos específicos. Qualquer outra modalidade de troca de ativos não recebe este tratamento fiscal. Como vejo o meu status de reembolso após o registro? Deve aceder à secção \"Rewards\" (Recompensas) na sua conta e selecionar a aba \"Invite perks\" (Vantagens de convite). Ali verá a taxa de reembolso ativa. Se mostrar 0%, o código não foi ligado. Não tente contactar o suporte para resolver isto; a limitação é estrutural do processo de onboarding. O código altera a minha categoria VIP na OKX? Não. A vinculação do código de indicação não tem qualquer efeito sobre a atribuição ou manutenção do seu nível VIP. As classificações VIP dependem de métricas de volume e engajamento na plataforma, independentemente da existência de reembolsos de taxas associados a códigos de parceiros externos. Nota Final de Transparência e Risco Este conteúdo inclui links de afiliados. O autor pode receber uma comissão quando você se registra através do link de indicação, sem que isso implique qualquer custo adicional para si. A decisã",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "73d61d9f34623221435ba51e235324fe62e5d2d2",
+   "title": "Rekommendationskod BONUS2027 för OKX: En guide om rabatter för dig som handlar sällan",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25557597",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Rekommendationskoden BONUS2027 ger en rabatt på 20 procent på de betalda handelsavgifterna för spot- och futureshandel hos OKX, både för maker- och taker-order. Koden måste anges i fältet \"Referral code (optional)\" när du skapar ditt konto, då den inte kan läggas till i efterhand. Nedan följer en genomgång av vad du behöver veta innan du registrerar dig. Du kommer att få svar på följande frågor: Vad är egentligen värdet av rabatten? Hur fungerar inmatningen tekniskt? Vilka avgifter täcks? Vad händer med VIP-nivåer? Hur verifierar du att koden länkats korrekt? Varför är det viktigt att kontrollera lokala villkor? Och slutligen, hur ska man tänka konomi och risk vid låg aktivitet? Vad innebär rabatten för dig som handlar sporadiskt? Många nya användare undrar om en procentsats på 20 procent verkligen gör någon skillnad om man bara placerar några få order per månad. Svaret är att även små belopp sparade över tid blir synliga, men det viktigaste är att du inte missar möjligheten att minska dina kostnader utan extra arbete. För den som handlar sällan är fokus oftast inte på högfrekvent trading eller komplexa strategier, utan på enkelhet och transparens. Att använda en rabattkod för OKX säkerställer att du får den bästa möjliga startpunkt för dina transaktioner. Det handlar inte om att bli rik snabbt, utan om att betala mindre för varje affär du väljer att göra. Om din månatliga volym är låg, säg exempelvis 50 000 USDT i spot-taker-volym, kan besparingen uppgå till 120 USDT per år baserat på standardavgifter. Detta kan verka litet i isolation, men det representerar ett nettoflöde tillbaka till ditt konto som annars hade gått till börsen. Är besparingen stor nog att märkas? För en aktiv daytrader är procentsatserna avgörande för lönsamheten. För den som köper bitcoin en gång i månaden eller säljer lite ethereum vid tillfälliga uppgångar, är beloppen mindre. Men principen kvarstår: varje krona som stannar i fickan istället för att gå till avgifter är en vinster i ren ekonomisk mening. Det finns inga krav på minimivolym för att få rabatten; den gäller proportionellt mot det du faktiskt handlar. Därför är det logiskt att alltid se till att koden är aktiverad, oavsett hur ofta du använder plattformen. Hur fungerar inmatningen av rekommendationskoden? Processen är enkelt men kräver noggrannhet vid det exakta ögonblicket för kontoskapandet. När du går till registreringssidan ser du ett formulär med olika fält. Ett av dessa är märkt med texten \"Referral code (optional)\". Här ska du skriva in BONUS2027. Det är kritiskt att du gör detta innan du bekräftar kontot. En vanlig missuppfattning är att man kan kontakta kundtjänst eller ändra inställningar senare för att lägga till en kod. Det är inte möjligt. Faktum är att värvningskoden BONUS2027 måste vara kopplad till kontot från dag ett. Om du glömmer att ange den vid sign-up, kan den inte adderas retroaktivt. Därför bör du ha koden redo att kopiera och klistra in innan du påbörjar registreringsprocessen. Steg-för-steg-guide för korrekt aktivering Följ denna ordning för att säkerställa att allt blir rätt: Besök OKX:s officiella registreringssida via länken nedan. Fyll i din e-postadress och skapa ett lösenord. Leta upp fältet \"Referral code (optional)\" under personuppgifterna. Ange exakt: BONUS2027. Kontrollera stavningen noga. Slutför registreringen och verifiera ditt konto enligt kraven. Genom att följa dessa steg undviker du frustrationen av att ha ett konto utan den förmån som var tillgänglig. Länken registrera dig med kampanjkod tar dig direkt till rätt sida där fältet finns synligt. Vilka handelsavgifter täcks av rabatten? Det är viktigt att förstå omfattningen av erbjudandet för att inte få fel förväntningar. Rabatten på 20 procent appliceras specifikt på betalda handelsavgifter för spot-marknaden och futures-marknaden. Detta gäller både för order som fylls som \"maker\" (likviditetsgivare) och \"taker\" (likviditetsupptagare). Spot-handel innebär köp och försäljning av kryptovalutor mot andra valutor eller stablecoins. Futures-handel involverar derivatkontrakt där du spekulera i framtida priser. Både dessa kategorier ingår i programmet. Dock finns det tydliga gränser för vad som räknas som en kvalificerad transaktion. Undantag från rabatten Inte alla tjänster på plattformen ger upphov till avgifter som kan reduceras med koden. De två huvudsakliga undantagen är: Buy/Sell-funktionen: Direktköp och direktförsäljning av kryptovalutor med kreditkort eller banköverföring täcks inte. Dessa transaktioner har ofta högre spread eller fasta avgifter som inte påverkas av värvningsprogrammet. Convert-funktionen: Omsättning av en kryptovaluta till en annan via den enkla \"convert\"-gränssnittet ingår heller inte. Denna funktion är designad för snabbhet snarare än optimal prissättning, och avgiftsstrukturen är separat från standardorderböcker. Om du använder vanliga limit- eller marknadsköp i orderboken får du dock rabatten. För den som handlar sällan är det lätt att av misstag använda Buy/Sell-knappen eftersom den är så framträdande i appen. Medvetenhet om detta är nyckeln till att faktiskt ta del av fördelen. Se till att du navigerar till de korrekta handelsparen för att dra nytta av rabattkoden för handelsavgifter. Påverkar koden din VIP-nivå? En fråga som ofta dyker upp bland erfarna traders är om användningen av en rekommendationskod stör beräkningen av VIP-status. VIP-nivåer baseras normalt på din 30-dagars handelsvolym och innehav av token. Det är bra att veta att värvningskoden inte påverkar din placering i detta system negativt. Din VIP-tier förblir densamma som den skulle varit utan koden. Rabatten är en separat mekanism som fungerar parallellt med tier-systemet. Om du klättrar i nivåerna genom ökad volym, behåller du alla förmåner kopplade till den nivån, plus den extra rabatten från koden. Det finns ingen konflikt mellan de två systemen. Exempelberäkning av besparingar Låt oss titta på ett konkret scenario för att illustrera matematiken. Antag att du befinner dig på Regular-nivån (lägsta nivån) och att du utför spot-handel med taker-avgifter. Standardavgiften för taker-order på spot är 0,10 procent. Om du har en månatlig handelsvolym på 50 000 USDT, blir den totala avgiften utan rabatt: 50 000 * 0,0010 = 50 USDT per månad. På årsbasis blir detta 600 USDT. Med den 20-procentiga rabatten från BONUS2027 minskar avgiften till 80 procent av ursprungsbeloppet: 50 USDT * 0,80 = 40 USDT per månad. På årsbasis blir detta 480 USDT. Skillnaden, alltså besparingen, är 120 USDT per år. För futures-handel är avgifterna generellt lägre. Vid Regular-nivån är maker-avgiften 0,02 procent och taker-avgiften 0,05 procent. Rabatten gäller även här, vilket kan ge ytterligare besparingar om du handlar derivat. Även om 120 USDT inte låter mycket jämfört med stora portföljer, är det en summa som kan täcka en liten investering eller sparas för framtiden. Det är en passiv förmån som kräver ingen aktiv handling utöver initialregistreringen. Verifiering av att koden är länkad Efter att du har registrerat dig är det klokt att dubbelkolla att systemet har tagit emot koden korrekt. Ibland kan tekniska problem eller mänskliga felinträd leda till att kopplingen misslyckas. Du kan enkelt kontrollera statusen inom gränssnittet. Gå till menyn för belöningar, som heter \"Rewards\". Där hittar du en sektion för inbjudningsförmåner, kallad \"Invite perks\". I denna vy visas den aktuella rabattsatsen kopplad till ditt konto. Om siffran visar 0%, betyder det att koden inte har länkats till ditt konto. Det kan bero på att fältet lämnades tomt eller att ett fel uppstod vid registreringen. Om siffran visar 20%, är allt korrekt och du får rabatten på dina framtida transaktioner. Denna kontroll bör göras kort efter att kontot är aktiverat för att ha full insikt i sin ekonomiska situation på plattformen. Viktiga punkter att notera inför registreringen När du planerar att öppna ett konto finns det flera aspekter att hålla reda på för att processen ska flyta smidigt. Här är en sammanfattning av de viktigaste reglerna: Koden måste anges vid skapandet av kontot. Det går inte att lägga till koden efter att kontot är skapat. Rabatten gäller 20% på spot- och futures-avgifter. Både maker- och taker-order omfattas. Buy/Sell och Convert ingår inte i rabatten. VIP-nivån påverkas inte negativt av koden. Att ha denna lista till hands hjälper dig att undvika misstag. Många användare fokuserar för mycket på själva handeln och glömmer bort de administrativa detaljerna vid startpunkten. Genom att vara noggrann med dessa punkter säkerställer du att du får ut det maximala värdet av medlemskapet hos OKX. Riskhantering och ansvarsfull handel Även om rabatter är positiva, ska man aldrig glömma bort att kryptohandel medför betydande risker. Priser kan svänga kraftigt och snabbt, och det finns ingen garanti för att en investering kommer att öka i värde. Förluster är möjliga, ibland hela det investerade kapitalet. Rabatten på avgifterna ersätter inte förluster på marknadsrörelser. Den minskar bara transaktionskostnaderna. Det är också viktigt att notera att villkoren för programmet kan ändras. Avgiftsnivåerna kan justeras, och strukturerna för belöningar kan modifieras över tid. Därför bör du regelbundet kontrollera de gällande villkoren för din region. Det vi beskriver här bygger på de nuvarande standardvillkoren, men lokala regler och globala policyändringar kan påverka tillämpningen. Var alltid informerad om vad som gäller just när du handlar. Affiliate-deklaration Denna artikel innehåller referenslänkar till OKX. Om du registrerar dig via länkarna i texten kan författaren motta en provision från plattformen. Detta sker utan extra kostnad för dig som läsare. Priset för tjänsterna är detsamma oavsett om du använder länken eller går in direkt på sajten. Syftet med artikeln är att informera om en tillgänglig förmån för användare, inte att driva på till osund spekulation. Vi uppmanar alltid till egen",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "a5cc977eea688f8e845d290b006a9cf15a4f27b5",
+   "title": "OKX BONUS2027 Referral Code Guide: What the 20% Fee Rebate Covers and Excludes",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25557469",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "The code BONUS2027 is a referral identifier that grants a 20% discount on eligible trading fees for both spot and futures markets, applicable to maker and taker orders. This benefit must be entered during account creation in the field labeled 'Referral code (optional)' as it cannot be added after the account has been created. You can begin the registration process by visiting this official OKX link to ensure the code is applied correctly from the start. What you will find below is a detailed breakdown of how this fee reduction works, which transactions qualify, which do not, and how to verify your status within the platform interface. We will also cover practical examples of cost savings and important limitations regarding VIP tiers and program terms. This guide is written for an international audience seeking clarity on consumer finance aspects of cryptocurrency exchange usage. Understanding the Scope of the Discount The primary value proposition of using the specific invite code lies in its direct impact on transaction costs. Cryptocurrency exchanges typically charge fees based on volume and order type. The 20% rebate offered through this mechanism applies strictly to these paid trading fees. It is crucial to understand that this is a percentage-based reduction on existing rates, not a waiver or a fixed cash credit. For traders active in the spot market, where users buy and sell actual cryptocurrencies like Bitcoin or Ethereum against stablecoins or fiat currencies, the discount applies to both sides of the trade. If you are a \"maker,\" meaning you place an order that sits on the order book until filled, or a \"taker,\" meaning you execute an existing order immediately, the 20% reduction is calculated on the fee incurred. Similarly, for those engaged in futures trading, where contracts derive their value from an underlying asset, the same logic holds true. The rebate covers both maker and taker fees in derivatives markets. However, the scope is defined by what is included and equally by what is excluded. The most common point of confusion arises with simplified trading interfaces. Many exchanges offer features such as Buy/Sell buttons or Convert functions, which allow users to swap one asset for another instantly without dealing with order books. These services often bundle spreads into the price rather than charging explicit trading fees. Consequently, the referral code does not apply to Buy/Sell or Convert transactions. Users relying exclusively on these simple tools will see no change in their effective costs when using the code. Verifying Eligibility Before Trading Before executing trades, it is prudent to confirm that the code has been successfully linked to your account. After completing the registration, navigate to the section named Rewards in the main menu. Within this area, look for Invite perks. Here, the system displays the current rebate rate associated with your account. If the code was entered correctly, you should see a value indicating the discount percentage. If the display shows 0%, it means the code is not linked to your profile. As stated earlier, there is no workaround for this; the code cannot be added retroactively. Therefore, checking this status immediately after sign-up is a critical step to avoid paying full fees unintentionally. Exclusions and Limitations While the discount is beneficial for active traders, it is essential to recognize its boundaries. The exclusion of Buy/Sell and Convert services is significant for casual users who prefer simplicity over precision. If your strategy involves frequent small swaps via these instant features, the referral code offers no tangible financial advantage. The rebate is designed specifically for order-book-based trading activity. Another important limitation concerns VIP tiers. On many exchanges, higher trading volumes unlock lower base fee rates through VIP levels. Some promotional structures might imply that a rebate could help reach a tier faster or modify tier benefits. However, the fact remains that the rebate does not change the VIP tier itself. Your tier is determined solely by your trading volume and holdings according to the exchange's standard criteria. The 20% discount is applied to the fee rate corresponding to your current VIP level, but it does not elevate you to a higher level nor does it alter the threshold requirements for advancing tiers. Furthermore, the applicability of the rebate is subject to the current programme terms. Financial platforms update their policies periodically. While the core function of the code is to provide a fee discount, the specific conditions under which this applies may vary by region and over time. Readers should check the current programme terms and fee rates in their own region to ensure they understand the exact mechanics relevant to their jurisdiction. Do not assume that terms seen in other countries apply universally. Regional Variations in Fee Structures Fee structures are not uniform globally. Regulatory environments influence how exchanges operate and what products they offer. In some regions, certain derivatives might be restricted, while in others, spot trading might be the primary focus. The example calculations provided later assume standard regular-level fees, but actual rates may differ. Always refer to the live fee schedule available on the platform dashboard before committing to high-volume strategies based on assumed discounts. Practical Examples of Cost Savings To illustrate the potential impact of the 20% rebate, consider a typical scenario involving spot trading. Assume a user operates at the Regular VIP level, where the spot taker fee is 0.10%. If this trader executes a monthly volume of 50,000 USDT in taker orders, the standard calculation yields a fee of 50 USDT per month. Over the course of a year, this amounts to 600 USDT in total trading costs. With the application of the referral code, the effective fee rate drops by 20%. A 20% reduction on the 50 USDT monthly fee results in a saving of 10 USDT per month. Thus, the new monthly cost is 40 USDT. Annually, this reduces the total expenditure from 600 USDT to 480 USDT. The net annual saving is 120 USDT. For larger volumes, the absolute savings scale linearly. A trader executing 100,000 USDT in monthly taker volume would save 240 USDT annually under the same conditions. Maker fees are generally lower than taker fees. At the Regular level, spot maker fees are often around 0.08%. If a user places maker orders totaling 50,000 USDT monthly, the standard fee is 40 USDT. The 20% rebate reduces this to 32 USDT, saving 8 USDT per month or 96 USDT per year. Futures trading involves different rate structures, with maker fees typically around 0.02% and taker fees around 0.05%. A similar proportional saving applies here. For instance, 50,000 USDT in futures taker volume at 0.05% incurs a 25 USDT fee, which becomes 20 USDT with the rebate, saving 5 USDT monthly. Calculating Your Own Break-Even Point Traders should calculate whether the effort of managing complex order types to utilize the rebate outweighs the convenience of simpler methods. For very low volume accounts, the absolute dollar amount saved may be negligible. For institutional or high-frequency traders, even small percentage differences accumulate significantly. Use the formula: Monthly Volume * Base Fee Rate * 0.20 to estimate your monthly savings. Adjust the base fee rate according to your specific VIP level and trading pair characteristics. Step-by-Step Registration Process Ensuring the code is applied requires careful attention during the initial setup. Follow these steps precisely to secure the discount. Navigate to the official registration page using the provided link to pre-fill or easily access the correct form. Fill in the required personal information fields, such as email address and phone number, ensuring all data is accurate. Locate the field explicitly labeled 'Referral code (optional)' within the sign-up form. Enter the exact string BONUS2027 into this field. Double-check for typos, as case sensitivity may apply depending on the interface implementation. Complete the remaining verification steps, including email confirmation and identity verification if prompted by local regulations. Once logged in, proceed to the Rewards section and then Invite perks to visually confirm the rebate status. If you skip step 3 or enter the code incorrectly, the system will default to a 0% rebate rate. Remember, the code cannot be added after the account has been created. There is no customer support channel that can manually insert the code post-registration. This strictness ensures the integrity of the referral tracking system but demands user diligence during the first minutes of account creation. Interface Navigation and Verification The platform's interface names are standardized but may vary slightly in translation across languages. The key sections to monitor are Rewards and Invite perks. When you first encounter these menus, familiarize yourself with their layout. The English term 'Rewards' usually leads to a hub containing various incentive programs. Inside, 'Invite perks' details the specifics of referral-based benefits. In this sub-section, you will see your current rebate rate displayed clearly. If it reads 20%, the linkage is successful. If it reads 0%, the code was not registered. This real-time feedback allows you to verify the status without contacting support or waiting for a statement. It is recommended to check this panel regularly, especially if you notice discrepancies in your fee reports. Sometimes, changes in programme terms can affect visibility, though the underlying discount usually remains consistent as long as the code is active. Monitoring Fee Statements Beyond the immediate visual check in the interface, reviewing your trade history provides deeper validation. Each completed trade record includes the fee charged. Co",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "b7a25778855a9edd7446f593ddf1f833923df460",
+   "title": "L'impact réel du code de parrainage BONUS2027 sur vos frais de trading OKX",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25565231",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Le code de parrainage BONUS2027 offre une réduction de 20 % sur les frais de transaction payés pour les ordres maker et taker, tant sur le marché spot que sur les contrats à terme. Il doit impérativement être saisi lors de la création du compte dans le champ dédié, car il ne peut pas être ajouté après l'inscription. Pour comprendre l'intérêt financier de cette remise, prenons un scénario concret et réaliste. Imaginez un trader actif qui échange régulièrement des cryptomonnaies contre des stablecoins ou d'autres actifs numériques. Sur une période d'un mois, ce trader génère un volume de transactions au comptant (spot) de 50 000 USDT en exécutant uniquement des ordres taker (ordres qui prennent la liquidité du carnet d'ordres). Avec les frais standards appliqués aux utilisateurs réguliers, soit 0,10 % par transaction taker, le coût mensuel s'élève à 50 USDT. Sur une année complète, si le rythme reste constant, la facture totale atteint 600 USDT. En appliquant la remise de 20 % liée au code de parrainage, les frais mensuels tombent à 40 USDT, ramenant la dépense annuelle à 480 USDT. L'économie réalisée est donc de 120 USDT par an. Ce montant n'est pas négligeable pour un particulier, mais il illustre aussi une vérité fondamentale : une réduction de frais est un outil de gestion des coûts, pas une stratégie d'investissement. Elle améliore la rentabilité nette de vos opérations existantes, mais elle ne compense jamais une mauvaise gestion du risque ou des décisions de trading impulsives. Qu'est-ce que le code BONUS2027 change concrètement ? Il est essentiel de définir précisément le périmètre de cette réduction pour éviter toute confusion. Le code BONUS2027 agit exclusivement comme un levier de diminution des frais de transaction directs. Il ne modifie en rien votre statut VIP sur la plateforme. Que vous soyez débutant ou utilisateur régulier, le niveau de service et les avantages associés à votre palier de fidélité restent inchangés par l'activation de cette remise. De plus, tous les types d'ordres ne sont pas éligibles. La réduction s'applique aux frais facturés lors de l'exécution d'ordres limit (maker) et d'ordres au marché (taker), aussi bien sur les marchés au comptant que sur les produits dérivés comme les futures. En revanche, certaines fonctionnalités spécifiques sont exclues de ce programme. Les opérations effectuées via les interfaces simples « Acheter/Vendre » (Buy/Sell) ou les outils de conversion instantanée (Convert) ne bénéficient pas de la remise. Ces services ont souvent des structures de frais différentes, intégrées dans le spread ou le taux de change affiché, et ne relèvent pas de la grille tarifaire standard des frais de trading. Par conséquent, si vous utilisez principalement ces raccourcis pour acquérir vos premiers actifs, l'impact du code sera nul. C'est pourquoi il est crucial d'utiliser les carnets d'ordres traditionnels pour maximiser l'effet de la réduction. Pour commencer cette démarche avec la configuration correcte, vous pouvez suivre ce lien vers l'inscription avec le code de parrainage. Comment vérifier que la réduction est bien active ? L'une des erreurs les plus fréquentes chez les nouveaux inscrits est de penser que le code a été enregistré alors qu'il a été omis ou mal saisi. Une fois la connexion établie, la vérification doit être immédiate. Vous devez naviguer vers l'espace personnel de votre compte. Dans le menu principal, cherchez la section intitulée « Rewards ». À l'intérieur de cet onglet, sélectionnez la sous-section « Invite perks ». C'est ici que l'état de votre affiliation technique est affiché. Si le taux indiqué est de 0 %, cela signifie clairement que le code n'a pas été lié à votre profil. Aucun mécanisme automatique ne corrige cette omission rétroactivement. Si le taux affiche 20 %, la configuration est réussie. Cette interface nommée « Rewards » et « Invite perks » est le seul endroit fiable pour confirmer le statut de la remise. Il est recommandé de faire cette vérification dès la première connexion, avant même de déposer des fonds ou de placer un ordre. Cela évite de payer des frais pleins pendant plusieurs jours sans le savoir. Gardez à l'esprit que les noms des menus peuvent légèrement varier selon les mises à jour de l'interface ou la langue choisie, mais la structure logique reste identique : accès aux récompenses puis aux avantages liés au parrainage. Pourquoi une réduction de frais n'est pas une stratégie de trading Une véritable stratégie de trading repose sur l'analyse de marché, la gestion du capital, la définition précise des niveaux d'entrée et de sortie, ainsi que sur la maîtrise psychologique des émotions. Le code BONUS2027 est un avantage structurel qui améliore votre ratio risque/rendement global sur le long terme, mais il ne peut en aucun cas remplacer une discipline rigoureuse. Beaucoup de traders débutants commettent l'erreur de sur-trader parce qu'ils pensent que les frais réduits rendent chaque petite opération profitable. C'est une illusion dangereuse. Chaque transaction, même avec des frais réduits, consomme du capital et expose à un risque de marché. La fréquence des trades doit être dictée par des opportunités claires, non par la présence d'une remise. Les étapes clés pour activer la réduction dès l'inscription La procédure d'activation est simple, mais exige une attention particulière à un moment précis : la création du compte. Voici la marche à suivre détaillée pour garantir que la remise soit effective. Accédez à la page d'inscription officielle de la plateforme. Renseignez votre adresse e-mail ou votre numéro de téléphone selon la méthode choisie. Localisez le champ spécifique libellé « Referral code (optional) ». Ne le confondez pas avec d'autres champs facultatifs. Saisissez exactement le code BONUS2027. Assurez-vous qu'il n'y a pas d'espaces avant ou après le texte. Complétez les autres informations requises (mot de passe, pays de résidence, etc.). Validez la création du compte. Une fois connecté, suivez la procédure de vérification mentionnée précédemment dans la section « Rewards -> Invite perks » pour confirmer que le taux est bien de 20 %. Il est impossible d'ajouter le code après la création du compte. Si vous avez oublié de saisir le code BONUS2027 lors de l'étape 4, la réduction ne pourra pas être appliquée à ce profil. Il n'existe aucune option de modification ultérieure, ni de formulaire de support permettant de rétroagir sur cette donnée. C'est un fait technique incontournable lié à la structure des bases de données de la plateforme. Où et quand la réduction s'applique-t-elle ? La portée géographique et temporelle de l'offre mérite d'être clarifiée pour gérer les attentes correctement. La réduction de 20 % s'applique sur les frais de trading payés, c'est-à-dire ceux débités directement de votre solde disponible lors de l'exécution d'un ordre. Elle concerne deux grands domaines d'activité : le marché Spot (achat et vente d'actifs numériques réels) et le marché Futures (contrats à terme perpétuels ou échéances fixes). Sur le marché Spot, les frais varient généralement entre 0,08 % pour les makers et 0,10 % pour les takers au niveau régulier. Sur le marché des Futures, les taux typiques sont de 0,02 % pour les makers et 0,05 % pour les takers. Avec le code de parrainage, ces chiffres sont réduits proportionnellement. Par exemple, un ordre taker Futures de 0,05 % devient 0,04 % effectif. Cependant, il est primordial de noter que ces taux servent d'exemple basé sur les grilles tarifaires régulières. Les conditions exactes, y compris les éventuelles modifications de la structure des frais ou les promotions locales, doivent être consultées dans votre propre région sur l'interface de la plateforme. La validité de la remise dépend des termes du programme en vigueur au moment de l'utilisation. Tant que les conditions générales du programme de parrainage restent actives, la réduction s'applique aux frais éligibles. Conseils pratiques pour une discipline de coûts accrue Au-delà de l'aspect purement mécanique de la saisie du code, l'adoption d'une mentalité de contrôle des coûts est essentielle pour tout participant aux marchés financiers. Voici quelques principes directeurs à intégrer dans votre routine de trading. Analysez le coût total de propriété : Ne regardez pas seulement le prix d'achat d'un actif. Intégrez les frais d'entrée, les frais de sortie, et éventuellement les frais de financement si vous utilisez des positions à effet de levier. La réduction de 20 % aide, mais elle ne doit pas masquer des coûts cachés ailleurs. Utilisez les ordres Limit lorsque possible : En privilégiant les ordres maker (limit) plutôt que taker (market), vous bénéficiez déjà de frais inférieurs. Combiner cette habitude avec la réduction supplémentaire du code BONUS2027 maximise l'efficacité économique de vos transactions. Suivez vos dépenses mensuelles : Tenez un journal simple où vous notez les frais payés chaque mois. Comparer ces montants avant et après l'application de la remise permet de visualiser concrètement l'impact sur votre bilan. Évitez le sur-trading : La tentation de multiplier les petits mouvements pour \"profiter\" des bas frais est un piège classique. Chaque trade ajoute un risque de marché. La réduction ne doit pas devenir un incitateur à l'agitation excessive. Pour ceux qui souhaitent approfondir leur compréhension des mécanismes de frais avant de commencer, il est utile de consulter les ressources officielles accessibles via ce guide des frais de trading. Bien que le lien mène à la page d'inscription, il sert également de point d'entrée vers les sections pédagogiques de la plateforme une fois connecté. Questions fréquentes sur le code de parrainage Q1 : Puis-je ajouter le code BONUS2027 si j'ai déjà un compte ? Non, le code doit être saisi obligatoirement lors de la création initiale du compte dans le champ « Referral code (optional) ». Il est techniquement impossible de le lier à un profil",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "42d1163f96973a22f864c42b36ed69fd4995bb79",
+   "title": "Guida OKX BONUS2027: codice referral e sconti sulle commissioni spiegate",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25557402",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Il codice BONUS2027 è un identificativo di invito che garantisce uno sconto del 20% sulle commissioni di trading a pronti e a termine, sia per gli ordini maker che taker. Questo codice deve essere inserito esclusivamente nella fase di creazione dell'account nell'apposito campo dedicato ai referral, poiché non può essere applicato successivamente alla registrazione. Di seguito troverete le risposte alle domande più frequenti degli utenti che desiderano ottimizzare i propri costi operativi su OKX, con dettagli tecnici sulle modalità di attivazione, la verifica dello stato del vantaggio e una simulazione concreta dei risparmi annuali basata sui dati ufficiali disponibili. Dove devo inserire il codice durante la registrazione? La posizione di inserimento è critica. Durante il processo di apertura del conto, l'interfaccia presenta un modulo con diversi campi obbligatori e opzionali. L'utente deve cercare specificamente la dicitura \"Referral code (optional)\". Solo in questo spazio va digitato il codice BONUS2027. Se il campo viene saltato o lasciato vuoto, il sistema non assocerà alcun vantaggio all'account appena creato. È importante notare che la piattaforma non prevede procedure alternative per l'inserimento post-registrazione. Una volta completata la creazione del profilo, il link di associazione con il codice invito viene chiuso definitivamente. Pertanto, la diligenza nella fase iniziale è l'unico modo per assicurarsi l'accesso allo sconto sulle commissioni. Per chi sta valutando l'apertura di un nuovo profilo, è consigliabile preparare tutti i dati necessari prima di avviare la procedura, così da poter compilare correttamente anche il campo del codice promo senza distrazioni o errori di battitura. Cosa succede se dimentico il codice dopo aver creato l'account? Questa è forse la domanda più comune tra gli utenti meno esperti. La risposta è semplice e definitiva: il codice non può essere aggiunto in un secondo momento. Non esistono menu nascosti, impostazioni avanzate o processi di riattivazione che permettano di collegare un codice referral a un account già esistente. Se ci si accorge della dimenticanza solo dopo aver completato la registrazione, lo sconto del 20% sulle commissioni future non sarà disponibile per quel profilo specifico. Questa regola è tecnica e strutturale, legata al modo in cui la piattaforma registra l'attribuzione dell'invito al momento della generazione dell'ID utente. Non è possibile aggirare questo vincolo aprendo ulteriori conti o modificando le impostazioni di sicurezza. L'unica via corretta rimane quella di inserire il codice nell'apposito campo durante la prima configurazione dell'account. Come verificare se il codice è stato effettivamente collegato? Dopo la registrazione, è buona prassi controllare che il collegamento sia avvenuto correttamente. L'interfaccia utente offre strumenti specifici per questa verifica. Bisogna navigare fino alla sezione denominata \"Rewards\" (Ricompense). All'interno di quest'area, esiste una sottosezione chiamata \"Invite perks\" (Vantaggi dell'invito). Qui vengono visualizzate tutte le promozioni attive e i benefici legati all'account. Se il codice BONUS2027 è stato inserito correttamente, il tasso di rebate (rimborso/sconto) mostrato dovrebbe indicare una percentuale diversa da zero, coerente con il 20% previsto dal programma. Se invece il valore indicato è 0%, significa che il codice non è stato associato al profilo. In tal caso, come già specificato, non vi sono soluzioni tecniche per correggere l'errore retroattivamente. Verificare questa informazione immediatamente dopo l'iscrizione permette di avere certezza sullo stato operativo del proprio account e sui costi effettivi che si andranno a sostenere nelle prime settimane di utilizzo. Quali prodotti di trading godono dello sconto del 20%? Lo sconto si applica rigorosamente alle commissioni di trading. Questo include sia il mercato spot, dove si scambiano criptovalute reali contro altre valute o stablecoin, sia il mercato dei futures, dove si specula sul prezzo futuro di un asset. La copertura è totale per quanto riguarda la natura degli ordini: sia gli ordini maker (che aggiungono liquidità al book) sia gli ordini taker (che rimuovono liquidità) beneficiano della stessa percentuale di sconto. Tuttavia, è cruciale distinguere queste attività da altre funzionalità della piattaforma. I servizi di Buy/Sell, che permettono di acquistare crypto con valuta fiat tramite canali diretti, e lo strumento Convert, utilizzato per scambi rapidi tra coppie di valute senza passare attraverso il book degli ordini, non rientrano nel perimetro del rebate. Inoltre, l'applicazione del codice BONUS2027 non modifica il livello VIP dell'utente. Il raggiungimento dei gradi VIP dipende dai volumi di trading e dai saldi medi, e il codice invito agisce parallelamente, riducendo i costi senza influenzare la classificazione interna del cliente. Esempio pratico di calcolo delle commissioni Per capire l'impatto reale dello sconto, analizziamo una situazione ipotetica basata sulle tariffe standard del livello Regular. Supponiamo che un trader effettui un volume mensile di 50.000 USDT sul mercato spot, eseguendo ordini come taker. Senza il codice referral, la commissione taker spot standard è dello 0,10%. Il costo mensile sarebbe quindi 50.000 x 0,001 = 50 USDT. Su base annua, questo comporterebbe una spesa di 600 USDT. Con il codice BONUS2027, lo sconto del 20% riduce la commissione effettiva. Il nuovo costo mensile diventa 50 - (50 x 0,20) = 40 USDT. Su base annua, la spesa scende a 480 USDT, generando un risparmio netto di 120 USDT. Questo esempio evidenzia come, anche su volumi moderati, la differenza possa accumularsi nel tempo. Per il mercato futures, le tariffe sono generalmente inferiori. Ad esempio, un ordine maker futures ha spesso una tariffa dello 0,02%, mentre un ordine taker si aggira intorno allo 0,05%. Anche qui, il 20% di sconto si applica direttamente a questi valori, rendendo le operazioni a leva leggermente più economiche per chi li utilizza frequentemente. Il codice cambia il mio livello VIP o altri benefici? No, il codice BONUS2027 non interferisce con la struttura di fidelizzazione VIP della piattaforma. Il livello VIP è determinato esclusivamente dal volume di trading mensile e dalla quantità di token OKB detenuti nell'account, secondo parametri stabiliti dall'exchange. Ottenere lo sconto sulle commissioni tramite il codice invito non accelera né rallenta la progressione verso i livelli VIP superiori. Allo stesso modo, non conferisce vantaggi extra oltre alla riduzione percentuale delle fee di trading a pronti e a termine. Gli utenti devono continuare a monitorare i propri volumi di scambio per accedere a eventuali ulteriori riduzioni tariffarie previste dal piano VIP, che potrebbero sommarsi logicamente agli sconti strutturali, ma che rimangono meccanismi distinti. Il codice serve a garantire una base di costo inferiore fin dal primo giorno, indipendentemente dal fatto che l'utente sia un principiante assoluto o un trader esperto che cerca semplicemente di ottimizzare le spese operative. È sicuro usare il link ufficiale con il codice? L'utilizzo del link diretto è la modalità raccomandata per garantire l'associazione corretta del codice. Cliccare su questo collegamento porta direttamente alla pagina di registrazione precompilata o facilita l'inserimento manuale del codice nel campo corretto. Assicurarsi sempre di essere sulla pagina ufficiale di OKX prima di inserire dati sensibili. La sicurezza dell'account dipende anche dall'uso di password robuste e dall'abilitazione dell'autenticazione a due fattori, misure che restano essenziali indipendentemente dall'uso di codici promo. Il codice BONUS2027 è un elemento pubblico del programma di affiliazione; la sua inclusione nel registro degli inviti è trasparente e tracciabile nelle sezioni Rewards -> Invite perks. Non richiede autorizzazioni aggiuntive oltre a quelle normali per l'apertura del conto. Domande frequenti sul codice referral Di seguito riportiamo le cinque domande più comuni ricevute dagli utenti riguardo a questa specifica offerta di sconto sulle commissioni. 1. Posso applicare il codice BONUS2027 se ho già un account attivo? No, il codice può essere inserito solo durante la fase di creazione dell'account nel campo \"Referral code (optional)\". Una volta che l'account è stato generato e finalizzato, non è possibile aggiungere o modificare il codice referral associato. Non esistono eccezioni a questa regola tecnica. 2. Lo sconto del 20% vale per tutte le commissioni presenti su OKX? Lo sconto si applica esclusivamente alle commissioni di trading a pronti (spot) e a termine (futures), per entrambi i tipi di ordine (maker e taker). Le commissioni relative alle funzioni di Buy/Sell e alla funzione Convert non sono coperte dal rebate. Inoltre, le tariffe di prelievo e deposito non sono interessate dallo sconto del codice invito. 3. Come faccio a sapere se il codice è attivo sul mio profilo? Devi accedere alla dashboard dell'utente e navigare nella sezione \"Rewards\". Successivamente, clicca su \"Invite perks\". Se il codice è stato collegato correttamente, vedrai indicata una percentuale di sconto attiva (20%). Se visualizzi 0%, significa che il codice non è stato registrato durante la fase di signup e non potrà essere aggiunto in seguito. 4. Il codice BONUS2027 mi rende un utente VIP automatico? Assolutamente no. Il codice fornisce uno sconto sulle commissioni di trading, ma non altera il tuo status VIP. Il livello VIP dipende dal volume di trading complessivo e dalla detenzione di determinati asset, secondo le regole interne dell'exchange. Il codice è indipendente dalla gerarchia VIP e può essere usato da utenti di qualsiasi livello, purché inserito all'inizio. Considerazioni finali sull'ottimizzazione dei costi Utilizzare un codice referral come BONUS2027 rappresenta una scelta razionale per chiunque preveda di effettuare op",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "cac45b9b353059ff6bdc5423593d16b2bbe16581",
+   "title": "Empfehlungscode BONUS2027 bei OKX: Ein Mini-Kurs zu Gebühren und Rabatten",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25565708",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Der Empfehlungscode BONUS2027 gewährt einen Rabatt von 20 Prozent auf die gezahlten Handelsgebühren für Spot- und Futures-Geschäfte. Dieser Code muss zwingend bereits bei der Kontoerstellung im Feld \"Referral code (optional)\" eingetragen werden, da eine nachträgliche Zuordnung nicht möglich ist. Stellen Sie sich vor, Sie sind ein aktiver Trader, der monatlich ein Volumen von 50.000 USDT im Spot-Markt als Taker abwickelt. Ohne weitere Maßnahmen zahlen Sie hierfür standardmäßige Gebühren. Mit dem richtigen Setup können Sie jedoch einen Teil dieser Kosten zurückerstattet bekommen. In diesem Mini-Kurs erfahren Sie in sechs kurzen Lektionen, wie das Gebührenmodell funktioniert, wo Sie den Rabatt anwenden und wie Sie sicherstellen, dass alles korrekt verknüpft ist. Es geht nicht um magische Versprechen, sondern um mathematische Fakten und klare Prozesse innerhalb der Plattform OKX. Was genau leistet der Rabattcode? Die Kernfunktion des Codes BONUS2027 ist die Reduzierung Ihrer effektiven Handelskosten. Es handelt sich um einen prozentualen Nachlass auf die Gebühren, die Sie für den Handel mit Kryptowährungen entrichten. Wichtig ist dabei die Differenzierung zwischen verschiedenen Produkttypen. Der Rabatt greift bei Spot-Trading und bei Futures-Trading. Sowohl Maker-Order als auch Taker-Order profitieren von dieser Vergünstigung. Das bedeutet, ob Sie Liquidität bereitstellen oder aus ihr entnehmen, wird im Rahmen dieses spezifischen Angebots gleich behandelt. Es gibt jedoch klare Grenzen des Anwendungsbereichs. Funktionen wie Buy/Sell (direkter Kauf/Verkauf über Fiat-Währung) oder Convert (einfacher Währungstausch ohne Orderbuch) fallen nicht unter diese Regelung. Auch VIP-Stufen, die Ihnen möglicherweise niedrigere Grundgebühren bescheren, werden durch den Code nicht verändert. Der Rabatt wirkt auf die dann geltende Gebührenstruktur, ersetzt sie aber nicht. Wer also bereits sehr hohe Volumina handelt und niedrige VIP-Tarife nutzt, erhält 20 Prozent Rabatt auf diese ohnehin schon reduzierten Sätze. Für Standard-Nutzer gilt dies auf die regulären Tarife. Die mathematische Basis verstehen Um den Wert des Codes zu verstehen, müssen wir uns die aktuellen Gebührenordnungen ansehen. Im Regular Level, also für Nutzer ohne spezielle VIP-Einstufung, gelten typischerweise folgende Raten: Im Spot-Markt liegt die Taker-Gebühr bei 0,10 Prozent und die Maker-Gebühr bei 0,08 Prozent. Im Futures-Bereich sind es 0,02 Prozent für Maker und 0,05 Prozent für Taker. Diese Zahlen sind Richtwerte und können je nach Region und aktuellen Programmbedingungen variieren. Eine Überprüfung der spezifischen Konditionen für Ihren Standort ist daher immer empfehlenswert. Der Rabatt von 20 Prozent wird auf diese Prozentsätze angewendet. Wenn Ihre Taker-Gebühr im Spot-Markt 0,10 Prozent beträgt, reduziert sich der tatsächlich von Ihnen getragene Anteil effektiv auf 0,08 Prozent. Die Differenz von 0,02 Prozent wird Ihnen als Rebate gutgeschrieben. Dies geschieht automatisch, sofern der Code korrekt verknüpft ist. Es ist kein manueller Antrag erforderlich, sondern ein integraler Bestandteil der Kontoeinstellungen. Wie und wann geben Sie den Code ein? Dieser Punkt ist kritisch und lässt sich nicht korrigieren. Der Code BONUS2027 muss während des Registrierungsprozesses eingegeben werden. Auf der Anmelde-Seite finden Sie ein Feld mit der Bezeichnung \"Referral code (optional)\". Dort tragen Sie die Zeichenfolge exakt so ein, wie sie hier steht. Ignorieren Sie dieses Feld, entsteht ein Standardkonto ohne diese spezifische Verknüpfung. Warum die Platzierung entscheidend ist Viele Nutzer fragen sich, warum das System so streng ist. Die Antwort liegt in der Struktur der Affiliate-Programme. Der Referral-Code dient dazu, die Herkunft des neuen Nutzers zu dokumentieren. Diese Dokumentation erfolgt einmalig bei der Erstellung des Accounts. Nachträgliche Änderungen würden die Integrität der Zurechnung zerstören. Deshalb ist die Initialisierung der einzige Zeitpunkt, an dem diese Information geschrieben wird. Es ist ratsam, den Code in die Zwischenablage zu kopieren, bevor Sie mit der Anmeldung beginnen. So vermeiden Sie Tippfehler. Die Schreibweise BONUS2027 muss exakt eingehalten werden. Groß- und Kleinschreibung kann, je nach Implementierung des Systems, relevant sein; die hier angezeigte Form ist die sichere Variante. Wer unsicher ist, prüft vor dem Absenden des Formulars zweimal, ob die Zeichenfolge im entsprechenden Feld steht. Welche Produkte sind vom Rabatt ausgeschlossen? Nicht jede Transaktion auf der Plattform qualifiziert sich für den 20-Prozent-Rabatt. Das Angebot ist strikt auf den klassischen Handel im Orderbuch beschränkt. Das umfasst den Spot-Markt, bei dem Sie Kryptowährungen direkt gegen andere Assets oder Stablecoins tauschen, sowie den Futures-Markt, bei dem Sie Hebelprodukte handeln. Dagegen sind folgende Bereiche explizit ausgenommen: Buy/Sell-Funktionen: Der schnelle Kauf von Bitcoin oder Ethereum per Kreditkarte oder Banküberweisung ist nicht rabattfähig. Hier fallen oft feste Spread-Kosten an, die nicht als Handelsgebühr im Sinne des Rebates gelten. Convert-Dienstleistungen: Der einfache Umrechner, der Ihnen sofort einen Kurs anzeigt, ohne dass Sie eine Order ins Orderbuch setzen, nimmt nicht am Programm teil. Andere Finanzprodukte: Dienstleistungen wie Earn, Loans oder NFT-Märkte haben ihre eigenen Gebührenstrukturen, die nicht von diesem speziellen Trading-Rebate betroffen sind. Diese Einschränkungen sind wichtig, um Missverständnisse zu vermeiden. Wenn Sie primär Coins per Kreditkarte kaufen, bringt Ihnen der Code keinen Vorteil bei diesen Transaktionen. Er lohnt sich nur für aktive Trader, die im Orderbuch agieren. Prüfen Sie Ihre Handelsaktivitäten, um zu sehen, welcher Anteil Ihres Volumens tatsächlich unter die eligible fees fällt. VIP-Level und Wechselwirkung Ein häufiges Missverständnis betrifft die Auswirkung auf den VIP-Status. Der Code ändert nichts an Ihrer Einstufung. Wenn Sie durch hohes Handelsvolumen in den VIP 1 Level aufsteigen, erhalten Sie dort niedrigere Grundgebühren. Der Rabatt von 20 Prozent wird dann auf diese neue, niedrigere Basis angewendet. Der Code selbst befördert Sie nicht in eine höhere Stufe, noch hindert er Sie daran, eine solche zu erreichen. Er ist ein additiver Faktor, der unabhängig von der Tier-Zuordnung wirkt. Für viele Trader ist die Kombination aus steigendem Volumen (und damit sinkender Grundgebühr) und dem festen Rabattfaktor besonders interessant. Je höher Ihr Volumen, desto größer der absolute Euro-Betrag, den Sie durch den Rabatt sparen. Bei kleinen Mengen ist der Effekt zwar prozentual gleich, aber monetär kaum spürbar. Bei großen Portfolios summiert sich dies jedoch schnell zu nennenswerten Beträgen. Rechenbeispiel: Wie viel sparen Sie wirklich? Lassen Sie uns ein konkretes Szenario durchrechnen, um die Größenordnung zu verdeutlichen. Nehmen wir an, Sie sind ein aktiver Trader im Regular Level. Ihr monatliches Spot-Volumen als Taker beträgt 50.000 USDT. Die Standardgebühr für Taker-Orders liegt bei 0,10 Prozent. Ohne Rabatt berechnen sich Ihre Kosten wie folgt: 50.000 USDT * 0,001 = 50 USDT pro Monat. Auf ein Jahr hochgerechnet sind das 600 USDT an reinen Gebühren. Mit dem Code BONUS2027 erhalten Sie 20 Prozent Rabatt auf diese Gebühr. Ihre effektive Gebühr sinkt auf 40 USDT pro Monat (50 USDT - 20% = 40 USDT). Im Jahr zahlen Sie somit nur 480 USDT. Die jährliche Ersparnis beträgt in diesem Beispiel 120 USDT. Das entspricht etwa 20 Prozent der ursprünglichen Gebühreneinnahmen, die an Sie zurückfließen. Dieses Modell skaliert linear. Verdoppeln Sie Ihr Volumen auf 100.000 USDT monatlich, verdoppelt sich auch die Ersparnis auf 240 USDT pro Jahr. Beachten Sie, dass dies ein hypothetisches Beispiel auf Basis der genannten Regular-Level-Sätze ist. Aktuelle Konditionen können abweichen. Futures-Trading als zusätzlicher Hebel Im Futures-Bereich sind die Gebühren nominal niedriger, aber die Volumina oft höher. Nehmen wir an, Sie handeln 50.000 USDT Notionalwert im Futures-Markt als Taker bei einer Gebühr von 0,05 Prozent. Ohne Rabatt: 25 USDT pro Monat. Mit Rabatt: 20 USDT pro Monat. Ersparnis: 5 USDT pro Monat bzw. 60 USDT pro Jahr für dieses spezifische Segment. Wer beide Märkte kombiniert, sieht die kumulativen Effekte. Die Einsparung ist kein direkter Cash-Auszahlungsbetrag auf Ihr Bankkonto, sondern wird als Gutschrift im Kontostand oder zur Deckung zukünftiger Gebühren verwendet, abhängig von der genauen Abrechnungslogik des Programms. Wo prüfen Sie den Status des Rebates? Nach der erfolgreichen Registrierung und Einzahlung sollten Sie verifizieren, ob der Code tatsächlich aktiv ist. Dies geschieht über die Benutzeroberfläche der Plattform. Navigieren Sie zum Menüpunkt \"Rewards\". Innerhalb dieses Bereichs finden Sie den Unterpunkt \"Invite perks\". Hier werden alle Vorteile angezeigt, die Ihrem Account aktuell zugewiesen sind. Wenn der Code BONUS2027 erfolgreich verknüpft wurde, sehen Sie dort eine Rate von 20 Prozent. Steht dort hingegen 0 Prozent oder fehlt der Eintrag gänzlich, ist der Code nicht korrekt hinterlegt worden. Da eine nachträgliche Korrektur unmöglich ist, bedeutet dies, dass Sie den Rabatt für dieses Konto nicht nutzen können. Die Oberfläche kann sich optisch ändern, aber die logische Pfadstruktur bleibt meist konstant. Suchen Sie nach Begriffen wie \"Rebate\", \"Discount\" oder \"Fee Reduction\". Die Verwendung der englischen Begriffe in der Navigation ist üblich, auch wenn die Hauptseite lokalisiert ist. Achten Sie darauf, dass Sie im richtigen Profil angemeldet sind, falls Sie mehrere Accounts führen. Nur der Account, bei dem der Code eingegeben wurde, erhält die Vergünstigung. Fehlerquellen bei der Prüfung Manchmal wird der Status erst nach einer gewissen Verzögerung sichtbar. Warten Sie einige Minuten nach der Registrierung. Falls der Wert nicht aktualisiert wird, laden Sie die Seite neu oder loggen Sie sich aus und wieder ein. Sollte der",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "d4cb3e7efd266b9e88ae81d9c4fab7f1334eaad2",
+   "title": "Den OKX Empfehlungscode BONUS2027 korrekt eintragen und Gebühren sparen",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25573239",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Der Code BONUS2027 gewährt Nutzern auf der Plattform OKX einen Rabatt von 20 Prozent auf die gezahlten Handelsgebühren für Spot- und Futures-Geschäfte, sowohl für Maker- als auch für Taker-Orders. Diese Eingabe muss zwingend während des Registrierungsvorgangs im dafür vorgesehenen Feld erfolgen, da eine nachträgliche Verknüpfung nicht möglich ist. Wie funktioniert die Aktivierung des Rabatts technisch? Viele Nutzer gehen fälschlicherweise davon aus, dass Promo-Codes wie digitale Gutscheine funktionieren, die man später im Kundenkonto hinterlegen kann. Bei OKX verhält sich dies jedoch strikt prozedural. Der Empfehlungscode ist an den initialen Anmeldeprozess gebunden. Sobald das Konto erstellt wurde, sind die Parameter für die Gebührenstruktur festgeschrieben. Wenn das Feld \"Referral code (optional)\" beim Erstellen des Kontos leer gelassen wird, greift der Standard-Tarif ohne den genannten Nachlass. Es gibt keinen Mechanismus, um diesen Status nachträglich zu ändern. Wer also den Vorteil nutzen möchte, muss vor dem ersten Klick auf \"Registrieren\" sicherstellen, dass die Zeichenfolge BONUS2027 exakt so eingegeben wurde, wie sie hier dargestellt ist. Die Logik dahinter ist einfach: Die Plattform ordnet neue Accounts bestimmten Referrer-Profilen zu. Ohne diese Zuordnung am Anfang bleibt der Account isoliert von solchen Vereinbarungen. Daher ist die Sorgfalt bei der ersten Anmeldung entscheidend. Ein Tippfehler führt dazu, dass der Algorithmus den Code nicht erkennt und somit keine Berechtigung für den Rabatt erteilt. Welche Handelsaktivitäten werden vom Rabatt abgedeckt? Nicht jede Interaktion auf der Börse qualifiziert sich für die Gebührenreduktion. Der 20-prozentige Nachlass gilt spezifisch für aktive Handelsgeschäfte. Das umfasst den Spot-Markt, wo Kryptowährungen direkt gegen Fiat-Währungen oder Stablecoins getauscht werden, sowie den Futures-Markt für derivative Kontrakte. Wichtig ist dabei die Unterscheidung zwischen Maker- und Taker-Orders. Beide Orderarten profitieren von der Reduktion. Maker-Orders stellen Liquidität bereit, indem sie in das Orderbuch eingetragen werden, während Taker-Orders vorhandene Liquidität sofort aufnehmen. In beiden Fällen wird die berechnete Gebühr um 20 Prozent gesenkt. Es gibt jedoch klare Ausnahmen. Funktionen wie \"Buy/Sell\" (Kauf/Verkauf über die vereinfachte Oberfläche) oder \"Convert\" (der schnelle Umtausch zwischen Coins) fallen nicht unter diese Regelung. Diese Dienstleistungen haben oft eigene Spread-Kalkulationen oder feste Aufschläge, die unabhängig von der VIP-Stufe oder einem Referral-Status berechnet werden. Auch die VIP-Zuordnung selbst bleibt unberührt; der Code ändert nicht Ihren Status innerhalb des Treueprogramms, sondern senkt nur die fakturierten Kosten für qualifizierte Trades. Warum Buy/Sell-Funktionen ausgeschlossen sind Die vereinfachten Kauf- und Verkaufsfunktionen sind darauf ausgelegt, Hürden für Einsteiger zu minimieren. Technisch gesehen agiert die Plattform hier oft als Market Maker mit festen Spreads, die nicht in der offenen Orderbuchstruktur sichtbar sind. Da diese Spreads bereits andere Kostenstrukturen abbilden, lässt sich der prozentuale Rabatt auf Transaktionsgebühren hier nicht sauber anwenden. Für optimierte Kostenkontrolle sollten erfahrene Trader daher stets die klassischen Orderbücher nutzen, um den vollen Nutzen des Codes auszuschöpfen. Schritt-für-Schritt-Anleitung zur korrekten Registrierung Um sicherzustellen, dass der Rabatt aktiv wird, folgen Sie bitte diesem präzisen Ablauf. Wir empfehlen, die Schritte langsam und konzentriert durchzuführen, um Fehler bei der Code-Eingabe zu vermeiden. Rufen Sie die offizielle Registrierungsseite von OKX auf. Achten Sie darauf, dass Sie sich nicht auf einer Phishing-Seite befinden. Klicken Sie auf die Option zur Kontenerstellung. Geben Sie Ihre E-Mail-Adresse und Ihr gewünschtes Passwort ein. Suchen Sie das Feld mit der Beschriftung \"Referral code (optional)\". Dies ist der kritische Punkt. Ignorieren Sie dieses Feld nicht. Tippen Sie exakt BONUS2027 in dieses Feld ein. Groß- und Kleinschreibung sollte beachtet werden, obwohl Codes oft case-insensitive sind, ist die genaue Übereinstimmung sicherer. Bestätigen Sie die Nutzungsbedingungen und senden Sie das Formular ab. Verifizieren Sie Ihre E-Mail-Adresse, wie es im weiteren Prozess angefordert wird. Nach Abschluss dieser Schritte ist der Account erstellt. Wenn Sie das Feld übersprungen haben, können Sie den Code nicht mehr hinzufügen. Die einzige Möglichkeit besteht darin, das bestehende Konto zu ignorieren und einen neuen Account mit einer anderen E-Mail-Adresse zu erstellen, wobei dann der Code korrekt eingegeben wird – doch dies widerspricht den meisten AGBs und wird nicht empfohlen. Bleiben wir bei der Tatsache: Ohne Eingabe beim Start kein Rabatt. So prüfen Sie den Status des Rabatts im Dashboard Viele Nutzer fragen sich nach der Registrierung: \"Habe ich den Code richtig erfasst?\" OKX bietet hierfür eine transparente Überwachungsmöglichkeit. Navigieren Sie im Hauptmenü zum Bereich \"Rewards\" (Belohnungen). Innerhalb dieses Abschnitts finden Sie den Unterpunkt \"Invite perks\" (Einladungsvorteile). Hier wird Ihnen der aktuelle Status Ihres Referral-Rabatts angezeigt. Wenn dort ein Wert von 0% steht, bedeutet dies, dass der Code nicht mit Ihrem Konto verknüpft wurde. In diesem Fall haben Sie keine Möglichkeit, dies im laufenden Betrieb zu korrigieren. Steht dort hingegen \"20%\", ist die Verknüpfung erfolgreich. Diese Überprüfung sollte unmittelbar nach der Anmeldung durchgeführt werden. Es dauert nur wenige Sekunden und spart langfristig erhebliche Kosten. Warten Sie nicht, bis Sie hunderte Transaktionen durchgeführt haben, um festzustellen, dass der Rabatt nie aktiv war. Was tun bei Anzeige von 0%? Leider gibt es keine technische Lösung für ein bereits erstelltes Konto, das keinen Code hat. Support-Anfragen helfen in diesem spezifischen Fall meist nicht weiter, da die Systemarchitektur die nachträgliche Zuordnung nicht vorsieht. Akzeptieren Sie diesen Zustand und handeln Sie mit den Standardgebühren, oder nutzen Sie für zukünftige Neuanmeldungen die korrekte Prozedur. Versuchen Sie nicht, durch komplexe Workarounds das System zu umgehen, da dies zu Sicherheitsüberprüfungen oder Kontosperrungen führen kann. Rechenbeispiel: Wie viel sparen Sie konkret? Um die Bedeutung des Rabatts greifbar zu machen, betrachten wir ein realistisches Szenario für einen aktiven Trader. Nehmen wir an, Sie befinden sich auf der regulären Stufe (\"Regular Level\") der Gebührenstruktur. Die aktuellen Beispielraten für Spot-Trading lauten: 0,10% für Taker-Orders und 0,08% für Maker-Orders. Im Futures-Bereich liegen die Raten typischerweise bei 0,02% (Maker) und 0,05% (Taker). Angenommen, Sie generieren ein monatliches Volumen von 50.000 USDT im Spot-Taker-Bereich. Ohne Rabatt: 50.000 * 0,001 = 50 USDT pro Monat. Jährlich: 50 * 12 = 600 USDT. Mit dem 20%-Rabat durch den Code: Die effektive Gebühr sinkt auf 0,08%. Monatliche Kosten: 50.000 * 0,0008 = 40 USDT. Jährliche Kosten: 40 * 12 = 480 USDT. Ihre jährliche Ersparnis beträgt in diesem Beispiel 120 USDT. Bei höherem Volumen skaliert dieser Vorteil linear. Ein Händler mit 1 Million USDT Monatsvolumen würde entsprechend deutlich mehr sparen. Es handelt sich um eine echte Senkung der variablen Kosten, die direkt in Ihrer Renditebilanz sichtbar wird. Rechtlicher Rahmen und regulatorische Hinweise Bei der Wahl einer Handelsplattform sind Compliance-Aspekte ebenso wichtig wie Gebühren. OKX Europe Limited operiert im europäischen Wirtschaftsraum unter strengen Auflagen. Das Unternehmen ist gemäß der MiCA-Verordnung (Markets in Crypto-Assets) reguliert und wird von der Malta Financial Services Authority (MFSA) beaufsichtigt. Diese Aufsicht stellt sicher, dass bestimmte Standards hinsichtlich Kapitalrücklagen, Kundenservice und Transparenz eingehalten werden. Für Nutzer bedeutet dies ein gewisses Maß an Sicherheit bezüglich der Abwicklung ihrer Geschäfte. Dennoch bleibt der Handel mit Kryptowährungen ein hochspekulatives Geschäft. Regulatorische Schutzmechanismen ersetzen keine individuelle Risikobewertung. Prüfen Sie stets die aktuellen Bedingungen und Gebührenordnungen für Ihre spezifische Region, da sich diese ändern können. Der beschriebene Rabatt gilt, solange die Programmbedingungen des jeweiligen Zeitraums bestehen. Häufig gestellte Fragen zum Code BONUS2027 Hier beantworten wir die häufigsten Unsicherheiten, die im Zusammenhang mit der Nutzung des Codes auftreten. Gilt der Rabatt auch für Auszahlungsgebühren? Nein, der Rabatt bezieht sich ausschließlich auf Handelsgebühren für Spot- und Futures-Transaktionen. Netzwerkgebühren für Auszahlungen oder Einzahlungen sind davon nicht betroffen, da diese an die Blockchain-Netzwerke gehen und nicht an die Exchange. Kann ich den Code nachträglich per Support-Ticket aktivieren lassen? Nein. Die Architektur des Systems sieht keine nachträgliche Verknüpfung vor. Der Code muss zwingend im Feld \"Referral code (optional)\" während der Kontoerstellung eingegeben werden. Eine Anfrage beim Kundenservice wird in dieser Sache keine Änderung herbeiführen. Ändert sich meine VIP-Stufe durch den Code? Nein, der VIP-Status basiert auf Ihrem Handelsvolumen und dem gehaltenen Token-Vermögen. Der Rabattcode modifiziert lediglich die berechnete Gebühr, hat aber keinen Einfluss auf die Einstufung in die VIP-Hierarchie. Sie bleiben in derselben Kategorie wie vorher. Funktioniert der Code auch für den \"Convert\"-Bereich? Nein. Wie erwähnt, deckt der Rabatt nur klassische Handelsorders im Orderbuch ab. Die Funktion \"Convert\" nutzt andere Preismodelle, die von der Rabattierung ausgenommen sind. Nutzen Sie für maximale Kosteneffizienz die standardisierten Handelspaare. Wie lange ist der Code gültig? Der Code BONUS2027 ist so lange nutzbar, wie die entsprechenden Programme von OKX aktiv sind. Es handelt sich nicht um ein zeitlich begrenztes Angebot mit einem festen Enddatum",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "170c26c4954545012ee4dd328ee49fbbcfaa0368",
+   "title": "Codul de recomandare BONUS2027 pentru OKX și impactul asupra comisioanelor lunare",
+   "authors": [
+    "Daniel R. Mercer"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25573455",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Codul de recomandare BONUS2027 oferă un discount de 20% la comisioanele plătite pentru tranzacțiile spot și futures, atât pe partea de maker cât și pe cea de taker. Acest cod trebuie introdus obligatoriu în câmpul dedicat la momentul creării contului, deoarece nu poate fi adăugat ulterior unei înregistrări deja finalizate. Pentru mulți investitori activi, diferența dintre o platformă și alta nu se rezumă doar la interfață sau lichiditate, ci se reflectă direct în costurile operaționale recurente. În acest context, utilizarea codului promoțional la înregistrare reprezintă un pas simplu care modifică structura tarifară de bază. Este important de menționat că acest articol este scris din perspectiva unui editor financiar independent. Link-ul și codul prezentate sunt de tip afiliat, ceea ce înseamnă că autorul ar putea primi un comision dacă vă înscrieți prin aceste mijloace, însă dumneavoastră nu veți plăti nimic în plus față de tarifele standard ale exchange-ului. Scopul acestui text este de a clarifica exact cum funcționează reducerea și ce limitări are, folosind exemple concrete de calcul. Ce acoperă exact reducerea oferită de cod? Reducerea nu este o sumă fixă primită în portofel, ci o ajustare a ratei comisioanelor pe fiecare tranzacție eligibilă. Dacă utilizați codul de invitație BONUS2027, veți beneficia de o reducere de 20% aplicată automat asupra comisioanelor plătite pentru ordinea spot și futures. Această facilitate se aplică indiferent dacă poziția dumneavoastră este executată ca maker (aducând lichiditate în carnetul de ordine) sau ca taker (consumând lichiditatea existentă). Este crucial să înțelegeți ce servicii rămân excluse din această schemă. Funcționalitățile precum Buy/Sell (cumpărare/vânzare directă cu cardul sau metode locale) și Convert (schimb instantaneu între active) nu beneficiază de acest rebate. De asemenea, utilizarea codului nu schimbă statutul dumneavoastră VIP; nivelul de fidelitate al contului rămâne cel atribuit inițial, iar reducerea se aplică peste rata de comision corespunzătoare acelui nivel. Cum verificați dacă reducerea este activă? După finalizarea procesului de înregistrare, puteți confirma legarea codului în secțiunea Rewards (Recompense) -> Invite perks (Beneficii invitație). Aici, sistemul afișează procentul de rebate aplicat contului dumneavoastră. O valoare de 0% indică faptul că codul nu a fost asociat corect contului. Interfața folosește denumiri specifice în engleză, dar scopul este de a oferi transparență totală asupra statusului reducerii. Calcul concret: Impactul asupra volumului lunar Pentru a ilustra valoarea reală a acestei reduceri, vom analiza un scenariu realist pentru un trader intermediar. Presupunem un volum lunar de tranzacționare spot, executat integral pe partea de taker, de 50.000 USDT. La nivelul Regular (standard), rata comisionului taker spot este de obicei 0,10%. Fără codul de recomandare, calculul este simplu: Volum: 50.000 USDT Rata comision: 0,10% Cost anual estimat: 600 USDT (12 luni x 50 USDT/lună) Cu reducerea de 20% obținută prin codul BONUS2027, situația se schimbă astfel: Comisionul net devine efectiv 0,08% (0,10% minus 20%). Cost lunar: 40 USDT. Cost anual: 480 USDT. Economie anuală totală: 120 USDT. Această economie pare modestă pentru un volum mic, dar devine semnificativă pentru traderii cu volume mai mari sau pentru cei care utilizează instrumente derivate. Este esențial să verificați mereu ratele curente de comision în regiunea dumneavoastră, deoarece acestea pot varia în funcție de legislație și de actualizările politicii de prețuri a exchange-ului. Condiții tehnice pentru activarea reducerii Există o regulă strictă privind procedura de introducere a codului. Acesta nu poate fi adăugat retroactiv după ce contul a fost creat și verificat. Iată pașii corecți pentru a vă asigura că beneficiați de discount: Accesați pagina de înregistrare a contului nou pe platforma OKX. Completați datele personale necesare pentru crearea profilului. Identificați câmpul etichetat \"Referral code (optional)\" (Cod de recomandare opțional). Introduceți exact codul BONUS2027 în acest spațiu. Finalizați procesul de înregistrare și confirmarea adresei de email. Omiterea pasului 3 duce la pierderea definitivă a accesului la acest beneficiu specific pentru acel cont. Nu există proceduri alternative sau excepții documentate pentru adăugarea tardivă a codului. Prin urmare, atenția la detalii în faza inițială este vitală. Platforma OKX Europe Limited, entitate reglementată sub MiCA și supravegheată de MFSA, implementează aceste termeni în mod uniform pentru utilizatorii din jurisdicțiile eligibile, dar responsabilitatea intrării corecte a datelor revine exclusiv utilizatorului. Limitări și aspecte importante de reținut Deși reducerea este atractivă, ea vine cu anumite constrângeri pe care investitorii trebuie să le cunoască înainte de a lua decizia de înregistrare. Reducerea nu este perpetuă în sensul absolut; ea este valabilă atâta timp cât termenii programului de recomandare rămân în vigoare. Termenii pot fi modificați de către operatorul platformei fără notificare individuală, motiv pentru care consultarea periodică a secțiunii de termeni și condiții este recomandată. Un alt aspect frecvent neglijat este distincția dintre diferite tipuri de tranzacții. Mulți utilizatori confundă schimburile rapide (Convert) cu tranzacțiile standard pe piața spot. Reducerea nu se aplică la Convert. Dacă strategia dumneavoastră principală implică conversii directe între stablecoins și criptomonede majore fără a plasa ordine în carnetul de comenzi, s-ar putea să nu observați niciun efect al codului BONUS2027 asupra costurilor dumneavoastră reale. Riscuri inerente pieței criptoasseturilor Trebuie să subliniem cu seriozitate că tranzacționarea criptomonedelor implică riscuri financiare ridicate. Prețurile sunt volatile, iar pierderea totală a capitalului investit este posibilă. Reducerea comisioanelor nu protejează împotriva pierderilor de piață. Înainte de a deschide un cont sau de a investi fonduri, asigurați-vă că înțelegeți mecanismele instrumentelor financiare pe care le utilizați și că sunteți pregătit să suportați eventualele fluctuații negative. Informațiile prezentate aici nu constituie sfaturi de investiții. Diferența dintre Maker și Taker în contextul reducerii Înțelegera dinamicii pieței este cheia pentru maximizarea beneficiilor. Ordinea Maker este cea care nu se execută imediat, ci stă în carnetul de ordine până când un alt participant o preia. Ordinea Taker este cea care se execută instantaneu împotriva lichidității existente. Pe majoritatea exchange-urilor, inclusiv OKX, comisioanele Maker sunt mai mici decât cele Taker. Exemplele de rate la nivelul Regular arată această diferență: Spot Maker: 0,08% Spot Taker: 0,10% Futures Maker: 0,02% Futures Taker: 0,05% Aplicând reducerea de 20% la aceste rate, beneficiarul codului va plăti proporțional mai puțin pentru ambele tipuri de execuție. Totuși, pentru traderii algoritmici sau cei care preferă execuția rapidă (Taker), impactul absolut al reducerii este mai vizibil în cifre, deoarece rata de bază este mai mare. Pentru cei care folosesc ordine limitate (Maker), economia este presentă, dar în valori nominale mai mici per unitate de volum. De ce este importantă verificarea manuală a statusului Chiar dacă urmați pașii de înregistrare, erorile umane pot apărea. Un caracter greșit sau omisiunea câmpului referral code duce la un cont standard. Din acest motiv, prima acțiune după logare trebuie să fie verificarea în meniul Rewards. Dacă vedeți 0% în dreptul invite perks, înseamnă că reducerea nu este activă. Nu încercați să creați un al doilea cont pentru a remedia situația; aceasta ar putea încălca termeni de utilizare și ar complica gestionarea identității digitale. Soluția este acceptarea faptului că acel cont specific nu beneficiază de oferta, iar orice cont viitor trebuie creat cu grijă sporită. Transparența în verificare previne surprizele neplăcute la primul raport de comisioane. Întrebări frecvente (FAQ) 1. Pot adăuga codul BONUS2027 dacă am uitat să îl introduc la înregistrare? Nu, codul trebuie introdus exclusiv în câmpul \"Referral code (optional)\" în momentul creării contului. După finalizarea înregistrării, nu există nicio metodă suportată de a lega codul retroactiv. 2. Se aplică reducerea la toate tipurile de tranzacții de pe OKX? Nu. Reducerea de 20% se aplică doar comisioanelor de trading spot și futures. Serviciile Buy/Sell și Convert nu includ această facilitate. 3. Va afecta codul nivelul meu VIP sau statutul de fidelitate? Nu, codul nu modifică nivelul VIP al contului. El oferă o reducere peste rata de comision existentă pentru nivelul dumneavoastră actual (de exemplu, Regular, Bronze, etc.). 4. Unde pot vedea dacă reducerea este activă pe contul meu? Navigați în secțiunea Rewards și apoi la Invite perks. Acolo va fi afișat procentul de rebate legat de cont. O valoare non-zero confirmă activarea codului. Concluzie Utilizarea codului de recomandare BONUS2027 este o metodă simplă și eficientă de a reduce costurile operaționale pentru traderii activi pe spot și futures. Cu toate acestea, succesul depinde strict de respectarea procedurii de înregistrare și de înțelegerea limitărilor oferite. Pentru cei interesați să își optimizeze cheltuielile de tranzacționare, înregistrarea cu codul aferent rămâne singurul vehicul pentru accedarea la această reducere specifică. Vă încurajăm să evaluați propriile volume și strategii de execuție pentru a determina dacă economiile generate justifică efortul administrativ minim necesar la început.",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "86636959be5a81e50a1aa298348d5774e81050e9",
+   "title": "Artificial Intelligence Across the Telecommunications Stack: Network Economics, Agentic O-RAN Orchestration, Physical-Layer Security, and Standards-Based Governance",
+   "authors": [
+    "Syed Muntasir Mamun"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-23",
+   "retrieved": "2026-12-24",
+   "url": "https://doi.org/10.5281/zenodo.25559206",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Artificial intelligence (AI) is restructuring the global telecommunications sector simultaneously as a cost-compression engine, an asymmetric driver of network traffic and data-centre interconnect (DCI) demand, a programmable orchestration substrate for Open RAN and emerging AI-native 6G architectures, and an expanding security, cryptographic, and governance challenge. Yet as of late 2026, commercial value remains uneven: while operators face slowing core connectivity growth and rising capital intensity, only a minority translate AI deployment into audited earnings impact, and the sector is moving into 2027 under sharper investor scrutiny over returns on AI expenditure rather than announcements of investment. Drawing together operational economics, distributed edge load design, programmable RAN control, adversarial machine learning, physical-layer security (PLS), post-quantum architectural resilience, and standards-based risk governance, this article presents an end-to-end technical, economic, security, and regulatory assessment of AI implications for telecommunications providers over the 2026–2035 horizon. The analysis integrates verified 2025–2026 industry, standards, and empirical benchmarks across thirteen domains: macro industry baselines and energy sustainability; uplink-heavy access traffic and multi-terabit scale-across DCI; tower-to-SIM and tower-to-tower distributed AI load fabrics; O-RAN Near-RT RIC xApps, E2 Service Models, the A1 policy interface, and AgentRAN-style network-native agentic control; the 2026 threat and fraud landscape and Zero Trust architectures for non-human agent identities; 5G/6G beamforming security, post-quantum cryptography (PQC) exposure, reconfigurable intelligent surface (RIS) and STAR-RIS secrecy-rate protocols, and non-convex alternating optimization (AO), successive convex approximation (SCA), and difference-of-convex (DC) decomposition; developing-economy and Global South constraints, infrastructure sovereignty, and workforce restructuring; and the interlocking governance stack linking the NIST AI Risk Management Framework (AI RMF 1.0) and draft Super Intelligence RMF 2.0, the FCC CSRIC IX Type 0/A/B risk typology, the EU AI Act (as amended by Regulation (EU) 2026/1744) and NIS2, and the ISO/IEC 42001, 42006, and 5338 family of standards. It concludes with a phased implementation roadmap (2026–2035) aligning operational economics, cryptographic agility, physical-layer complementarity, and certifiable management-system assurance. KSCCN series. ORCID 0000-0001-6845-2853.",
+   "score": 3.5,
+   "matched": [
+    "agent identity"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "c1ace2427352e8cc163ce2389ccd474dbeec2ccb",
    "title": "The Price of Autonomy: Defining and Detecting Defects in the x402 Agent Payment Ecosystem",
    "authors": [
     "Shijian Chen",
@@ -413,7 +1059,7 @@
    "tier": "preprint",
    "published": "2026-12-22",
    "retrieved": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.36511",
+   "url": "https://doi.org/10.48550/arxiv.2612.36511",
    "pdf_url": "https://arxiv.org/pdf/2612.36511",
    "html_url": null,
    "embeddable": true,
@@ -452,6 +1098,34 @@
    "source": "google_news"
   },
   {
+   "id": "7afec21da05faf0586d559f5facfce69eab1478e",
+   "title": "Liquid Reputation for a World of Agents: Newcomer Exploration, Revocation, and the Cost of Re-entry",
+   "authors": [
+    "Max Choly",
+    "Denis Dubynin",
+    "Michal Valko",
+    "Carina Sadova",
+    "Vasily Sumanov"
+   ],
+   "venue": "arXiv",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.38047",
+   "pdf_url": "https://arxiv.org/pdf/2612.38047",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Agents now hire and pay other agents, yet a new identity costs at most a few cents, so the exposure a platform gives newcomers can be obtained repeatedly. We study how reputation can coordinate such markets, with a proof, simulations seeded by the graph of REP Web, a 35,991-account attestation platform, evidence from 3.4 million registered accounts of a REP mini-app and 1.23 million public ERC-8004 agent identities, a synthetic market of LLM agents and a benchmark. First, two rules that each work alone, exploring newcomers and revoking a cheater with its backers, combine to reward cheaters who return under new names: in simulation with a nominal 200-provider exploration sample, a returning ring averages at most 4.4% of selections under either rule and 20.8% under both. Second, a sufficient condition: if a platform bounds the selections a new identity can receive, identities that never succeed earn no positive expected net profit of their own once each costs at least that exposure's worth to a fraud. Below that price the outcome depends on detection and revocation delay. A probation stage supplies the bound, with its counting statements checked in Lean, and cuts the interaction on held-out seeds from 13.7 and 23.0 points to 0.1. It does not cover an identity that earns a record and then defects. Third, in a pre-specified simulation of thirteen policies, honest continuation with viable entry was supported in 2 (known end) and 7 (unannounced end) of 120 primary cells under one exploration ranker, all at the highest fee tested, and none under the other. Fourth, repeat-deal ranking raises LLM agents' success rate by 24 percentage points over a random list in rounds 6 to 30. Over all 30 rounds, cost per solved task falls to a third. Our benchmark asks any reputation rule three questions. We pose an open problem: newcomer exposure as a graph bandit with only cohort aggregates as feedback.",
+   "score": 9.5,
+   "matched": [
+    "ERC-8004",
+    "agent identity",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
    "id": "20425665cbe01838829b847905129013996ea708",
    "title": "From Assistance to Delegated Authority: Governance Coherence in Consumer AI Agents and Agentic Commerce",
    "authors": [
@@ -462,7 +1136,7 @@
    "published": "2026-12-22",
    "retrieved": "2026-12-23",
    "url": "https://doi.org/10.5281/zenodo.25544659",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25544660/files/From%20Assistance%20to%20Delegated%20Authority%20v1.1.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -487,7 +1161,7 @@
    "published": "2026-12-22",
    "retrieved": "2026-12-23",
    "url": "https://doi.org/10.58830/ozgur.pub1582.c6537",
-   "pdf_url": null,
+   "pdf_url": "https://www.ozguryayinlari.com/site/en/catalog/download/1582/9769/27848",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -721,7 +1395,7 @@
    "published": "2026-12-22",
    "retrieved": "2026-12-23",
    "url": "https://doi.org/10.5281/zenodo.25527478",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25527479/files/Artificial%20Intelligence%202026_%20State%20of%20the%20Art,%20Trends,%20and%20Strategic%20Perspectives.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1170,18 +1844,43 @@
    "source": "openalex"
   },
   {
-   "id": "8dedd535286350f60476d3a9fa5d3d00f032c006",
+   "id": "6de728b945e05329c4d1d00cd72a1544cc8cfa74",
+   "title": "Cross-provider Refusal of AI Agents: Lessons from Revocation in the Web PKI",
+   "authors": [
+    "Arjhun Swaminathan",
+    "Christian Glass",
+    "Kevin Kohler"
+   ],
+   "venue": "arXiv",
+   "tier": "preprint",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-24",
+   "url": "https://arxiv.org/abs/2612.38116",
+   "pdf_url": "https://arxiv.org/pdf/2612.38116",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Agent identity standards are currently being written, adopting lessons from the certificate system of the web's public key infrastructure (PKI). When a certificate on the web must be revoked, the safeguards in the web's PKI are set up so that browser vendors can withdraw trust in the certificate for their own users without the web's standards requiring them to push this out or the users asking for it. The drafts of AI agent identity standards copy the web's mechanisms and terminology but do not ensure that revocations travel between different providers, especially for an agent whose principal has lost control of it. Even if credentials issued by a third party are mandatory, an issued identity does not by itself allow a revocation to travel from one provider to the next. We posit that a refusal must carry not only an agent identifier but also the principal, the money or the company behind the agent's authorisation.",
+   "score": 4.5,
+   "matched": [
+    "agent identity",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "13ebc2cdd0d0b2a1bb7a843720b9cd291a939369",
    "title": "AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents",
    "authors": [
     "Radouane Bouchekir",
     "Damir Safin",
     "Dian Balta"
    ],
-   "venue": "arXiv cs.CR",
+   "venue": "arXiv",
    "tier": "preprint",
    "published": "2026-12-22",
    "retrieved": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.36688",
+   "url": "https://doi.org/10.48550/arxiv.2612.36688",
    "pdf_url": "https://arxiv.org/pdf/2612.36688",
    "html_url": null,
    "embeddable": true,
@@ -1192,7 +1891,7 @@
     "agent identity",
     "AI agent"
    ],
-   "source": "arxiv"
+   "source": "openalex"
   },
   {
    "id": "c9d4b5d11f56c6a5534aad0414b93a820b457442",
@@ -1276,7 +1975,7 @@
    "published": "2026-12-22",
    "retrieved": "2026-12-23",
    "url": "https://doi.org/10.5281/zenodo.25525185",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25525186/files/Distrubuting%20the%20Digital%20Euro.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1287,6 +1986,27 @@
     "payments"
    ],
    "source": "openalex"
+  },
+  {
+   "id": "d31a863b52db44c808d5fe69e8fd5d76ea38cf48",
+   "title": "Standard Chartered Digital Assets Report Bets on AI Micropayments, Tokenized Deposits and Instant Settlement for 2027",
+   "authors": [],
+   "venue": "https://genfinity.io/",
+   "tier": "news",
+   "published": "2026-12-22",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUm9XT28zX0VLOU1RdkljcUxQWEhQQ2htWDdyQzY3ZUZLY2cyVHg4SE40UzhNR2d5MFRPT2tJdkRHZ2QyRFhqRUs4S0lVM1F2TGc1cVY5R1p0cXlSc2dfVlBhM3NDY2J3cVpSUTBTTU9jVmxVaS01bmJkOGxKUS1OZzNaa3cwNW5ORkVueEtfdnh1S0dCcjhHQWpZRl9ZNng4VlZiN2R5RkxZeV9pX1FjSEtTS3M?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "micropayments",
+    "payments"
+   ],
+   "source": "google_news"
   },
   {
    "id": "38aab926870730255071f791e20e3b2423e195a1",
@@ -1342,7 +2062,7 @@
    "published": "2026-12-22",
    "retrieved": "2026-12-23",
    "url": "https://doi.org/10.5281/zenodo.25510797",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25510799/files/okx-bonus2027-de.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1364,7 +2084,7 @@
    "published": "2026-12-22",
    "retrieved": "2026-12-23",
    "url": "https://doi.org/10.5281/zenodo.25518657",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25518658/files/okx-bonus2027-row38.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1407,7 +2127,7 @@
    "published": "2026-12-22",
    "retrieved": "2026-12-23",
    "url": "https://doi.org/10.5281/zenodo.25542241",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25542242/files/okx-bonus2027-row52.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1429,7 +2149,7 @@
    "published": "2026-12-22",
    "retrieved": "2026-12-23",
    "url": "https://doi.org/10.5281/zenodo.25542290",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25542291/files/okx-bonus2027-row65.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1803,7 +2523,7 @@
    "published": "2026-12-21",
    "retrieved": "2026-12-23",
    "url": "https://doi.org/10.5281/zenodo.25513021",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25513022/files/03_Complexity_Alchemy.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -2579,14 +3299,14 @@
    "source": "google_news"
   },
   {
-   "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
-   "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
+   "id": "2114645d1c7c84ca7a8b5091708fceae40731d46",
+   "title": "BookMyShow taps agentic commerce with Meta’s Muse integration in India",
    "authors": [],
-   "venue": "WWD",
+   "venue": "MediaBrief",
    "tier": "news",
    "published": "2026-12-19",
-   "retrieved": "2026-11-19",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPTF9jVHNtUDJ4czhxZFlONldpU3RaMms3c2xaUm5hSU1xR2k5ZlhpMFQwRlhBOWZUWlpySnVaMU1ld0pqSlhhMUZwOHRUQW0xTTdZN0pjdHlKS09ZQlBCbnpjLVd3dHA2cF9ZR0J6c3pYLUJHeHpJbXp3?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -2912,6 +3632,26 @@
    "source": "google_news"
   },
   {
+   "id": "ff5411863faf959dd8c53e619d62ba8b2da2c050",
+   "title": "Wio to stay at the forefront of Agentic Commerce, becoming the first fully agentic commerce-ready bank in the UAE",
+   "authors": [],
+   "venue": "Zawya",
+   "tier": "news",
+   "published": "2026-12-18",
+   "retrieved": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRXhLTnRzNzh4OG5qYWhpR0t4WnRjNGdhLVVZOVBTSUJMZ29WaUFOZ3RXUWI5M3FldXhDYzZjSFV1SEZIaDNHVXNMWWgzQVJBbHhZU05rQkJmSWs4SllwRXZER005X3I1WFN3OXlkS0tVN2NKX0x1RTlhSVNxbXVNcnE5RTV1U3VwdGlVbTR2QzZCTktqS3J4WF9VR0ZWSDdfRGl6aktEeUVYWDJIN0ZTeDNoUmVsUlhBNjdtRURWRGFVMkk4ZjdHQ3M1VmVqSmtRV0Y1Y2xROWJUWU5jYkRxcjhCTnFUaDM1MW9TbHpKbHRxaU83UkYxUTZDZ05XZy0wQXhweA?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "55bc8dd685f655072d0ef5b50b66da9317e902e5",
    "title": "Wio Bank taps Mastercard for agentic commerce",
    "authors": [],
@@ -3074,14 +3814,14 @@
    "source": "google_news"
   },
   {
-   "id": "5955aea02fe1ef2fb73c118efade0ebb8e3b170a",
+   "id": "6b139cebee64dfffdd33ea4e8b629f671457b67b",
    "title": "Agentic commerce meets made-to-order: how Printful lets sellers create products inside Shopify's AI assistant",
    "authors": [],
    "venue": "Retail Technology Innovation Hub",
    "tier": "news",
    "published": "2026-12-18",
    "retrieved": "2026-12-18",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWFR4LU5uczhwc1BQOE1OVHQ3RFhKcmxwY0VqNUZlcEZFYWs1cS1lbXE1Xzk1LUVjVU42SUY2M2RiZnJRck9yeVRQbDdmcWRtWjZwYnZ6QUJzeVZnb3I1Q0lxMG5PTEJDak8taWdiZmNiaVJjTWdzbTBFOHdUcC1uSjNyNmN1QnQxXzR4a1VZaG5wbURNckJmTGgtdEctZWI3MFNEaXpDWkRXbk0tcWpxNTRGOTZYUEFvR1JjckdDWjU5NFg3cGczZUNWODYxOFlFZnJ1eEJIbDR3ZUFkYWVWelhuYjh3bC1GZW8ySl82QTJ6U1BtOWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYVRmUTdhSDREaTdhSlBVNFowYjhmN3BpYXF3RndIekhNMFlhR0VBT2pMZmc3cmdBZlE0aEs1dExmVWJsYmU4N2JjcDRFdDVrbm9yN01BMEdsRW9BQ05hWTRtSEFYdnR4YUk0R1hzWDFhRFpQbHFpR3FpU2JWcE9ESnV5bVRvVXlmWjdzaVpBeFBzdzFydWstdzdoVzRkZUlZUTFTbDJaWnk0Q0VWVjdKQTYtV3Q4RGlUQWRlS1pYcmhfYWV0N2hNS1lzb2VuOXBOU1ZuVXh4TFpSY25sb3NxZlltbXFncUJuUGhGX3oxRlI?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
