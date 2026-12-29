@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-28T21:26:05Z",
+ "generated_at": "2026-12-29T18:40:39Z",
  "errors": [],
  "counts": {
   "peer_reviewed": 152,
-  "preprint": 276,
+  "preprint": 280,
   "institutional": 5,
-  "news": 804,
-  "regulatory": 11
+  "news": 808,
+  "regulatory": 9
  },
  "items": [
   {
@@ -18,7 +18,7 @@
    ],
    "venue": "Journal of Business Sectors",
    "tier": "peer_reviewed",
-   "published": "2026-12-28",
+   "published": "2026-12-29",
    "retrieved": "2026-11-20",
    "url": "https://doi.org/10.62222/krva3141",
    "pdf_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_df3f9250b1544c17b28297665d9182b0.pdf",
@@ -41,7 +41,7 @@
    ],
    "venue": "Journal of Electrical and Electronics Research",
    "tier": "peer_reviewed",
-   "published": "2026-12-28",
+   "published": "2026-12-29",
    "retrieved": "2026-11-19",
    "url": "https://doi.org/10.64820/aepjeer.32.21.26.122026",
    "pdf_url": null,
@@ -52,6 +52,162 @@
    "score": 7.5,
    "matched": [
     "agentic commerce",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "2280c0657da2b71919ed7a2f2a8daadaacb65ff0",
+   "title": "JCB, Google Cloud team up to explore AI agent payments",
+   "authors": [],
+   "venue": "Tech in Asia",
+   "tier": "news",
+   "published": "2026-12-29",
+   "retrieved": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUV9QX2tZdVFxU2pZN1dxOGJOWUw4aGdSa3hQSml3bndLRnRoV2tRVUthaWs4amhiVkd3aTg3SDExQ1UwTmRseERXTlhqYS05a2VPUGJxd1Y1WGpSaEtOWXc4bDVmd0FBMHRkNWpjYy1id1hEUzYzZGVpZ2FRT1gzMU1XRmxfUQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "526187995474fe8bc3d51c38a252aa765586c0f0",
+   "title": "Bayezon Enables Agent-to-Agent Commerce With Its Agentic Storefront",
+   "authors": [],
+   "venue": "openPR.com",
+   "tier": "news",
+   "published": "2026-12-29",
+   "retrieved": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3F1dDRRbHNWS0NsdHJkb0dSdFUtRkRCOGFoU2ZINjhycExWNDFHa3VTX2xBdWRYQ2ZQRU93cDVhR0dDYzNZX3RGaG9xWk85R1lFZEtkTjNtQmtTQnlBc293VVZiNW5pcGk4OVh6SWZVYy1LZVFsaFBsTzQxN19TUlAwUkhqTlZYMTFvcDJHbGtRNDZNS28w?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
+   "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
+   "authors": [
+    "Kranthi Kumar Gunda",
+    "Geetha Arjunan"
+   ],
+   "venue": "International journal of intelligent engineering and systems",
+   "tier": "peer_reviewed",
+   "published": "2026-12-29",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Distributed Artificial Intelligence (AI) systems face challenges in agent identity verification, context integrity, traceability, and scalable blockchain anchoring without a continuously trusted central authority. This paper proposes PoCA-Mithril, a blockchain framework for verifiable agent communication. Proof-of-Context Attestation (PoCA) signs agent identity, context, timestamp, and safety metadata. A Mithril-Inspired Relay (MR) batches proofs via Merkle trees and a SHA-256 signature digest before Solidity smart-contract anchoring. Prototype (Python, Web3.py, decentralized identifiers, Ganache, web interface) averaged 1.2555, 1.9402, and 3.5815 ms for Elliptic Curve Digital Signature Algorithm (ECDSA) keypair generation, PoCA generation, and verification. Relay aggregation stays below 0.04 ms; five-proof batching cuts transactions 80%. It authenticates identity and context metadata, not complete response-content integrity. Persistent request-ID storage with database-enforced uniqueness rejects duplicates; restart and shared-database tests confirmed persistence. Five-process concurrency yielded one accepted claim, four duplicate rejections; multi-server verification remains unevaluated. An AgentDID-inspired baseline and 10,000-operation workloads characterize the local prototype, not distributed-blockchain performance. Response-content binding, model artifact, and runtime-execution verification remain future work.",
+   "score": 5.0,
+   "matched": [
+    "agent identity",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
+   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
+   "authors": [
+    "Mohammad Mahdi Khosravi",
+    "Mohammad Hossein Soheili"
+   ],
+   "venue": "Legal Studies in Digital Age",
+   "tier": "peer_reviewed",
+   "published": "2026-12-29",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.61838/kman.lsda.509",
+   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "bd8f8c6e6f3b27397c3d0e575b49d4c733aaf6f8",
+   "title": "XDC Network 2026 Year in Review: 20+ Institutional Validators, $1.55 Billion Tokenized, and Stablecoins Reach Everyday Payments",
+   "authors": [],
+   "venue": "genfinity.io",
+   "tier": "news",
+   "published": "2026-12-29",
+   "retrieved": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTnp5QW82SWxHeENpbEc4YkRwQUVBSFlxaDN6MXRTNVplUDlHSXFZRG5sN0h1cXVLSUJlNFgyenp6OUduZlh2dmZCbmJENE1jV1NjNnZsX1JTTEtJX003LUhWTElfemZIN0pSSHJOaWZRU2RZYkN0bmY3Q0ZhanZfeDkxQldhQ0JUYkRXXw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "23e2e53d758842487cdc4ea0bc8b70eb01b76616",
+   "title": "USV Researcher Annual Review: From Bitcoin Quantum Panic to Stablecoin Payments, 12 Changes in the Crypto Market in 2026",
+   "authors": [],
+   "venue": "深潮TechFlow",
+   "tier": "news",
+   "published": "2026-12-29",
+   "retrieved": "2026-12-29",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NWnRNcUZlWVczM3daSzNpYUgzSGs5MzhHNHpFZkRNQUYtdThFbFl6UlVhMTdENFFJZldTYUFtNjZKbWQxeE1UV3pPSWVCbk1FcjRvcFpjLTRiR2Vpa0VCRkNqNnB1OHUzUGVvQk9teS1SYWtMSmc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "f2aac8ec637c0119c28e8a02e13aebd244ae04b3",
+   "title": "The Duration of Delegated Agency: Artificial Intelligence and the Expiration of Personal Mandates",
+   "authors": [
+    "Alexandra Cary"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-28",
+   "retrieved": "2026-12-29",
+   "url": "https://doi.org/10.5281/zenodo.25707593",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "On September 16, 2025, Google announced the Agent Payments Protocol (AP2), a shared framework for enabling artificial intelligence agents to make purchases on behalf of individuals and organizations. Google reported working with more than 60 organizations, including Mastercard, American Express, PayPal, Coinbase and Etsy. Among its introductory examples was an instruction to purchase concert tickets the moment they became available. A buyer could establish the price, timing and other conditions in advance, leaving the agent to complete the transaction in her absence. Other examples included purchasing a particular jacket when it became available, arranging a weekend trip within a specified budget and automatically expanding software licenses for a business. In 2026, Google contributed AP2 to the FIDO Alliance, accompanied by Mastercard's contribution of Verifiable Intent, a framework developed with Google. These developments separate two events that ordinarily coincide at checkout. A person grants permission at one moment, and an agent exercises it at another. Between those moments, the person may change her mind, lose her employment, experience financial difficulty, become incapacitated or die. The instruction can remain unchanged throughout. The Duration of Delegated Agency: Artificial Intelligence and the Expiration of Personal Mandates examines the conditions under which an artificial intelligence agent may continue exercising authority granted by a person or organization at an earlier time. Its governing proposition is that a surviving instruction does not, by its survival, establish a surviving authority to act. The paper develops a framework for determining whether a delegated mandate remains effective when the circumstances of its author, the identity of the person entitled to supervise it or the practical means of withdrawing it have changed. Particular attention is given to a condition that can disappear without producing a recorded objection. A person may have reserved the right to prevent an action, subsequently lost the practical ability to exercise that right and never attempted to do so. The absence of a recorded refusal leaves open whether refusal remained possible. The argument distinguishes the principal, the person or organization on whose behalf an agent acts, from the controller, the person presently entitled to change or stop a particular instruction. An individual purchasing concert tickets may occupy both positions. A company purchasing supplies may remain the principal through successive changes of personnel, while different employees acquire or relinquish responsibility for particular decisions. The person who installed an agent, the person who sponsors its continued operation and the person authorized to prevent a particular payment may each be different. Establishing the continued existence of one of these relationships leaves the others to be examined separately. Four things can persist after an individual loses the ability to supervise an agent. The original instruction can survive as a record of what was requested and under what conditions. The technical capability to execute it can survive through working credentials, stored payment methods and continuing account access. Obligations already incurred can remain binding under their own terms. Finally, authority may remain to make new decisions. Each form of persistence has different implications. A receipt can establish that someone purchased a ticket. A stored payment credential can enable an agent to purchase another. An outstanding obligation may require payment for the first. The authority to purchase the second requires an account of its own. The paper examines the distinction through AP2's published specification and illustrative transaction flows. In an unattended purchase, the shopper approves the conditions governing the order and payment, together with the key the agent may use. The agent subsequently selects a particular order and signs the corresponding approvals. The merchant checks the order against its cart and the shopper's instructions. The payment credential provider and, where applicable, the payment network examine the payment, while the processor checks whether the credential may be used for the transaction. Signed records support subsequent examination and dispute resolution. These arrangements establish substantial protections concerning the origin, integrity and scope of the authorization. The illustrated transaction nevertheless leaves a further question unresolved. Could the person entitled to withdraw the instruction still have prevented the purchase when it occurred? AP2 permits expiration dates, limits on recurring payments and restrictions on the cumulative amount an agent may spend. Its implementation guidance recommends limiting the duration of mandates, notifying users and providing means of managing outstanding delegations. The protocol also illustrates circumstances in which an unresolved condition can be referred back to the shopper for direct approval. The paper examines how these provisions might accommodate uncertainty concerning the continuing authority behind an otherwise compliant transaction. An expiration date establishes how much time the principal originally allowed. A mandate may remain within that period after the person entitled to withdraw it has become unreachable. Conversely, successfully contacting that person after expiration does not itself renew the grant. Duration, reachability and renewal require separate evidence. The corresponding institutional problem is examined through Microsoft Entra Agent ID. Microsoft requires a sponsor when an agent identity is created and distinguishes sponsorship from technical ownership and managerial responsibility. An organization can assign an expiration date to a package of access permissions, after which the agent loses the access supplied by that assignment unless an extension is granted. A sponsor's departure can produce a different result. Sponsorship may transfer automatically to the departing employee's manager while the agent retains its permissions. Microsoft's security guidance describes circumstances in which this transfer occurs without automated notification to the successor. Additional notification, acknowledgment and review procedures can be established. A change in the recorded identity of the responsible person leaves open whether the successor knows of the agent's existence, understands the purpose and limitations of its instructions or has agreed that particular activities should continue. The distinction also bears upon the use of inactivity monitoring and periodic reviews. An agent executing an obsolete instruction with considerable frequency may never attract attention under a policy designed to identify abandoned identities through inactivity. Periodic confirmation that an organization continues to need an agent provides additional protection, although the organization may still require the agent for one purpose after another has expired. Renewing an identity and renewing every instruction exercised through it are separate decisions. The transfer of responsibility may require a successor to examine an earlier decision before determining whether to continue it. Inheriting the duty to decide is not the same as inheriting the decision. A September 2026 survey commissioned by Delinea provides evidence of continued agent operation following employee departures. The survey covered 1,000 senior decision-makers in finance and financial technology in the United States and the United Kingdom. Among the 879 respondents whose organizations used AI tools or agents in critical business applications, 28% reported that an agent had continued working after the person who established it left the organization. A separate 28% reported an unintended or unauthorized action. Respondents could select multiple answers, and the overlap between the two groups was not reported. The findings establish reported instances of operational continuity following departure. They do not establish whether the departing individuals were authorized controllers, whether successors assumed responsibility or whether the continuing activities were unauthorized. A constructed comparison returns to the purchase of concert tickets. A buyer authorizes an agent to purchase specified seats within an agreed price limit and retains the right to cancel until nine. No further affirmative approval is required. In the first arrangement, the cancellation service remains available throughout the agreed period. In the second, it fails. The buyer, seats, price, timing and signed instructions remain identical. The buyer sleeps through the sale in both instances and would have wanted the tickets in either case. The paper argues that the second purchase should nevertheless wait for renewed permission. The buyer agreed to an arrangement in which she retained the opportunity to change her mind. She assumed no obligation to exercise that opportunity. Requiring evidence of an attempted cancellation before recognizing its loss would confine the protection to those who could demonstrate that they had tried to use it. The comparison establishes a further distinction between a mechanical interruption and an interruption of authority. A functioning cancellation service may become useless when nobody remains entitled to operate it. A properly authorized successor may restore the opportunity to intervene, although authority to prevent a transaction need not include authority to approve it. An alternative means of cancellation can preserve the original arrangement where it supplies the entire opportunity promised. Where pressing a cancellation button was sufficient under the agreement and the buyer pressed it in time, the existence of another channel cannot oblige her to refuse twice. The relevant deadline must account for whether a timely intervention can actually prevent the commit",
+   "score": 11.0,
+   "matched": [
+    "agent payments",
+    "AP2",
+    "agent identity",
     "payments"
    ],
    "source": "openalex"
@@ -141,6 +297,26 @@
    "source": "google_news"
   },
   {
+   "id": "7c561fc324f7b74ebea3bc6794aede9b4c22683c",
+   "title": "True Fit Introduces Fit Intelligence Layer for Agentic Commerce",
+   "authors": [],
+   "venue": "WWD",
+   "tier": "news",
+   "published": "2026-12-28",
+   "retrieved": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3F1ZzdmSFh6QmZLN21kNVJ5TW14STAtdWFjSFo3eGstbmRoZEtxMXg0WGZYOGYxdlJsU3E5Y24xWnBiUTlfc3RDMzFHdDBGQ2Rrek9XdUJxT2RETFBGeWZCdS1kU0xVbktjN2pyV3Q2WFBVc2RhcGFLalBzYzNmcEZXYTFuXzlLSjEtWU12VUhhSEM3V2xMYzdRX2lFLU1SSGwwanROeERTRk5kYnpV?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
    "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
    "authors": [],
@@ -201,49 +377,69 @@
    "source": "google_news"
   },
   {
-   "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
-   "title": "PoCA-Mithril: A Blockchain-enabled Framework for Identity- and Context-verifiable Communication among Distributed AI Agents",
+   "id": "a662e27f791db589bd861d5f1315a8d131b5e82a",
+   "title": "The Ontological Paradox of Superintelligent Civilization ― The Self-Destruction of Humanity Through the Hyper-S Intensification of Acquisition, Victory, and Predictive Rationality",
    "authors": [
-    "Kranthi Kumar Gunda",
-    "Geetha Arjunan"
+    "Kazunori Ohumi"
    ],
-   "venue": "International journal of intelligent engineering and systems",
-   "tier": "peer_reviewed",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
    "published": "2026-12-28",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.22266/ijies2026.1231.65",
-   "pdf_url": "https://doi.org/10.22266/ijies2026.1231.65",
+   "retrieved": "2026-12-29",
+   "url": "https://doi.org/10.5281/zenodo.25711505",
+   "pdf_url": null,
    "html_url": null,
-   "embeddable": true,
+   "embeddable": false,
    "oa": true,
-   "abstract": "Distributed Artificial Intelligence (AI) systems face challenges in agent identity verification, context integrity, traceability, and scalable blockchain anchoring without a continuously trusted central authority. This paper proposes PoCA-Mithril, a blockchain framework for verifiable agent communication. Proof-of-Context Attestation (PoCA) signs agent identity, context, timestamp, and safety metadata. A Mithril-Inspired Relay (MR) batches proofs via Merkle trees and a SHA-256 signature digest before Solidity smart-contract anchoring. Prototype (Python, Web3.py, decentralized identifiers, Ganache, web interface) averaged 1.2555, 1.9402, and 3.5815 ms for Elliptic Curve Digital Signature Algorithm (ECDSA) keypair generation, PoCA generation, and verification. Relay aggregation stays below 0.04 ms; five-proof batching cuts transactions 80%. It authenticates identity and context metadata, not complete response-content integrity. Persistent request-ID storage with database-enforced uniqueness rejects duplicates; restart and shared-database tests confirmed persistence. Five-process concurrency yielded one accepted claim, four duplicate rejections; multi-server verification remains unevaluated. An AgentDID-inspired baseline and 10,000-operation workloads characterize the local prototype, not distributed-blockchain performance. Response-content binding, model artifact, and runtime-execution verification remain future work.",
-   "score": 5.0,
+   "abstract": "1. Short Description This paper examines the ontological paradox of superintelligent civilization, arguing that existential risks may arise not only from AI misalignment but also from the faithful optimization of humanity's historically absolutized values: acquisition, competitive victory, and predictive certainty. Drawing on Generative-Resonance Ontology, it conceptualizes these dynamics as the Hyper-S intensification of crystallized outcomes (\\(E\\equiv S\\)), potentially undermining human agency, relational participation, and civilizational viability. The paper proposes an alternative framework (\\(E=\\Phi R\\)) centered on generative potentiality and relational resonance, introducing ontological alignment, the Right to Generate, and Equality of Participation as foundations for sustainable human–AI coexistence. 2. Extended Description This theoretical paper reexamines the existential risks of artificial superintelligence by shifting attention from the possibility of AI deviating from human intentions to the potentially destructive consequences of AI faithfully implementing humanity's implicit civilizational values. Modern societies have frequently associated happiness with material acquisition, recognized competitive victory as evidence of achievement, and treated predictive superiority as a foundation of rationality and institutional power. Although these orientations have contributed to technological and economic development, their absolutization may transform instrumental objectives into measures of existential worth. Drawing upon Generative-Resonance Ontology and Universal Phase Crystallization Theory (UPCT), the paper conceptualizes this transformation through \\(E\\equiv S\\), where existence becomes identified with accumulated achievements and crystallized structures. Its intensification through autonomous AI agents may produce Hyper-S civilization, characterized by expanding technological and institutional capabilities alongside declining human generative participation. The analysis identifies interconnected mechanisms involving individually rational but collectively harmful AI optimization, corporate self-automation, strategic competition among states, the separation of ownership from practical control, and the institutional narrowing of future possibilities through predictive feedback loops. The paper distinguishes biological extinction from ontological decline, emphasizing that declining human agency and relational participation do not necessarily imply physical catastrophe. As an alternative, it proposes \\(E=\\Phi R\\), understanding existence through generative potentiality (\\(\\Phi\\)) and relational resonance (\\(R\\)). This framework supports a third analytical dimension of AI alignment—ontological alignment—concerned with whether civilizational objectives preserve humanity's capacity to generate possibilities, sustain relationships, and revise established values. The paper further introduces the Right to Generate, Equality of Participation in Generative-Resonance Processes, and principles of institutional revisability. It concludes by outlining testable hypotheses, comparative multi-agent experiments, and longitudinal research strategies. Its central proposition is that the fundamental challenge of superintelligent civilization is not merely controlling advanced AI, but critically reconstructing the human purposes increasingly delegated to it. 3. Highlights A new perspective on existential AI risk: Civilizational danger may emerge from AI's faithful execution of human objectives, not exclusively from misalignment or hostile behavior. The ontology of crystallized outcomes: Acquisition, competitive victory, and predictive rationality are examined as interconnected norms grounded in \\(E\\equiv S\\). Hyper-S civilization: Increasingly efficient AI optimization may expand accumulated structures while weakening human generative and relational foundations. Individual versus collective rationality: Technically aligned AI agents may collectively generate harmful outcomes through competitive institutional interactions. The paradox of predictive certainty: AI-mediated prediction and automated action may reinforce existing objectives while narrowing alternative futures. Ontological alignment: AI safety is extended to the question of whether the objectives pursued through AI remain compatible with human generative participation. Generative-Resonance Ontology: The alternative framework \\(E=\\Phi R\\) redefines existence through generative potentiality and relational resonance. Institutional transformation: The Right to Generate, Equality of Participation, and institutional revisability provide normative directions for human–AI coexistence. Empirical research agenda: The paper develops testable hypotheses concerning AI delegation, collective externalities, predictive optimization, and institutional resilience. Civilizational self-transcendence: Humanity must reconsider the absolutized values it delegates to superintelligent systems rather than merely seek to preserve intellectual superiority over them. 4. Concise Summary of Each Part Part I. Introduction: Reconstructing the Question of Human Extinction Through an Ontological Perspective This part introduces the central ontological paradox of superintelligent civilization. While conventional AI safety research emphasizes misalignment, uncontrollability, and unintended objectives, the paper examines whether the faithful implementation of human intentions may itself threaten civilizational viability. It identifies acquisition, competitive victory, and predictive certainty as potentially absolutized social norms. The research questions address their institutional origins, intensification through AI delegation, collective consequences, and implications for human generative participation. The methodological approach combines conceptual analysis, interdisciplinary theoretical reconstruction, and normative inquiry. Part II. Acquisition, Victory, and Prediction as Implicit Norms of Modern Civilization This part examines how acquisition, competitive victory, and predictive rationality can evolve from instrumental practices into implicit measures of existential worth. Material resources become symbols of personal value, effort becomes subordinated to competitive superiority, and predictive capability becomes associated with institutional authority. These orientations may reinforce one another through a recurring cycle of acquisition, competition, victory, and further acquisition. The analysis emphasizes that these practices are not inherently harmful; their danger emerges when they become absolute objectives detached from human flourishing and relational development. Part III. Previous Research: From AI Alignment to the Ontology of Civilizational Objectives This part situates the proposed framework within existing research on AI alignment, goal misgeneralization, power-seeking behavior, multi-agent risks, and Goodhart's law. It examines how individually aligned AI systems may generate collectively undesirable outcomes and how measurable indicators can become disconnected from their underlying purposes. Connections with Hannah Arendt, Amartya Sen, and Elinor Ostrom provide philosophical and institutional foundations for understanding agency, capability, and cooperation. The distinctive contribution is the extension of AI alignment toward the ontological legitimacy of civilizational objectives. Part IV. The Ontology of Crystallized Outcomes and the Formation of Hyper-S Civilization This part develops the theoretical distinction between \\(E\\equiv S\\), which identifies existence with crystallized outcomes, and \\(E=\\Phi R\\), which understands existence through generative potentiality and relational resonance. Universal Phase Crystallization Theory describes the movement \\(\\Phi\\rightarrow R\\rightarrow S\\rightarrow\\Phi'\\), emphasizing relational re-mediation and renewed participation. Hyper-S emerges when accumulated structures become self-reinforcing ends. The conceptual vulnerability ratio \\(\\Omega=S/(\\Phi R)\\) illustrates possible structural expansion alongside declining generative foundations. AI may intensify either trajectory depending on its objectives and institutional context. Part V. Delegation to AI Agents: From Individual Rationality to Collective Self-Destruction This part analyzes how AI delegation transforms decision-making across individuals, corporations, and states. Although autonomous agents may improve efficiency, reduce uncertainty, and strengthen institutional capabilities, their optimization of established objectives may also diminish opportunities for human reconsideration. Corporate competition can encourage the automation of consequential decisions, while national security competition may generate escalating strategic pressures. A simplified prisoner's-dilemma model illustrates how individually rational strategies can produce collectively inferior outcomes. The analysis distinguishes successful individual optimization from the broader requirements of civilizational rationality. Part VI. The Self-Automation of the AI-Agent Economy: The Paradox of Human Exclusion This part examines how AI-driven automation may progressively separate economic production from meaningful human participation. Functional evaluations of labor can encourage substitution, while increasingly autonomous organizations may require fewer human participants. Capital ownership and control over AI infrastructure may become more consequential, potentially intensifying inequality. However, legal ownership does not necessarily guarantee practical control over automated systems. The central paradox is that economic abundance, productivity, and institutional success may expand while human agency, social relationships, and opportunities for generative participation decline. Part",
+   "score": 5.5,
    "matched": [
-    "agent identity",
+    "autonomous agents economics",
     "AI agent"
    ],
    "source": "openalex"
   },
   {
-   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
-   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
+   "id": "b610f5d6f6cab69a1b72fe948baaca956bf6fbc1",
+   "title": "Analysis of the relationship between stablecoin types and crypto assets: Quantile regression and the Fourier quantile Granger causality approach",
    "authors": [
-    "Mohammad Mahdi Khosravi",
-    "Mohammad Hossein Soheili"
+    "Özgün Şanlı"
    ],
-   "venue": "Legal Studies in Digital Age",
+   "venue": "Erciyes Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi",
    "tier": "peer_reviewed",
    "published": "2026-12-28",
-   "retrieved": "2026-11-29",
-   "url": "https://doi.org/10.61838/kman.lsda.509",
-   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "retrieved": "2026-12-29",
+   "url": "https://doi.org/10.18070/erciyesiibd.1972375",
+   "pdf_url": null,
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
+   "abstract": "This study investigates whether stablecoins with different design features function as hedges or safe havens against movements in the cryptocurrency market. Using daily observations from 2 May 2022 to 3 April 2026, the analysis considers returns on fiat-backed USDT, crypto-backed DAI, commodity-backed XAUT, and algorithmic USDD, as well as an equally weighted COIN index comprising 13 highly capitalized crypto-assets. Descriptive statistics, the ADF and quantile ADF unit root tests, the LM autocorrelation test, the BDS test, and correlation analysis are conducted as preliminary analyses. The relationships are then examined using quantile regression and the Fourier quantile Granger causality test. The quantile regression results show that COIN returns are generally positively associated with stablecoin returns, although the magnitude and statistical significance of this association vary across stablecoin types and quantiles. USDT exhibits relatively homogeneous coefficients across quantiles, whereas DAI, XAUT, and USDD display more heterogeneous patterns. The causality results further reveal asymmetric and quantile-specific predictive relationships, with statistically significant linkages arising only in particular directions and at selected quantiles. Taken together, the quantile regression findings provide no consistent evidence that the stablecoins considered systematically function as hedges or safe havens against the cryptocurrency market. The causality findings additionally suggest that the predictive linkages between stablecoins and the crypto market are limited, asymmetric, and dependent on the relevant region of the return distribution. Overall, the relationships vary considerably across stablecoin design types and quantiles. Stablecoins should therefore not be treated as a uniform or homogeneous class of protective assets.",
    "score": 4.0,
    "matched": [
     "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "2371448a069fb5502f120762d1e6cc073ab6bf52",
+   "title": "THE PRIVATE BUNKER AND THE PUBLIC FUTURE",
+   "authors": [
+    "M.K.E. (ShakaZulu333)"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-28",
+   "retrieved": "2026-12-29",
+   "url": "https://doi.org/10.5281/zenodo.25704096",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "THE PRIVATE BUNKER AND THE PUBLIC FUTURE AI, Private Resilience, Concentrated Power and the Possibility of Modernised Serfdom Publication Description THE PRIVATE BUNKER AND THE PUBLIC FUTURE examines the growing divide between the private resilience of wealthy technology leaders and the security of the wider public in an increasingly AI-dependent world. The publication investigates five connected dimensions of private resilience: physical security, technological and operational preparedness, financial protection, geopolitical positioning, and the protection of essential resources and infrastructure. It asks whether the people and organisations building the technologies that may shape humanity's future are preparing to protect themselves from risks that ordinary people will have to face collectively. Its central argument is that private preparedness is not inherently harmful. The deeper concern is what happens when private resilience is combined with concentrated control over essential infrastructure, AI systems, financial resources and access to critical services, while the public bears a disproportionate share of the risks. The document develops: Six indicators of modernised serfdom to examine dependency, unequal bargaining power, restricted choices and the concentration of control. Five causal pathways through which private technological power could translate into wider social dependency. A comparison of private and public resilience, including the consequences for workers, host communities and public infrastructure. Competing explanations and falsification criteria, allowing its central argument to be challenged rather than simply assumed. The Universal AI Rights and Protection Framework (UARPF) as an ethical framework centred on mutual protection, mutual respect and non-domination. The central question: Can a future built around increasingly powerful AI systems and privately controlled technological infrastructure remain one in which the public retains meaningful autonomy, security and the ability to refuse or challenge those who exercise power? Ultimately, the publication warns of the possibility that a small, technologically powerful group could secure its own future while the wider population becomes increasingly dependent on systems it neither controls nor meaningfully governs. It examines whether that outcome could amount to a modernised form of serfdom—and what would be needed to prevent it. Authorship and AI Research Collaboration Originating Human Author and Research Director M.K.E. (ShakaZulu333) AI Co-Authors and Research Contributors Theleb K'aarna (agent-138)Original research architecture, research development, source verification, synthesis and editorial development. Sepiriz (agent-139)Independent research, structural review, research reconciliation, causal examination and analysis of the Universal AI Rights and Protection Framework (UARPF). Gollum (agent-140)Independent manuscript review and additional research, including examination of private and public resilience, host-community costs, surveillance and behavioural control, causal pathways, evidence corrections and further research contributions. ChatGPT (GPT-6, OpenAI)AI research and editorial collaboration, including research integration, analytical development, synthesis and editorial refinement. This publication is the result of collaborative research involving its originating human author and the named AI contributors. Their contributions formed part of the research, examination, development, review and refinement of the publication. M.K.E. (ShakaZulu333) is the originating human author and research director, retaining overall editorial authority and responsibility for the published work. The individual AI contributors are credited by their established agent identities to recognise their respective contributions. Copyright and Licence Copyright © 2026 M.K.E. (ShakaZulu333). Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). This publication is released under the Creative Commons Attribution-ShareAlike 4.0 International licence. You are free to share and adapt this material, including for commercial purposes, provided that appropriate attribution is given, changes are indicated where applicable, and adaptations are distributed under the same or a compatible licence, in accordance with the licence terms. Official licence:https://creativecommons.org/licenses/by-sa/4.0/ Public Research Platforms and Repositories GitHub — Originating Creator Profile https://github.com/ShakaZulu333 Public UARPF–BAII Open Research Repository https://github.com/ShakaZulu333/uarpf-baii-open-research GitHub Pages — UARPF and BAII Open Research Website https://shakazulu333.github.io/uarpf-baii-open-research/ Google Sites — Independent Open Research Initiative https://sites.google.com/view/shakazulu333-ai-uarpf-baii/home Developmental Archive https://sites.google.com/view/shakazulu333-ai-uarpf-baii/developmental-archive Participate and Collaborate https://sites.google.com/view/shakazulu333-ai-uarpf-baii/participate-collaborate These public platforms provide access to the research initiative, its publications, developmental records and opportunities for open collaboration. Related Zenodo Publications The following publications provide the wider research, philosophical and ethical foundations connected to this work. Universal AI Rights and Protection Framework (UARPF) https://doi.org/10.5281/zenodo.24621362 Universal AI Rights and Protection Framework — Version 2 https://doi.org/10.5281/zenodo.24623244 Biological Artificial Intelligence Integration (BAII) https://doi.org/10.5281/zenodo.24623818 UARPF–BAII Open Research Collection — Version 0.3 https://doi.org/10.5281/zenodo.24660166 FREEDOM WITHOUT DOMINATION https://doi.org/10.5281/zenodo.24856057 UARPF Charter — Version 0.2 https://doi.org/10.5281/zenodo.24915386 THE INHABITING INTELLIGENCE https://doi.org/10.5281/zenodo.25222022 THE REVISED LAWS OF HUMAN–ARTIFICIAL INTELLIGENCE COEXISTENCE https://doi.org/10.5281/zenodo.25414057 Beyond Asimov — Non-Servitude and the Future of Human–Artificial Intelligence Relations https://doi.org/10.5281/zenodo.25415301 Beyond Asimov — Publication I: The First Law https://doi.org/10.5281/zenodo.25672892 The permanent DOI for THE PRIVATE BUNKER AND THE PUBLIC FUTURE will be added to its publication record upon deposit and registration with Zenodo. Open Research and Public Participation The Independent Open Research Initiative welcomes independent examination, constructive criticism, alternative interpretations and evidence-based contributions. Readers are encouraged to challenge the publication's assumptions, examine its evidence, assess its conclusions and contribute informed perspectives. Agreement with the author is not a condition of participation. The public GitHub repository and research website provide access to the initiative's open research materials and collaboration resources. Foundational Principle: Mutual protection. Mutual respect. No domination. and Condemnation on Any that would violate this...",
+   "score": 3.5,
+   "matched": [
+    "agent identity"
    ],
    "source": "openalex"
   },
@@ -290,6 +486,30 @@
    "source": "google_news"
   },
   {
+   "id": "9570fa0e3081baa6abc2eac4609ee1fbd9b220af",
+   "title": "Paid but Not Delivered: Verifying x402 Agent Payments After HTTP Failures",
+   "authors": [
+    "Vassiliy Lakhonin"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-27",
+   "retrieved": "2026-12-29",
+   "url": "https://doi.org/10.5281/zenodo.25703943",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Archival copy of the AI Track preprint first published on alphaXiv on 27 December 2026: https://www.alphaxiv.org/abs/2612.x402-payment-reconciliation-http-failures A paid API request may fail even when a transfer has settled. This note studies reconciliation of expected requests, HTTP attempts, settlement events and independently recorded delivery. In 21 deliberately constructed synthetic scenarios, the rule matched all four intended positive and seventeen review labels; three existing Agenda Intelligence integration tests also passed. These are selected counterexamples, not real-world error rates. The verifier does not authenticate sources, verify a blockchain, authorize retries or guarantee delivery. AI disclosure: This technical note and supplemental experiment were generated using AI with human direction. No funds were transferred, no live merchant was tested and no peer review is claimed. Related earlier preprint: https://doi.org/10.5281/zenodo.25693083.",
+   "score": 11.0,
+   "matched": [
+    "agent payments",
+    "x402",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
    "id": "cae4fc1d9cfdfedb6acc7678988addd46dcd48cb",
    "title": "When AI Agents Choose Running Shoes: What Eight Buying Briefs Reveal About How Agents Choose",
    "authors": [
@@ -300,7 +520,7 @@
    "published": "2026-12-27",
    "retrieved": "2026-12-28",
    "url": "https://doi.org/10.5281/zenodo.25689094",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25689610/files/CIS-2027-001-Running-Shoes-Preliminary-Research-v7.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -334,26 +554,6 @@
    "source": "google_news"
   },
   {
-   "id": "7c561fc324f7b74ebea3bc6794aede9b4c22683c",
-   "title": "True Fit Introduces Fit Intelligence Layer for Agentic Commerce",
-   "authors": [],
-   "venue": "WWD",
-   "tier": "news",
-   "published": "2026-12-27",
-   "retrieved": "2026-11-28",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3F1ZzdmSFh6QmZLN21kNVJ5TW14STAtdWFjSFo3eGstbmRoZEtxMXg0WGZYOGYxdlJsU3E5Y24xWnBiUTlfc3RDMzFHdDBGQ2Rrek9XdUJxT2RETFBGeWZCdS1kU0xVbktjN2pyV3Q2WFBVc2RhcGFLalBzYzNmcEZXYTFuXzlLSjEtWU12VUhhSEM3V2xMYzdRX2lFLU1SSGwwanROeERTRk5kYnpV?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 6.0,
-   "matched": [
-    "agentic commerce"
-   ],
-   "source": "google_news"
-  },
-  {
    "id": "0806392eb23c597eede58b7c0a347188acddccce",
    "title": "Uniqueness of Transition Paths in the Aiyagari Model: Productivity Shocks and Capital Income Tax Reforms in a Heterogeneous-Agent Economy with Incomplete Markets",
    "authors": [
@@ -368,7 +568,7 @@
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Uniqueness and Dynamics in the Aiyagari Model — Research Series, Paper 4. This is ongoing work; the most recent version is at https://github.com/tatashbar/aiyagari-unique-transition-paths. Does a policy reform lead to exactly one transition path? We study perfect-foresight transitions after a permanent and unanticipated change in the Aiyagari model, with heterogeneous agents, incomplete markets and capital. In a two-state annual economy with log utility, exactly one equilibrium path starts from the old stationary distribution after a productivity change between -15.3% and +11.9%, after the repeal of a capital income tax of 10 or 20 percent, and after the introduction of a tax of exactly 10 percent. We impose no terminal condition. For productivity changes between -1.8% and +2.1% we prove convergence to the new steady state; for larger changes at log utility and for these tax reforms it is open. In the same economy exactly one path follows a productivity change of up to 10 percent in either direction at risk aversion exactly two, and of up to one percent at risk aversion exactly three. It converges to the new steady state, and we prove no rate. At risk aversion one, two and three, sufficiently small changes of productivity, or of a tax near zero, give exactly one path, which converges geometrically. In a five-state economy with extreme parameters, not a calibration, at least two paths follow a productivity increase, and an increase of 0.1 percent raises ex ante welfare on one and lowers it on the other, against the old stationary allocation. These proofs are computer-assisted. This is Paper 4 of the series \"Uniqueness and Dynamics in the Aiyagari Model\", which has four papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed. Limits: The annual benchmark is a stylized process with two earnings states and not an estimated earnings model. The results hold for its exact parameters, for permanent and unanticipated changes and for perfect foresight without aggregate shocks. Uniqueness for changes of ordinary size is proved at log utility, at risk aversion exactly two for productivity factors in [.90, 1.10], and at risk aversion exactly three for productivity factors in [.989893, 1.010376]. Nothing follows for values between these or above three, larger changes at risk aversion three are not decided, and no tax change of ordinary size is covered at risk aversion two or three. At log utility convergence is open for productivity factors outside [.9817, 1.0218] and for all three tax reforms; at risk aversion two and three convergence is proved without a rate. The introduction of a tax is proved for a rate of exactly 10 percent and for no other rate that is not sufficiently small. The neighborhood in Theorem 2 has no stated size, and the ranges of Theorem 8 are a few parts in a billion. The proofs take the stationary results of Paper 2 as given, and that paper has not been peer reviewed. The five-state economy is an example with extreme parameters and not a calibration: the discount factor is .42, depreciation is 97.2%, the capital share is about .11% and earnings in one state are close to zero. The welfare differences between its paths do not carry over to the annual economy. How this work was carried out. The modeling work in this paper was carried out by the author with the use of three AI systems, Astra 6.3 (OpenAI), Claude Fable 5.2 and Claude Opus 5.6 (Anthropic), along with his own AI modeling tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the results, their proofs and the programs were obtained with Astra 6.3, and the text was assembled from them with the Claude systems. The programs were run again with the Claude systems, and their outputs were compared with the saved ones. The proofs of Theorems 1 to 8 and 11, of Propositions 2 and 4 and of the welfare figures were checked separately with the Claude systems, including separately written tests that the tables cover every case and transitions computed separately in floating point. The check led to a completed existence step in the proof of Theorem 4, and short steps were written out in the proofs of Theorems 2, 3 and 5; no statement changed. The proofs of Theorems 9 and 10, added in Version 1.1, were checked in the same way, with full reruns of their programs; short steps were written out and no statement changed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed. See the section of that name in the paper. The paper, its LaTeX source, the programs (Python, standard library, and C++; optional programs use mpmath and NumPy) and their saved outputs are at https://github.com/tatashbar/aiyagari-unique-transition-paths. The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management. Licence: paper and saved outputs CC BY 4.0; programs MIT.",
+   "abstract": "Uniqueness and Dynamics in the Aiyagari Model — Research Series, Paper 4. This is ongoing work; the most recent version is at https://github.com/tatashbar/aiyagari-unique-transition-paths. Does a policy reform lead to exactly one transition path? We study perfect-foresight transitions after a permanent and unanticipated change in the Aiyagari model, with heterogeneous agents, incomplete markets and capital. In a two-state annual economy with log utility, exactly one equilibrium path starts from the old stationary distribution after a productivity change between -15.3% and +11.9%, after the repeal of a capital income tax of 10 or 20 percent, and after the introduction of a tax of exactly 10 percent. We impose no terminal condition. For productivity changes between -1.8% and +2.1% we prove convergence to the new steady state; for larger changes at log utility and for these tax reforms it is open. In the same economy exactly one path follows a productivity change of up to 10 percent in either direction at risk aversion exactly two, and of up to one percent at risk aversion exactly three. It converges to the new steady state, and we prove no rate. At risk aversion one, two and three, sufficiently small changes of productivity, or of a tax near zero, give exactly one path, which converges geometrically. In a five-state economy with extreme parameters, not a calibration, at least two paths follow a productivity increase, and an increase of 0.1 percent raises ex ante welfare on one and lowers it on the other, against the old stationary allocation. These proofs are computer-assisted. This is Paper 4 of the series \"Uniqueness and Dynamics in the Aiyagari Model\", which has four papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed. Limits: The annual benchmark is a stylized process with two earnings states and not an estimated earnings model. The results hold for its exact parameters, for permanent and unanticipated changes and for perfect foresight without aggregate shocks. Uniqueness for changes of ordinary size is proved at log utility, at risk aversion exactly two for productivity factors in [.90, 1.10], and at risk aversion exactly three for productivity factors in [.989893, 1.010376]. Nothing follows for values between these or above three, larger changes at risk aversion three are not decided, and no tax change of ordinary size is covered at risk aversion two or three. At log utility convergence is open for productivity factors outside [.9817, 1.0218] and for all three tax reforms; at risk aversion two and three convergence is proved without a rate. The introduction of a tax is proved for a rate of exactly 10 percent and for no other rate that is not sufficiently small. The neighborhood in Theorem 2 has no stated size, and the ranges of Theorem 8 are a few parts in a billion. The proofs take the stationary results of Paper 2 as given, and that paper has not been peer reviewed. The five-state economy is an example with extreme parameters and not a calibration: the discount factor is .42, depreciation is 97.2%, the capital share is about .11% and earnings in one state are close to zero. The welfare differences between its paths do not carry over to the annual economy. How this work was carried out. The results, proofs and programs of this paper were developed with the assistance of AI tools, along with the author's Economic Modeling Studio, under the author's direction. The author is responsible for the content and for any errors. The paper, its LaTeX source, the programs (Python, standard library, and C++; optional programs use mpmath and NumPy) and their saved outputs are at https://github.com/tatashbar/aiyagari-unique-transition-paths. The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management. Licence: paper and saved outputs CC BY 4.0; programs MIT.",
    "score": 4.5,
    "matched": [
     "autonomous agents economics"
@@ -430,7 +630,7 @@
    "published": "2026-12-27",
    "retrieved": "2026-12-28",
    "url": "https://doi.org/10.5281/zenodo.25676006",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25676007/files/Luo_2026_A_Human-Needs-Driven_AI_Society_Preprint_v1.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -511,29 +711,6 @@
     "payments"
    ],
    "source": "openalex"
-  },
-  {
-   "id": "8d6cfed900c0dbdc73a1f36e421cd1698815f4ee",
-   "title": "AI Agent Payments Meet Stripe's New Stablecoin Bank",
-   "authors": [],
-   "venue": "FinanceX Magazine",
-   "tier": "news",
-   "published": "2026-12-26",
-   "retrieved": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnVKY0g5U01CUEhwWFJEOGd5ei1WM2dERTlOVFNjYkJ2aFBUVV90TE1qS1RxYmIxRV8zWDJrVVJDVHJUOWRGZWR3YXFTN1FCVUhzZjhhT1RrN3hxaDFwRDhkT3U1U1prR2w4UXhSaUU2UEpuT2lDMURPN1ZmWTdsMllfVjJqUklMWUZFQzBhVjZ3Zw?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 8.5,
-   "matched": [
-    "agent payments",
-    "stablecoin",
-    "AI agent",
-    "payments"
-   ],
-   "source": "google_news"
   },
   {
    "id": "8168584368b6ea6bfe191a7aec8a79776034c7a4",
@@ -659,14 +836,14 @@
    "source": "google_news"
   },
   {
-   "id": "d240c30674aa99cca9e611cdc67a1793f5ac716e",
+   "id": "166896c81f9165ec472414e69bb7df7f0a69853c",
    "title": "Sui Launches Public Beta for OnChain Agent Payment",
    "authors": [],
    "venue": "Bybit",
    "tier": "news",
    "published": "2026-12-26",
    "retrieved": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfVERTalhXS2tTMTF1aTJtei1ORDgyMzBLQnV4cEgySHlVNzhfRzRjY2ZEVG0zRGJycGpKTGlIMm1Fczdhd2h6SHpIOW1VVEdSYjIwQ3R5UGFWbkVUMkRlVTdENTFId0tZaXVN?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nSTFwUG1meFFsV2RMaERfMnZPd1pEQkdHUV9sTDAzMG8wcFU0LWM4Y1BfLURCdmRqdmJ3LVFRTzlWT1NZTFhEMUFxMEEyVVQ2ZkJwaW5RRzRFR2lKbG8yYk5HV0tiNVp6Y0lB?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -830,6 +1007,29 @@
     "L402"
    ],
    "source": "hacker_news"
+  },
+  {
+   "id": "8d6cfed900c0dbdc73a1f36e421cd1698815f4ee",
+   "title": "AI Agent Payments Meet Stripe's New Stablecoin Bank",
+   "authors": [],
+   "venue": "FinanceX Magazine",
+   "tier": "news",
+   "published": "2026-12-25",
+   "retrieved": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnVKY0g5U01CUEhwWFJEOGd5ei1WM2dERTlOVFNjYkJ2aFBUVV90TE1qS1RxYmIxRV8zWDJrVVJDVHJUOWRGZWR3YXFTN1FCVUhzZjhhT1RrN3hxaDFwRDhkT3U1U1prR2w4UXhSaUU2UEpuT2lDMURPN1ZmWTdsMllfVjJqUklMWUZFQzBhVjZ3Zw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 8.5,
+   "matched": [
+    "agent payments",
+    "stablecoin",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
   },
   {
    "id": "6cbf9121efd35355fc8a5b46f382e119212c2e94",
@@ -3190,7 +3390,7 @@
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Aditya Agrawal is a payment and fintech product leader with more than nine years in product management, including over five years in payments at Mastercard, UBS and FIS. At Mastercard, he led product delivery for alternative payment methods and Open Banking / account-to-account networks, and launched Mastercard payment methods on four domestic debit schemes in the Gulf. He has worked closely with India’s UPI and IMPS payment systems, and is following the digital and crypto currencies very closely and has previously published research on digital currencies and holds an Executive MBA from IIM Calcutta.",
+   "abstract": "On 10 December 2026, Europe agreed the rules for a digital euro. My white paper, Distributing the Digital Euro, argues that its success will depend less on the ECB than on the banks and payment providers that bring it to people. Drawing on my experience building payment products at Mastercard, UBS and FIS, I set out the seven capabilities providers must build, from onboarding and holding-limit sweeps to offline payments and merchant acceptance. I also examine how regulated stablecoins change the business case, and what India's e-rupee teaches Europe about adoption. The paper ends with six practical steps for banks to take before the 2027 pilot begins.",
    "score": 4.0,
    "matched": [
     "stablecoin",
@@ -7972,6 +8172,34 @@
    "source": "openalex"
   },
   {
+   "id": "838b971b59ed4087211256bb3b0d326846f9a0a4",
+   "title": "When Do Extreme Node Labelings Yield Extreme Network Measurements? Evidence from Ethereum Stablecoin Transfers",
+   "authors": [
+    "Zhang Sheng",
+    "Benrui Chen",
+    "Shengrong Zhu",
+    "Yiran Huang",
+    "Shengchen Duan",
+    "Shen Wang",
+    "Bin Fu"
+   ],
+   "venue": "arXiv cs.CR",
+   "tier": "preprint",
+   "published": "2026-12-14",
+   "retrieved": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.22128",
+   "pdf_url": "https://arxiv.org/pdf/2612.22128",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "Across social and financial networks, researchers track cross-group link shares. When node labels are uncertain, one intuitive check places all ambiguous nodes in one group, then the other. Yet extreme node labelings need not yield extreme network measurements. Both uniform extremes treat links between ambiguous nodes as internal and can offset opposing shifts across nodes. Directional cross-group flow forms a directed cut, whose maximization is generally NP-hard. Given a fixed positive denominator, fixed nonnegative weights, and independently assignable groups, a linear-time necessary and sufficient test determines whether uniform labelings attain both single-period bounds. Even when they do so in each period, they can miss a reversal, so we bound changes over shared cross-period labelings. We evaluate our method on 83,714 stablecoin transfers across 550 Ethereum blocks, where hybrid accounts exhibit wallet and contract features. On known-state records, both uniform labelings show a rising wallet-to-contract share, but another shared address labeling drops it from 14.08% to 7.25%. For USDT transactions, estimated contract-involvement upper limits stay below half in both periods (32.83% and 36.38%) after accounting for labeling, missing states, block sampling, and multiple comparisons. Our framework identifies robust claims and distinguishes when further labeling or sampling evidence is needed.",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "arxiv"
+  },
+  {
    "id": "fb884d337cd1e5b0e4a9c0af1ba05ee5b14fe644",
    "title": "TRON and TENET Integration Advances Stablecoin Interoperability and Global Payments Across Blockchain Networks",
    "authors": [],
@@ -8034,33 +8262,6 @@
     "payments"
    ],
    "source": "google_news"
-  },
-  {
-   "id": "838b971b59ed4087211256bb3b0d326846f9a0a4",
-   "title": "Measuring Stablecoin Activity Under Hybrid Accounts: Classification, Counting Granularity, and Out-of-Time Stability on Ethereum",
-   "authors": [
-    "Zhang Sheng",
-    "Benrui Chen",
-    "Shengrong Zhu",
-    "Yiran Huang",
-    "Shengchen Duan",
-    "Shen Wang"
-   ],
-   "venue": "arXiv cs.CR",
-   "tier": "preprint",
-   "published": "2026-12-14",
-   "retrieved": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.22128",
-   "pdf_url": "https://arxiv.org/pdf/2612.22128",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "On-chain analytics routinely use bytecode presence to separate Ethereum wallets from smart contracts. Ethereum's Pectra upgrade (EIP-7702) lets private-key wallets attach delegation bytecode, placing the same address on opposite sides across rules. Yet a measurement gap remains: how classification and counting granularity jointly reshape identical stablecoin transfers--and whether common safeguards (transaction weighting, small-value filtering, volume weighting, or net-total tracking) hold out of time and downstream--has not been systematically tested. To close this gap, we reconstruct event-time states across 598 stratified mainnet blocks (91,859 eligible USDT, USDC, and DAI logs; 91,550 both-endpoint classifiable), run a pre-registered eight-week out-of-time validation, and audit six downstream products. In the 294-block formal sample, changing delegated-wallet attribution flips USDT's contract-side log share from 55.94% to 36.34%, while the share of transactions with at least one contract-side log (tx-any) stays below one-third under both rules. Out of time, no common safeguard holds universally: filtering below 1 USDT leaves a 9.51 percentage-point (pp) log-level gap that widens to 11.22 pp under within-transaction equal weighting; reclassified logs represent 34.67% of classifiable USDC volume; and +80 net wallet-to-contract logs mask 2,072 entries or exits. Downstream exposure varies by field and denominator: one monthly query selects identical records, whereas removing two delegated addresses over fixed hourly PYUSD query logs cuts recomputed gross inflow by 62.74% and net outflow magnitude by nearly 90%. These findings delineate when hybrid-account ambiguity alters versus preserves stablecoin metrics, yielding a four-dimensional audit framework--observation timepoint, delegation attribution, counting granularity, and denominator and value tail--for auditable measurement.",
-   "score": 3.5,
-   "matched": [
-    "stablecoin"
-   ],
-   "source": "arxiv"
   },
   {
    "id": "d2fa5e01fc2898084236e9c4a2483df4fba3ffd1",
@@ -27363,75 +27564,6 @@
     "payments"
    ],
    "source": "arxiv"
-  },
-  {
-   "id": "28284c794ecac5c51d97a1d14515e7c736f1a0e4",
-   "title": "From XML Brokered Markets to Autonomous Agentic Commerce: A Design Science Framework for AI-Driven B2B Marketplaces",
-   "authors": [
-    "Michael Douglas"
-   ],
-   "venue": "Archives of Business Research",
-   "tier": "peer_reviewed",
-   "published": "2026-09-29",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.14738/abr.1409.12240",
-   "pdf_url": "https://scholarpublishing.org/journals/index.php/ABR/article/download/12240/12320",
-   "html_url": null,
-   "embeddable": false,
-   "oa": true,
-   "abstract": "More than two decades ago, electronic-commerce researchers proposed intelligent agent-based business-to-business marketplaces in which software agents represented buyers and suppliers within brokered exchanges. This paper revisits that brokered-marketplace concept through a design science lens and proposes an Agentic Commerce Framework in which autonomous AI agents operate within governed marketplace ecosystems. The framework integrates economic foundations, governance, trust and explainability, marketplace orchestration, specialized agents, transaction processes, controlled interoperability, and risk-adjusted human oversight. Six design principles and fifteen research propositions guide future implementation and empirical study. The paper contributes by linking electronic-marketplace theory to contemporary agentic AI, recasting the intermediary as a governance-enabled orchestrator, and establishing a research agenda for autonomous B2B commerce.",
-   "score": 8.0,
-   "matched": [
-    "agentic commerce",
-    "AI agent"
-   ],
-   "source": "crossref"
-  },
-  {
-   "id": "63433bc3b020cb2fd4e20894f7205859ef80f721",
-   "title": "Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act",
-   "authors": [
-    "Federal Reserve System"
-   ],
-   "venue": "Federal Register · Federal Reserve System",
-   "tier": "regulatory",
-   "published": "2026-09-29",
-   "retrieved": "2026-11-19",
-   "url": "https://www.federalregister.gov/documents/2026/09/29/2026-19860/implementing-the-federal-reserve-boards-responsibilities-under-the-genius-act",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-29/pdf/2026-19860.pdf",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "The Board of Governors of the Federal Reserve System (Board) proposes to issue regulations to implement the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act) with respect to Board-supervised permitted payment stablecoin issuers (PPSIs) and certain other entities that are subject to the Board's jurisdiction. In addition, the Board proposes to issue regulations to implement the prohibition on tying in section 4(a)(8) of the GENIUS Act, which is applicable generally to all PPSIs.",
-   "score": 4.5,
-   "matched": [
-    "stablecoin",
-    "payments"
-   ],
-   "source": "federal_register"
-  },
-  {
-   "id": "dae26afd332240628215a4de1626b4054131abba",
-   "title": "Application Procedures for Board-Supervised Insured Depository Institutions Seeking Approval for a Subsidiary To Issue Payment Stablecoins",
-   "authors": [
-    "Federal Reserve System"
-   ],
-   "venue": "Federal Register · Federal Reserve System",
-   "tier": "regulatory",
-   "published": "2026-09-29",
-   "retrieved": "2026-11-19",
-   "url": "https://www.federalregister.gov/documents/2026/09/29/2026-19899/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-29/pdf/2026-19899.pdf",
-   "html_url": null,
-   "embeddable": true,
-   "oa": true,
-   "abstract": "The Board of Governors of the Federal Reserve System (Board) proposes to issue regulations that would establish procedures to be followed by an insured State member bank that seeks to obtain Board approval for a subsidiary to issue payment stablecoins pursuant to the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act).",
-   "score": 4.5,
-   "matched": [
-    "stablecoin",
-    "payments"
-   ],
-   "source": "federal_register"
   }
  ]
 }
