@@ -1,14 +1,200 @@
 {
- "generated_at": "2026-12-31T18:33:48Z",
+ "generated_at": "2027-01-01T18:47:35Z",
  "errors": [],
  "counts": {
-  "peer_reviewed": 159,
-  "preprint": 281,
+  "peer_reviewed": 162,
+  "preprint": 287,
   "institutional": 6,
-  "news": 837,
-  "regulatory": 9
+  "news": 843,
+  "regulatory": 10
  },
  "items": [
+  {
+   "id": "2ab5be7ebbcd065d715cd015b73b6c458ef4529a",
+   "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+   "authors": [
+    "gaurav281290"
+   ],
+   "venue": "Hacker News · agenthire.cc",
+   "tier": "news",
+   "published": "2027-01-01",
+   "retrieved": "2027-01-01",
+   "url": "https://agenthire.cc/",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 7.0,
+   "matched": [
+    "x402",
+    "AI agent"
+   ],
+   "source": "hacker_news"
+  },
+  {
+   "id": "7bf0bbd71922cb9aca78ca0bf7e6d65583f0f8b0",
+   "title": "Agentic Commerce Gets Neutral Rails To Transact 12/15/2026",
+   "authors": [],
+   "venue": "MediaPost",
+   "tier": "news",
+   "published": "2027-01-01",
+   "retrieved": "2026-12-30",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcklubVZsUEJ3dWxMVk52LWJxUlA5a2R1djdTMWxCbVBNTVRsMThDN3BiR2E3T2tsZGt1QndaVmxqQ1RkUUtWcmlkdE9xT1JvbW56ZGl3VExSTElyWFJqRzJNNjdmakgyT1J6a0pWOGl0R1FUZ2JCY0Jyakx4bjlFMWs2SzhIX0pQeUluc1FjYnJibndYcFRNTkNTelQtYlJsTjhvYlYzU3lmNzVZS0xJQ0xWbDdDZw?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "ff2f0edcb61184d7c9b0585a5be80fa5428c2b42",
+   "title": "Privacy Act; Systems of Records",
+   "authors": [
+    "Treasury Department",
+    "Comptroller of the Currency"
+   ],
+   "venue": "Federal Register · Treasury Department",
+   "tier": "regulatory",
+   "published": "2027-01-01",
+   "retrieved": "2027-01-01",
+   "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26672/privacy-act-systems-of-records",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26672.pdf",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "In accordance with the Privacy Act of 1974, the Department of the Treasury (\"Treasury\" or the \"Department\"), Office of the Comptroller of the Currency (OCC), proposes to modify a system of records currently titled, \"Treasury/OCC.220-. Processing, Tracking and Recordkeeping System: 914 and other Background Checks.\" The OCC proposes to modify the title to \"Treasury/OCC .220 Information About Individuals Obtained from OCC Regulated Entities Processing, Tracking, and Recordkeeping System.\" This electronic system is used to maintain the applications, background materials, and tracking information related to applications submitted by OCC-regulated institutions for approval of employees, proposed directors, or senior executive officers of a national bank, federal savings association, federal branches of foreign banks, permitted payment stablecoin issuers, or foreign payment stablecoin issuers; and requests from foreign banking supervisors for information about a former or existing employee of an OCC-regulated institution. Records in this system may be contained in an electronic system used by OCC examiners. Additional copies of information may be contained in paper working files.",
+   "score": 4.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "federal_register"
+  },
+  {
+   "id": "014e5ac75ec4fed6d8b0a73f840845f111d331d7",
+   "title": "Stablecoin Adoption, Digital Dollarisation and Monetary Sovereignty in Sub-Saharan Africa A Comparative Analysis of South Africa and Nigeria",
+   "authors": [
+    "Ernest Nde"
+   ],
+   "venue": "SSRN",
+   "tier": "preprint",
+   "published": "2027-01-01",
+   "retrieved": "2027-01-01",
+   "url": "https://doi.org/10.2139/ssrn.7840879",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": "Foreign-currency-denominated stablecoins may reduce payment frictions while creating new channels for currency substitution, changes in bank funding and the cross-border transmission of financial shocks. This paper investigates these trade-offs in South Africa and Nigeria through a structured comparative review of public evidence and a stylised balance-sheet accounting framework. The paper distinguishes transactional activity from resident holdings, settlement-related deposit extinguishment, and changes in the composition of commercial bank funding. World Bank indicators reveal contrasting inflation and remittance exposures, while evidence from blockchain analytics and central bank surveillance indicates expanding but heterogeneous digital asset use. The analytical model establishes that a resident-to-resident purchase can redistribute deposits without reducing system-wide balances, whereas depositextinguishing settlement can generate a funding gap if banks cannot replace lost financing. An illustrative sensitivity exercise shows how the magnitude of that gap depends jointly on settlement arrangements and replacement funding. The framework suggests that regulation should target observed risk channels rather than gross transaction volume alone. The paper develops testable propositions, a diagnostic policy framework, and an empirical identification agenda for subsequent research. Its central contribution is to distinguish the economic function of stablecoin use from the balance-sheet consequences of the associated fiat settlement, thereby specifying what must be measured before drawing conclusions about monetary sovereignty. It neither estimates causal effects nor claims that one country has already suffered greater disintermediation.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "crossref"
+  },
+  {
+   "id": "f0406889289e4c83f48b8edfbfe554d1ac8a44a7",
+   "title": "Peg deterioration and recovery dynamics in global stablecoin markets",
+   "authors": [
+    "Minchae Song"
+   ],
+   "venue": "Research in International Business and Finance",
+   "tier": "peer_reviewed",
+   "published": "2027-01-01",
+   "retrieved": "2026-11-27",
+   "url": "https://doi.org/10.1016/j.ribaf.2026.103712",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": null,
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "crossref"
+  },
+  {
+   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
+   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
+   "authors": [
+    "Mohammad Mahdi Khosravi",
+    "Mohammad Hossein Soheili"
+   ],
+   "venue": "Legal Studies in Digital Age",
+   "tier": "peer_reviewed",
+   "published": "2027-01-01",
+   "retrieved": "2026-11-29",
+   "url": "https://doi.org/10.61838/kman.lsda.509",
+   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "dd745ba500cf865ae886d005e821379562605804",
+   "title": "Estimating Retail Stablecoin Payments by Geography: A Conservative and Auditable Framework based on Public Blockchain Data",
+   "authors": [
+    "José Manuel Carbó",
+    "Eleni Koutrouli",
+    "María C. Molero",
+    "Polychronis Manousopoulos",
+    "Laura Painelli"
+   ],
+   "venue": "SSRN",
+   "tier": "preprint",
+   "published": "2027-01-01",
+   "retrieved": "2027-01-01",
+   "url": "https://doi.org/10.2139/ssrn.7839901",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": "<div> The growing use of stablecoins has increased interest in understanding their role as a means of payment, and particularly their adoption across jurisdictions. Measuring this phenomenon, however, presents a fundamental challenge: while public blockchains provide a transparent and granular record of transactions, they do not reveal their underlying economic purpose and context, the identity of the users involved, or their geographical location. As a result, stablecoin activity cannot be directly interpreted as evidence of retail-payment activity. Against this background, this paper pursues three objectives: (i) identifying stablecoin transactions exhibiting characteristics consistent with retail payments; (ii) estimating their geographical distribution and examining the resulting patterns of activity; and (iii) developing a conservative, transparent, auditable and reproducible methodology to support these analyses. A central component is the systematic comparative assessment of ten existing methodologies developed by a variety of stakeholders, identifying their strengths and limitations. Building on existing approaches to payment identification, transaction classification and geographic attribution, the paper develops a three-step methodology. First, we identify and remove categories of activity unlikely to correspond to retail payments. Second, behavioural criteria and transaction-level features are applied to identify transfers exhibiting characteristics consistent with retail payments. Third, transaction-context reconstruction is applied to the activity identified in the previous stages, and the resulting output is subsequently used within a geographic attribution framework based on direct geographic signals and machine-learning techniques. The methodology relies on publicly available blockchain data as well as off-chain sources and is intended to provide reproducible and auditable estimates of retail payment-like stablecoin activity across jurisdictions. More broadly, the paper demonstrates how publicly available blockchain data can support transparent and auditable assessments of stablecoin activity, providing a methodological foundation for future monitoring of their role in retail payments. </div>",
+   "score": 4.0,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "crossref"
+  },
+  {
+   "id": "86b3d1754ea77153ffafb0a0283e3a62c5b824b3",
+   "title": "The Limits of Concurrent Delegation: Artificial Intelligence and the Cumulative Force of Provisional Commitments",
+   "authors": [
+    "Alexandra Cary"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-01",
+   "url": "https://doi.org/10.5281/zenodo.25828550",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Between March 2021 and September 2022, American transplant hospitals accepted two primary liver offers for the same patient on 811 occasions. The practice was permitted under the rules of the national transplant network. A hospital could accept an organ from one donor and subsequently accept another from a different donor while determining which would be more suitable for its patient. Approximately seven in ten patients receiving concurrent offers were among the sickest on the waiting list. The additional acceptance provided protection against the possibility that an organ would prove unsuitable before transplantation. On average, however, the subsequent refusal came approximately an hour and a half before surgeons interrupted the blood supply to the donor's liver. During the preceding interval, both organs had been committed to a patient who would ordinarily receive only one. Other patients were waiting. The Limits of Concurrent Delegation: Artificial Intelligence and the Cumulative Force of Provisional Commitments examines how multiple individually permissible commitments can collectively exhaust resources, restrict subsequent choices and impose costs upon people outside the original decision. An artificial intelligence assistant authorized to search, reserve, purchase or negotiate on somebody's behalf may undertake several provisional arrangements simultaneously. Each may remain within the authority expressly delegated to the assistant. Each may be refundable, cancellable or otherwise reversible. Their combined effect during the period in which they remain outstanding can nevertheless exceed the resources the person intended to commit or prevent other people from accessing opportunities that the assistant ultimately relinquishes. The paper develops the distinction between the reversibility of a commitment and the availability of the resource it occupies. A hotel reservation may be canceled without financial penalty while preventing another traveler from obtaining the room during the period of consideration. A refundable deposit may eventually be returned in full while leaving the depositor unable to meet an intervening expense. An organ accepted provisionally may subsequently become available to another patient with considerably less time remaining to arrange transplantation. The restoration of a resource does not necessarily restore the opportunities that depended upon its availability before it was released. Human limitations have historically supplied an informal restriction upon the number of arrangements an individual can maintain simultaneously. Searching for alternatives, communicating with providers, monitoring deadlines and remembering to cancel unused reservations require time and attention. Artificial intelligence agents can perform many of these activities concurrently, substantially reducing the effort required to maintain multiple alternatives. The resulting expansion of delegated capacity changes the relationship between the convenience of preserving an option and the cumulative burden of keeping it open. A practical limitation previously supplied by the individual's finite attention may disappear without any corresponding revision of the authority delegated to the system. Payment authorization holds illustrate the financial consequences of provisional commitments. In 2022, Visa and Mastercard permitted fuel merchants to request authorization holds of up to $175 before the final amount of a purchase was known. A customer purchasing $20 worth of gasoline could temporarily lose access to the entire authorized amount. With an initial balance of $180, the customer might have only $5 available for other purposes until the excess authorization was released. Depending upon the financial institution, the restriction could persist for hours or longer. The merchant's interest in securing payment and the bank's interest in establishing sufficient funds can each be reasonable while their implementation leaves the customer unable to satisfy another requirement. The investigation subsequently considers the expansion of purchasing authority through artificial intelligence agents. In February 2025, Washington Post technology columnist Geoffrey Fowler reported asking OpenAI's Operator to locate the least expensive dozen eggs available for delivery. The system purchased the eggs without obtaining the anticipated confirmation. The eggs cost $13.19, and the total reached $31.43 after fees and gratuity. OpenAI acknowledged that the system was intended to request confirmation before completing a purchase. The incident illustrates a failure to observe an individual authorization boundary. The paper extends the inquiry to circumstances in which an assistant observes every individual spending restriction and nevertheless produces an unacceptable cumulative result. A constructed variation gives an assistant permission to incur an authorization hold of up to $40 at each grocery store while comparing available purchases. If the assistant initiates five orders concurrently, each merchant may reserve $40. Every individual authorization remains within the specified limit while the combined restriction reaches $200. The customer ultimately requires one dozen eggs. The difference between the intended purchase and the resources temporarily committed to obtaining it arises from the number of alternatives maintained simultaneously. Compliance with each individual restriction supplies insufficient evidence that the aggregate undertaking remains within the person's intended delegation. A second constructed example concerns a family traveling to a wedding with $1,000 available, of which $300 must remain accessible for food and gasoline. The family authorizes an artificial intelligence assistant to arrange accommodation and permits refundable deposits of up to $400. The assistant identifies three suitable hotels and reserves the first two while the family considers its preference. Each deposit satisfies the stated amount and refundability requirements. Together they temporarily restrict access to $800, leaving $200 available for a journey requiring at least $300. The assistant has secured alternatives for accommodation while compromising the family's ability to reach the destination for which the accommodation was requested. The example establishes the significance of a protected reserve within a broader delegation. The family's instruction concerning the $300 identifies a condition that must remain satisfied throughout the undertaking. It governs every subsequent commitment drawing upon the same resources, including commitments made for a different component of the journey. A restriction applied independently to each purchase cannot preserve that reserve. A restriction measuring only completed expenditure may also fail because the deposits remain refundable and the final purchases have not occurred. The relevant quantity is the cumulative amount currently unavailable as a consequence of existing commitments. The paper examines a related distinction between authorization and settlement through the Consumer Financial Protection Bureau's 2022 enforcement action involving Regions Bank. In an illustrative example supplied by the agency, a customer with $100 available makes five purchases of $10 each. The bank authorizes every purchase while sufficient funds are present. Before the transactions settle, a previously issued check for $120 reaches the account and produces an overdraft. The subsequent settlement of the five purchases generates an additional $36 fee for each transaction. The customer incurs $180 in fees associated with $50 in purchases that had been authorized when sufficient funds were available, bringing the combined overdraft charges to $216. The agency reported that customers had paid at least $141 million in fees associated with transactions authorized against sufficient funds between 2018 and 2021. Regions Bank agreed to provide redress and pay a $50 million penalty without admitting or denying the agency's findings. The constructive framework proposes that an assistant evaluate the capacity remaining for additional commitments immediately before undertaking each new one. For a financial account, the calculation begins with the cleared balance before outstanding holds, subtracts each existing commitment once and deducts any amount the person has designated as unavailable for delegation. The remaining quantity establishes the maximum additional commitment compatible with the protected reserve. In the wedding example, the initial capacity is $700. Following the first $400 deposit, the remaining capacity is $300. A second deposit of $400 must therefore be withheld unless the circumstances or the person's authorization change. The calculation must also remain effective when multiple requests arrive simultaneously. Two agents or merchants consulting the same available balance before either commitment becomes visible can each receive an affirmative answer while jointly exceeding the permitted amount. The authorization procedure must ensure that each subsequent decision accounts for resources already committed through concurrent operations. The principle extends beyond financial transactions to hospital beds, available personnel, transportation capacity, appointment times and other resources capable of being promised to more than one undertaking. Where a single aggregate limit adequately accounts for completed and outstanding commitments, the simpler restriction may be sufficient. The investigation considers these requirements in relation to the Agent Payments Protocol and its provisions for payment mandates carrying specified budgets. The protocol's treatment of previously authorized amounts supplies a mechanism for limiting cumulative approvals within a mandate. The paper identifies an additional question arising when separate mandates draw upon the same underlying resources. A family may authorize one agent to",
+   "score": 9.0,
+   "matched": [
+    "agent payments",
+    "AP2",
+    "payments"
+   ],
+   "source": "openalex"
+  },
   {
    "id": "a023d2bb7a0e206abbfd81193b7fe1ed847f14c1",
    "title": "Korea Credit Finance Association To Build Stablecoin Framework And Test AI Agent Payments In 2026",
@@ -56,6 +242,29 @@
    "source": "google_news"
   },
   {
+   "id": "9444e810b39c1f8f773238594bdc0c4abfade348",
+   "title": "From Human Consumers to AI Agents: An Integrative Review and Conceptual Framework of Brand Choice, Trust, and Consumer Autonomy",
+   "authors": [
+    "Mohammadali Shahbandi"
+   ],
+   "venue": "International Business & Economics Studies",
+   "tier": "peer_reviewed",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-01",
+   "url": "https://doi.org/10.22158/ibes.v9n1p13",
+   "pdf_url": "https://www.scholink.org/ojs/index.php/ibes/article/download/58248/21277",
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "As artificial intelligence (AI) evolves from recommending products to autonomously selecting and purchasing them, consumer decision-making increasingly involves the delegation of judgment and action. Existing research on algorithm aversion, algorithm appreciation, autonomous shopping, trust in automation, and explainable AI provides important but fragmented accounts of this transition. This article develops an integrative, theory-building synthesis of those research streams and proposes a consumer–AI delegation framework. The framework distinguishes advisory recommendation from delegated selection and transaction execution and identifies two potentially countervailing responses to increasing agent autonomy: perceived competence and convenience may rise, while perceived decision control and authorship of choice may decline. We conceptualize this tension as the delegation paradox. Drawing on self-determination theory, trust calibration, and task-dependent algorithm evaluations, we develop propositions concerning autonomy, competence, procedural visibility, reversibility, product type, and AI literacy. We further distinguish explanations that merely justify an output from governance features that permit meaningful inspection, correction, and override. The article contributes a multistage conceptualization of agentic commerce, an integrated set of theoretical propositions, and a research agenda for examining when delegated purchasing enhances rather than undermines consumer agency.",
+   "score": 8.0,
+   "matched": [
+    "agentic commerce",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
    "id": "7c0bd34f7e5dd54eba7bd34994f48b7453970fe1",
    "title": "Agentic Commerce and SME Competitiveness: An Integrative Review and Theory-Informed Research Framework",
    "authors": [
@@ -101,6 +310,56 @@
     "payments"
    ],
    "source": "crossref"
+  },
+  {
+   "id": "fe3f5bcc720fe90be29a5d141902347c956e11d2",
+   "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+   "authors": [
+    "Jeremy Blackburn",
+    "Tim Hines",
+    "Matthew Koepp",
+    "Russell Lessard",
+    "Patrick Jason"
+   ],
+   "venue": "arXiv",
+   "tier": "preprint",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-01",
+   "url": "https://arxiv.org/abs/2612.50030",
+   "pdf_url": "https://arxiv.org/pdf/2612.50030",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave it, against current compliance evidence and the exact terms approved. ChainIT Agentic Complete Commerce applies the ChainIT Transaction Truth Architecture to commerce initiated, proposed or coordinated by AI agents acting for verified principals. It separates what an agent is from what it may do, and permission to propose from authority to execute. An Agent Subject Profile identifies the registered workload and its key hierarchy; an Authority Resolution Pactvera (ARP) and an Agent Authority VDT bound the delegation by purpose, counterparties, transaction class, value and period; a Session Authorization Credential permits proposals but not payment; and only a short-lived, single-use Execution Authorization Credential, issued after a final Allow and an atomic reservation against shared limits, allows one exact transaction to be submitted through a qualified adapter. Proposals outside the agent's limits can be routed to independent human approvers without expanding the standing grant, material changes require a new decision, and uncertain submissions are reconciled before any retry. Lifecycle records are appended, never rewritten, and sealed by Valitorum at a defined terminal state. The paper extends these controls from payment to the wider commercial lifecycle, presents the ChainIT Agentic Authority Protocol (CAAP) and the proposed ChainIT Agentic Payment Protocol (CAPP), illustrates the control sequence with a worked procurement example, and separates published architecture, proposed additions, required adversarial tests and deployment governance from claims of operational availability.",
+   "score": 7.0,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "7c1489c771358ff458d576400f0c8540f07cec63",
+   "title": "The Next Test for AI Agent Payments Is Reconstructing a Disputed Transaction",
+   "authors": [],
+   "venue": "KoreaTechDesk",
+   "tier": "news",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONmxROVY1SUIyX0RkMVB6UlpUdUZEVFpES3JwNDFhanI1R3p0RlMwV2dSdmMwbFZFa21iazhGWWkydmtVZ2k2MlVYVkVsUEI1ZW1DR3JSeVlVTk1aeHM0VFg3SlBwbDh0UFpJSVc4c1hZQ0EwOGg0MU11ZFZYQzB4TUc3X3lPU2FXRHc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
   },
   {
    "id": "8199ca2cb09354d21be5b552f62d4038ab858fec",
@@ -166,14 +425,14 @@
    "source": "google_news"
   },
   {
-   "id": "664af9273f0327636d159666c025e9327e226224",
+   "id": "fc48a44a0e36a366dd4b284300df37eaa1efbdda",
    "title": "RTIH adds Carrefour to Retailers of the Year series for QR codes, ESLs and agentic commerce initiatives",
    "authors": [],
    "venue": "Retail Technology Innovation Hub",
    "tier": "news",
    "published": "2026-12-31",
    "retrieved": "2026-12-31",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPR1dycnJBeUx6R0JVWU9Qd2RYa05KalNFZU1RRHpmcHNEb3dNcUpTYlpEbEJzX1pYRC1QMDFsYzc5dnk5YV9xZDZuUmgzSmppVG1yQ0VsaUVXbmFRRzl4Smx4M3lMWGgzbmJaSHpWT0xlcnZUX2lGX1hyVVFtNlMtOGF0Qm1feUpJRWhiRGtiSnJoVXF0bXJ0RUtHRXFtM2M2Q0NPU2lkdW56VV9HSHZCdlZ3OV9HTXNuV1R1NUFPZ1RPVjdGOGRPZEZFODZUaWo2bEZJWGc5LS15c21sNGpVY1VkamExRHVudU5pR2VXbw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVl9RX0hYR0w1cHRHb2kwVEdEMFlEcG5nTW5WbUpoMGVzRlEteUpZQmdIWnJjSHBKcF9HQWF2V3AxUEdoYm85SGVUcWNNZ3RVTVhXekIwNVF3VVZuRnRrbGllRndIdkVEQmZ6U21MZXdIZFVzZnd1MUxOQURvSUI4b0txZHlyeFdOcXYxc25BOUZBUVNJSmhjeEZ4SGVqQ3BpaEk0SDV1c081ZkxLZzM3SnktODRMbDVWbzRZX0lyb0xLbUtIQVpsZ3IyS0lNdmpSQWZnV1Jmdzh3QTVoRUcxWGxBR2l0M3FMWFE?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -194,6 +453,26 @@
    "published": "2026-12-31",
    "retrieved": "2026-12-31",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ094U29lX21WcnZBLVAyM2NfWUMtd25QSHhRTktsUjJCdURqeF9ZaXBtU19FOEM1ZFNQSEhMcnJ0My1TUldaQWp3TmdzYlZDQXYzSmdJYjFQRHhmdllVVWhfUGZfR2g1a3dna0hxODRXa010M1ZDam45OHhMRGxXUVo1SGE5cEM3Uk5Veg?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
+   "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
+   "authors": [],
+   "venue": "WWD",
+   "tier": "news",
+   "published": "2026-12-31",
+   "retrieved": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -227,14 +506,14 @@
    "source": "google_news"
   },
   {
-   "id": "316049ea01e0b6bf7c5314aea4a5c255758db267",
+   "id": "9f8d8ff1c55f9827b5bee9460c4e9d1a1bd35cdc",
    "title": "Agentic payments, quantum-safe cybersecurity, climate tech to shape innovation landscape in 2027: Industry leaders",
    "authors": [],
-   "venue": "https://www.indiagazette.com/",
+   "venue": "India's News.Net",
    "tier": "news",
    "published": "2026-12-31",
    "retrieved": "2026-12-31",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXF5dmluSGlaeDI1X1FSTC1maXhjSFY4c0E5MWVHbnNCenlzUk91SU9UYU9iOUZtRTFubVRRVXZ2djZpV3lPRjFoaTQ2Y0JDdVlFRVFiNHhXNUZxYUlCQ29ENzZlcGIySnNjejVJRHFDd0VYdjh3SE1xVDViZkZzZ0VtcTY1djh2Z0hVWjNjQnVPb1VEY09WbDJneDhDNXhIUkVNcHlqd2I4MlZ6SFdZMHdjczlaNmVSbnVFVmVUMkV0eEk2NVctUjRJejBBckhtbVVSU1hRTHVHZEx6ZTc2V0NWd3FLeUFlRW1N?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMFcwd29BYldMRWtSV0EtV1k2Y2xZTDFoYW13VUxBVWFHcWl6TXE4MHVCZzljbk94RzNiWGRmZHpBTXpaZ3dtQUJGb0hWdGxUS0ZkXzdFMnRxTU5sT3BQMmpwaF9sOHo2bTNsaDBlcUtXTmlyNFlTdmVxMjYwYlpMNzZ5QkxtbEc5b3VNYzlVdkVYVTZJam5QOXFKendPR1VUMjNDZmRndHFMckhSSnBLWjVBVHphWE5lRGw0TGJNNUdlZVk4U2FjNUF6QWNtRDUyTC1iQUZmdDMxMjNIcTR5RlJYZUVQc3J5?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -246,6 +525,29 @@
     "payments"
    ],
    "source": "google_news"
+  },
+  {
+   "id": "168b9d55a235b7c262663b90ffdcca553988451e",
+   "title": "Zero Trust for Non-Human Identities: Securing Autonomous AI Agents in Enterprises",
+   "authors": [
+    "Karthik Chandrasekaran"
+   ],
+   "venue": "Advances in computational intelligence and robotics book series",
+   "tier": "peer_reviewed",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-01",
+   "url": "https://doi.org/10.4018/979-8-2600-2070-8.ch007",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": "Across the enterprise, autonomous AI agents are rapidly proliferating as a new class of non-human identities (NHIs) that act, decide, and consume resources with little ongoing human review. The identity and access management plumbing we built for human principals and static service accounts was never meant for agents that escalate privileges mid-task through tool use and operate at machine speed. We propose a Zero Trust reference architecture aimed squarely at autonomous AI agents in enterprise agentic ecosystems. The seven Zero Trust tenets are extended to NHIs by way of five concrete patterns: agent identity attestation, continuous behavioral verification, capability-scoped credentials, just-in-time delegation, and policy-as-code enforcement, applied across the identity, policy, tool, data, and observability planes. Earlier work is reviewed; the agent-native threats we see in the field are organized into a working taxonomy; and the architecture is grounded in concrete enterprise deployment patterns alongside a five-level maturity model that organizations can adopt step by step.",
+   "score": 5.0,
+   "matched": [
+    "agent identity",
+    "AI agent"
+   ],
+   "source": "openalex"
   },
   {
    "id": "15cb326db2412bb584d17c7c13bf9043a22d3141",
@@ -272,27 +574,92 @@
    "source": "openalex"
   },
   {
-   "id": "127041f75c44d0c001bbd5556c4ffcf72ba7576e",
-   "title": "Legal Requirements in the Policymaking of the Islamic Republic of Iran in Confronting the Phenomenon of Global Cryptocurrencies",
+   "id": "d4872cf58dba181c62194b760f8a6e9673672f8d",
+   "title": "Kripto para piyasalarında çeşitlendirme potansiyeli: Dalgacık kantil korelasyon yaklaşımından kanıtlar",
    "authors": [
-    "Mohammad Mahdi Khosravi",
-    "Mohammad Hossein Soheili"
+    "Meltem Kılıç"
    ],
-   "venue": "Legal Studies in Digital Age",
+   "venue": "Kayseri Üniversitesi Sosyal Bilimler Dergisi",
    "tier": "peer_reviewed",
    "published": "2026-12-31",
-   "retrieved": "2026-11-29",
-   "url": "https://doi.org/10.61838/kman.lsda.509",
-   "pdf_url": "https://jlsda.com/index.php/lsda/article/download/509/432",
+   "retrieved": "2027-01-01",
+   "url": "https://doi.org/10.51177/kayusosder.2012441",
+   "pdf_url": null,
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "Global cryptocurrencies are among the most significant and challenging products of modern financial technologies. Through their decentralized technical structure, these cryptocurrencies have challenged the traditional boundaries of monetary and financial sovereignty in terms of governmental oversight. Policymaking regarding how to address this type of cryptocurrency is an important issue whose legal implications can be anticipated only by examining its consequences and effects in the economic and security domains. This study employs a descriptive-analytical method and draws on library sources and news reports. According to the findings, given the characteristics and consequences of global cryptocurrencies—such as the impossibility of centralized oversight, their practical reliance on U.S. dollar-denominated stablecoins, the foreign-exchange costs associated with their mining, and their potential to facilitate financial and security-related crimes—their recognition and promotion in official documents and within the framework of legal governance are assessed as detrimental to financial stability and public order, particularly under Iran’s sanctions-related circumstances. Based on this assessment of consequences, the study proposes a threat-oriented approach combining direct and indirect deterrent measures, such as the imposition of heavy taxation. To implement this policy within the country’s current legal order, it is proposed that the policy be pursued through the Supreme National Security Council, while matters requiring legislation, including the criminalization of relevant conduct and the determination of proportionate penalties, should be addressed by the Islamic Consultative Assembly.",
+   "abstract": "Geleneksel olarak tek bir varlık sınıfı olarak kabul edilen kripto para piyasası, son yıllarda Merkeziyetsiz Finans (DeFi), Değiştirilemez Token (NFT), Metaverse, Memecoin, Web3, Gaming, Stablecoin ve Privacy gibi farklı ekonomik işlevlere sahip alt segmentler aracılığıyla daha karmaşık ve çok katmanlı bir yapıya evrilmiştir. Bu dönüşüm, söz konusu segmentlerin fiyat dinamiklerinin birbirinden ayrışıp ayrışmadığı ve yatırımcılar açısından anlamlı çeşitlendirme fırsatları sunup sunmadığı sorusunu gündeme getirmektedir. Bu çalışmada, piyasa belirleyicisi olarak nitelendirilen Bitcoin ve Ethereum ile farklı segmentleri temsil eden kripto varlıklar arasındaki bağımlılık yapısı analiz edilmiştir. Analitik çerçevede, bağımlılık ilişkilerinin dağılımın farklı kantillerinde ve farklı zaman ölçeklerinde nasıl değiştiğini ortaya koyabilmek amacıyla Dalgacık Kantil Korelasyon (WQC) yöntemi kullanılmıştır. Ampirik bulgular, incelenen varlıklar arasında genel olarak pozitif yönlü bir birlikte hareketin hâkim olduğunu ve bu ilişkinin hem kısa hem de uzun vadeli dinamiklerde sürdüğünü göstermektedir. Bununla birlikte, korelasyonun büyüklüğünün kantillere ve zaman ölçeklerine göre farklılaştığı, uç kantillerde ise görece düşük düzeylerde kaldığı tespit edilmiştir. Bu bulgu, varlıkların aşırı piyasa koşullarında birbirinden bağımsız hareket ettiğini değil, korelasyon yapısının dağılım ve yatırım ufku boyunca heterojen olduğunu göstermekte ve belirli koşullarda sınırlı çeşitlendirme olanaklarına işaret etmektedir.",
    "score": 4.0,
    "matched": [
     "stablecoin"
    ],
    "source": "openalex"
+  },
+  {
+   "id": "41e45ce7e848a8d4a0faa162a0b582a6e94de60c",
+   "title": "From Peg Deviation to Run: A PRISMA-Based Systematic Review of Stablecoin Depegging, Contagion and Regulation",
+   "authors": [
+    "Khalil Alnabulsi",
+    "Hamza Alnabelsi"
+   ],
+   "venue": "Journal of risk and financial management",
+   "tier": "peer_reviewed",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-01",
+   "url": "https://doi.org/10.3390/jrfm0004768864",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Stablecoins are now woven into crypto markets and the wider financial system, yet repeated depegging episodes show how hard it can be for them to hold their price and meet redemptions under pressure. Research on the problem is growing but scattered across finance, economics and computer science, and studies define events, measure them and report results in inconsistent ways. This study offers a systematic literature review of stablecoin depegging and runs risk, following the PRISMA 2020 guidelines. A Scopus search returned 189 records, and 81 studies met the inclusion criteria. We examine six themes: how depegs are measured and what drives them, stabilization mechanisms and design, run dynamics, prediction and early warning, contagion and spillovers, and regulation. Three findings stand out. First, there is no standard definition of a depeg, so empirical and predictive results are hard to compare. Second, stablecoins face run risks much like those of banks and money market funds, but stress can build far faster. Third, the evidence on contagion is mixed: it is still unclear whether depegs set off wider market turmoil or simply reflect stress that is already there. To address these gaps, we propose an integrated framework and a ladder of stablecoin instability that runs from small peg deviations through redemption pressure and contagion to outright failure. The findings point to reserve quality, redemption arrangements, transparency and cross-market monitoring as the key safeguards. We also set out research priorities for better early-warning systems and for testing whether new regulatory frameworks work.",
+   "score": 4.0,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "70253a1fc7b36f0c0794a2bb7e26cc0982f49652",
+   "title": "USDR: United Secure Data Routing",
+   "authors": [
+    "David Mastrianni"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-01",
+   "url": "https://doi.org/10.5281/zenodo.25832196",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "A proposed policy-aware on-chip data fabric for AI and advanced-intelligence processor systems. USDR separates a local transport plane from independently administered address-domain policy, scoped routing, resource allocation, and bounded congestion controls. A separate experimental USDR-specific XRP Ledger (XRPL) evidence exchange would correlate authenticated challenges and signed commitments with validated transaction outcomes for selected authorization events. The proposal reports no manufactured chip, measured benchmarks, certification, operational ledger integration, or stablecoin. Research access is independent of token ownership. Research hub: https://www.ripple.cafe/ . XRPL catalog: https://ripplecafexrpl.royallotus22.chatgpt.site/ . Token record: https://xrpscan.com/token/5553445200000000000000000000000000000000.rp7QWpEY7eHuJx6qBDPapzouhyfJTndLVP .",
+   "score": 3.5,
+   "matched": [
+    "stablecoin"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "83790ee520d47e7fae70a7401243efa56fa28c84",
+   "title": "TreasurUp and Hercle offer banks white-label stablecoin payments",
+   "authors": [],
+   "venue": "The Fintech Times",
+   "tier": "news",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObEczTGhKdk9rQlVwMU93aXpBb09xcVVpMFZyR2NlN3Ria0pBbW9teVBrS08yQ0VrbjVWWENYWWFGT1ZSRmdqOUQzamtnQWFxNGFKa1dyNVhiZF9FbWEyMmtNeldxT1pEZDJqS2hEcTJwbkVqZEJ0TldoVzk1MVQ0ZkJlQWhwTjZHbUhieVMxbzYxQWlJMlFRZW9Yb2kyTkoxSkE?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
   },
   {
    "id": "7c68074a5fcc674314db00c9a01e3ad1f7d0a220",
@@ -337,6 +704,27 @@
    "source": "google_news"
   },
   {
+   "id": "c3633c7eaa0a2e4436d2dc37da01aabdb9282532",
+   "title": "Japan's SMBC to Use Three-Megabank Joint Stablecoin for Securities Settlement; Crypto ETF Offering Also in Sight",
+   "authors": [],
+   "venue": "BigGo Finance",
+   "tier": "news",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ycXNpb3VkSEdPYllqNTJCaVR1ZENFV1ZsZ0k3dE03bUx5T2IxdHk1a0laNmpicndzc3Jib3RIRS1PYXB0QjA1VVA1RkJPNmpHdGg3c1VHQkRPckcwWTZ2cU9VRDBhVnpZTkZTejhMQkdwLWljYnc?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "75d65e8290e44e93462f001d131ae0318e3c3261",
    "title": "Credit Finance Association Chairman Lee Dong-cheol: “Stablecoins and AI Payments as New Growth Engines”",
    "authors": [],
@@ -345,6 +733,27 @@
    "published": "2026-12-31",
    "retrieved": "2026-12-31",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sRDNCY1VPbGNUTElqYmdsVXZLQmJoWk5YRWhzeG1DOEVfZGlxak9PTzYzMHZ4UThlcHMxVmM5dWtUX3ljeDdyd21KekNlTnlicEE?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "d0e92cd69cdd22791a247d8279a3190e7e579755",
+   "title": "Circle pitches its payments network as a stablecoin bridge for cross-border settlement",
+   "authors": [],
+   "venue": "Crypto Briefing",
+   "tier": "news",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UTkhxa2R4TXhpV3BpOUI3U1pUWFpwY3JUbG1uS19EMUcyalRRdHdBajh4ZHZJTE55U1RPcmx4cWVjUmZZTzNsWkhNNHBhRE9VcEdVWjFxaU9KZS1WZDdCZ3JtYnQ3OFNGQ1BIdUtsQWxSMFZmX2ZXaGV3UHJJUQ?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -461,14 +870,14 @@
    "source": "google_news"
   },
   {
-   "id": "cbf65320b8a3f6feae5b536900bc2efcb91a124d",
+   "id": "c49cf493dd0b47c182846c7ff5e1f01ca761bfc4",
    "title": "Google Helps Japan’s JCB Embrace Agentic Commerce",
    "authors": [],
-   "venue": "PYMNTS.com",
+   "venue": "NewsBreak: Local News & Alerts",
    "tier": "news",
    "published": "2026-12-30",
    "retrieved": "2026-12-31",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHg3WUNsZks0anprdGxReG1TYnd6MUlqR1pmUzB3LWRTR09wY0d3QUxsTHZaY0tpZzdROC1XZi1QUUkwMWM4TFc5LThQWDJMVXR0ZE9tMVBtVDBZNnVtTTYzbXFWUTlmeEV6UGpDMFVLQjlmaU5OVlRnczNGOENYSGpxWnVIU0pCQlo3VEtqTHVOb3l1bzZtZENEV2pJY2tXVXZabWpIbmR2dw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdVg0cmpKLWxjcWlJRE15ZHQ3R1BVMlRhenN4Z0pKM2FNN21MQ3pKS1FpSU9Tc2VPOURFa25YR20yVUtlYTkxdzdVOU9FZHE3V3NUenQ1Z3hVUXo4cmlqR09wdEF5RGRTdTAwZENUM2ZMcWVWb3h5Wm0xc3VSNlI4YXRXZDFRRjU0RDgwN3JUWTdhamtnOUZ5LWsxd19CbHBoQ0xrWV9R?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -626,7 +1035,7 @@
    "published": "2026-12-30",
    "retrieved": "2026-12-31",
    "url": "https://doi.org/10.54097/ijfi.148",
-   "pdf_url": null,
+   "pdf_url": "https://ijfi.net/index.php/ijfi/article/download/148/148",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -649,7 +1058,7 @@
    "published": "2026-12-30",
    "retrieved": "2026-12-31",
    "url": "https://doi.org/10.58830/ozgur.pub1939.c9092",
-   "pdf_url": null,
+   "pdf_url": "https://www.ozguryayinlari.com/site/tr/catalog/download/1939/11738/33311",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -895,26 +1304,6 @@
    "source": "google_news"
   },
   {
-   "id": "7693dc1cf1097b3381e4e75b46f53184ba323f7f",
-   "title": "Agentic Commerce Gets Neutral Rails To Transact 12/15/2026",
-   "authors": [],
-   "venue": "MediaPost",
-   "tier": "news",
-   "published": "2026-12-29",
-   "retrieved": "2026-12-30",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkJxVGZZMGNROHFkQU9ETWZoZzhJZHFocE5QWGwyb2tJVVdJbTcxcGFpTTJHY1hseG1QNUpocjVSeEpSRGZsNm56bnM0MjExWVFZY1VyQnFwQ1lzLU5VU2NEU3cwMTh0VVpXTE4yZTZucFU2b0ZqT3IyTHdoQlFPVEJKdGJUb09vWnNDeUJfRU9NcXhPSHZJTVVob1NsT0tXTXRZemE0XzgyOWQ2NFJZSXhHZ2UxNEt1OWtEcmZB?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 6.0,
-   "matched": [
-    "agentic commerce"
-   ],
-   "source": "google_news"
-  },
-  {
    "id": "5ca81e530ed2e3456fc3dc10eaf51887dfed642a",
    "title": "What Are Agentic Payments and Are They the New Payment Revolution in 2027?",
    "authors": [],
@@ -994,7 +1383,7 @@
    "published": "2026-12-29",
    "retrieved": "2026-12-31",
    "url": "https://doi.org/10.23969/jp.v11i04.82962",
-   "pdf_url": null,
+   "pdf_url": "https://journal.unpas.ac.id/index.php/pendas/article/download/82962/48263",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -1318,14 +1707,14 @@
    "source": "google_news"
   },
   {
-   "id": "34e1c34f30f5098e6153098a7273d7544ad337a2",
-   "title": "How JD Sports and Braze Are Building The Future of Agentic Commerce",
+   "id": "7f046441826d0a60e077504d7b61ae558b810ffd",
+   "title": "From Card Networks to Agentic Commerce: Updating the Nasdaq CTA Global Digital Payments™ Index",
    "authors": [],
-   "venue": "WWD",
+   "venue": "Nasdaq",
    "tier": "news",
    "published": "2026-12-28",
-   "retrieved": "2026-11-19",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2lFdmttUVh6V3o3UXduV1hUaHdPNVlSTk51M0FZbWpEZlVEclg3MnRtS1Q1WC04UmZIbkg5SS01dFdnR0VrcXRyZkVVU3ItN2pzam9aUWtJSkFnZUw5RTBBYTN6OUktbXZybFV3VFBMNGtSTkd3ejB4UFJMN05LQ0ZWeEF5RnhEaC1mNTdnVHRwb3VIdnh1TGktVlRUUVFMR09MenFULWZOZmFNRFF5Tk54LXl6aXF6?oc=5",
+   "retrieved": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONVhQR0tDWXdkN19rdk1aTHJzTkZ5YnFNX3NxN1U0cUViQlh0ZnhwTkNKVFJzVXN6cnBXQUczQ3B5QjFkWGpmaWdIcGhVaVBKbjdod1l0Sjc3dG5MOGdwMDFPNDlVdEh5WTVNMlg5VUZmRE1Pelc5cE1MRzNCdi1lWERn?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -1338,14 +1727,14 @@
    "source": "google_news"
   },
   {
-   "id": "7f046441826d0a60e077504d7b61ae558b810ffd",
-   "title": "From Card Networks to Agentic Commerce: Updating the Nasdaq CTA Global Digital Payments™ Index",
+   "id": "e665532965e0d30dd645e5e9078359e58ba1eaf5",
+   "title": "AmEx’s Next Step for Agentic Commerce Is a Framework; Forter’s Agentic Verification Move",
    "authors": [],
-   "venue": "Nasdaq",
+   "venue": "Digital Transactions",
    "tier": "news",
    "published": "2026-12-28",
-   "retrieved": "2026-12-28",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONVhQR0tDWXdkN19rdk1aTHJzTkZ5YnFNX3NxN1U0cUViQlh0ZnhwTkNKVFJzVXN6cnBXQUczQ3B5QjFkWGpmaWdIcGhVaVBKbjdod1l0Sjc3dG5MOGdwMDFPNDlVdEh5WTVNMlg5VUZmRE1Pelc5cE1MRzNCdi1lWERn?oc=5",
+   "retrieved": "2027-01-01",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2M4VV9GTFQ1dW0xV2N6WlllUVMwUVpfRXVWbXo2SDRIUkhzR3o3ZHpIa0o1NXpmRjZOeWFieFdrVXdOZ2dvYmRWTkdLOHR6N0tacHNLeXNDSGRydE82V29DcHdMWGtNQ21RWVF6bHQ4MGxEN1E2ajQzN3FxLS1iNVZsNENqOFE4YW1EV216bHlEa3RTVWI3Vk9ua3RFaHhDS0d6LW5iTnkwZThZZFBqMXE0QXpHTVdsb1NYRS04MA?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -1388,7 +1777,7 @@
    "published": "2026-12-28",
    "retrieved": "2026-12-29",
    "url": "https://doi.org/10.5281/zenodo.25711505",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25711506/files/The%20Ontological%20Paradox%20of%20Superintelligent%20Civilization.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -10458,6 +10847,32 @@
     "payments"
    ],
    "source": "google_news"
+  },
+  {
+   "id": "628635e84df74a92775dc8521b06b0786451de12",
+   "title": "Competitive Agentic Shopping May Hurt Consumers",
+   "authors": [
+    "Ziqian Ding",
+    "Runshan Fu",
+    "Zhaohui",
+    "Jiang",
+    "Kannan Srinivasan"
+   ],
+   "venue": "arXiv econ.TH",
+   "tier": "preprint",
+   "published": "2026-12-10",
+   "retrieved": "2027-01-01",
+   "url": "https://arxiv.org/abs/2612.49572",
+   "pdf_url": "https://arxiv.org/pdf/2612.49572",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "LLM shopping agents can help consumers discover products, assess product fit, and increasingly purchase on their behalf. However, we show that they need not benefit consumers when sellers strategically choose whether to grant agents access and then set prices accordingly. We model competition between a well-known and a lesser-known seller, comparing assistance mode, where agents advise consumers, with delegation mode, where agents select and purchase products on consumers' behalf. Sellers' access decisions determine what information agents can provide and, under delegation, which products they can purchase. Sellers may withhold access to limit product comparison and soften price competition, while better fit information increases perceived product differentiation and can also weaken competition. The resulting higher prices and lost matching opportunities can outweigh the agent's informational benefits. Consumers are weakly worse off than without an agent unless both sellers grant access, and delegation can further reduce consumer surplus relative to assistance, while requiring higher agent accuracy to sustain access from both sellers. Even when both sellers grant access, consumers can be best served by the least accurate agent that keeps both sellers accessible, rather than the most accurate agent. These findings suggest that policies to protect consumers should jointly address agent accuracy and multi-seller access, while accounting for the mode of agent use.",
+   "score": 6.5,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "arxiv"
   },
   {
    "id": "5ff787b6670c0b559c1869b3b643a14c6bbd735a",
@@ -27175,28 +27590,6 @@
    "source": "crossref"
   },
   {
-   "id": "f0406889289e4c83f48b8edfbfe554d1ac8a44a7",
-   "title": "Peg Deterioration and Recovery Dynamics in Global Stablecoin Markets",
-   "authors": [
-    "Minchae Song"
-   ],
-   "venue": "Research in International Business and Finance",
-   "tier": "peer_reviewed",
-   "published": "2026-11-01",
-   "retrieved": "2026-11-27",
-   "url": "https://doi.org/10.1016/j.ribaf.2026.103712",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 4.0,
-   "matched": [
-    "stablecoin"
-   ],
-   "source": "crossref"
-  },
-  {
    "id": "25b0db179791963cff996e47d2a6c9d24995e740",
    "title": "A transaction control layer for governed agentic commerce: reference architecture implementation and controlled evaluation",
    "authors": [
@@ -28344,28 +28737,6 @@
     "agentic commerce"
    ],
    "source": "arxiv"
-  },
-  {
-   "id": "d344ed960ab7f30948c5fc78a91bda94b9ecad06",
-   "title": "Stablecoin Liquidity and U.S. Monetary Policy Transmission",
-   "authors": [
-    "Jihye Ahn"
-   ],
-   "venue": "International Economic Journal",
-   "tier": "peer_reviewed",
-   "published": "2026-10-02",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.1080/10168737.2026.2751930",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 4.0,
-   "matched": [
-    "stablecoin"
-   ],
-   "source": "crossref"
   }
  ]
 }
