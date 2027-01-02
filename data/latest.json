@@ -1,14 +1,281 @@
 {
- "generated_at": "2027-01-01T18:47:35Z",
+ "generated_at": "2027-01-02T17:20:02Z",
  "errors": [],
  "counts": {
   "peer_reviewed": 162,
-  "preprint": 287,
+  "preprint": 299,
   "institutional": 6,
-  "news": 843,
+  "news": 846,
   "regulatory": 10
  },
  "items": [
+  {
+   "id": "4b4f1d5da22f575f1f72ae62bcccde95d49c40c8",
+   "title": "AI Agent Economy and Payments. Protocols, Governance, Real Volume, and Bottlenecks",
+   "authors": [
+    "Cris Olmedo"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.5281/zenodo.25883561",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "[HYPOTHESIS] Between September 2025 and December 2026, payments executed by artificial intelligence agents moved from isolated demos to an architecture of open protocols with neutral governance and backing from major financial networks. This paper offers a critical state of the art on the agent economy and payments as of January 1, 2027. [FACT] In little over a year, four core pieces were deployed or institutionalized: Stripe and OpenAI's Agentic Commerce Protocol (ACP, September 2025), Google's donation of the Agent Payments Protocol (AP2 v0.2, with Human Not Present payments) and Mastercard's contribution of Verifiable Intent to the FIDO Alliance (April–May 2026), the operational launch of the x402 Foundation at the Linux Foundation with 40 members (July 2026), and the rollout of Mastercard Agent Pay for Machines over x402 (June–October 2026) alongside Visa's pilots. [FACT] However, available public measurements of real x402 volume reveal an economy that is still small, highly concentrated, and noisy: $1.7 million in organic 30-day volume in December 2026 according to x402stats.io, with only 88 wallets exceeding the organic business threshold and a median seller revenue of $0.01. [HYPOTHESIS] The bottleneck is no longer the technical settlement rail, but proof of consent without a human present, liability allocation, and separating inference from financial authority.",
+   "score": 28.0,
+   "matched": [
+    "agentic commerce",
+    "agent payments",
+    "x402",
+    "agentic commerce protocol",
+    "AP2",
+    "autonomous agents economics",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "976a74b774ceaa5a5a5c32300693a4cb59acc027",
+   "title": "Economía y pagos entre agentes de IA. Protocolos, gobernanza, volumen real y cuellos de botella",
+   "authors": [
+    "Cris Olmedo"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.5281/zenodo.25883559",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "[HIPÓTESIS] Entre septiembre de 2025 y diciembre de 2026, los pagos ejecutados por agentes de inteligencia artificial pasaron de demostraciones aisladas a una arquitectura de protocolos abiertos con gobernanza neutral y respaldo de las principales redes financieras. Este documento ofrece un estado del arte crítico sobre la economía y los pagos entre agentes a 1 de enero de 2027. [HECHO] En poco más de un año se desplegaron o institucionalizaron cuatro piezas centrales: el Agentic Commerce Protocol (ACP) de Stripe y OpenAI (septiembre de 2025), la donación por Google del Agent Payments Protocol (AP2 v0.2, con pagos Human Not Present) y la contribución de Verifiable Intent de Mastercard a la FIDO Alliance (abril–mayo de 2026), el lanzamiento operativo de la x402 Foundation en la Linux Foundation con 40 miembros (julio de 2026), y el despliegue de Mastercard Agent Pay for Machines sobre x402 (junio–octubre de 2026) junto a las pruebas de Visa. [HECHO] Sin embargo, las mediciones públicas disponibles sobre el volumen real en x402 revelan una economía todavía pequeña, muy concentrada y ruidosa: 1,7 millones de dólares de volumen orgánico en 30 días en diciembre de 2026 según x402stats.io, con solo 88 carteras superando el umbral de negocio orgánico y una mediana de ingresos de 0,01 dólares por vendedor. [HIPÓTESIS] El cuello de botella ya no es el raíl técnico de liquidación, sino la prueba de consentimiento sin humano presente, la asignación de responsabilidad y la separación entre inferencia y autoridad financiera.",
+   "score": 24.0,
+   "matched": [
+    "agentic commerce",
+    "agent payments",
+    "x402",
+    "agentic commerce protocol",
+    "AP2",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "d136dd7369090eb98324e5b0470eb99e00073724",
+   "title": "Verifiable Financial Mandates, Autonomous Spend Control, and Liability in Agent Payments. Research Agenda and Position Thesis",
+   "authors": [
+    "Cris Olmedo"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.5281/zenodo.25883565",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "[HYPOTHESIS] This paper establishes a research agenda and a defensible position on the unresolved core of the agentic economy: how to govern, constrain, audit, and attribute liability for payments executed by AI agents when the human principal is not present at the moment of the transaction. [FACT] Although 2026 consolidated open settlement and mandate protocols—such as AP2 v0.2 and Verifiable Intent at the FIDO Alliance, x402 at the Linux Foundation, Stripe/OpenAI's ACP, and Mastercard AP4M—public x402 measurements show a still-nascent and highly noisy ecosystem (only 88 organic wallets out of 13,933 in December 2026), while uncertainty persists over disputes, fraud, and budget control. [HYPOTHESIS] Our central thesis holds that a safe agentic payment requires strictly separating model economic inference from spending authority, expressing consent as a graduated, revocable, auditable financial mandate that binds delegated identity (Characteristic 02) to an immutable execution receipt. We formulate five open research questions, four falsifiable hypotheses with exact metrics, and the testbed needed to evaluate them.",
+   "score": 18.0,
+   "matched": [
+    "agent payments",
+    "x402",
+    "AP2",
+    "autonomous agents economics",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "599ad426a2bea57f115d553a94dafa102e1645d7",
+   "title": "Graduated Spending Mandates and Verifiable Economic History for Character OS. CharPay v0.1 System Proposal for Divina Machina",
+   "authors": [
+    "Cris Olmedo"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.5281/zenodo.25883571",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "[HYPOTHESIS] This document proposes CharPay v0.1, an architecture for spending control, verifiable financial mandates, and auditable economic history designed for Character OS and memoryOS (Divina Machina). [FACT · Divina Machina self-description, not externally verified] Divina Machina conceives its persistent characters—such as GAIA (1,600 calls in total) and Project 2147—on a three-layer Character Design System (identity, behavior, and memory). [HYPOTHESIS] If a persistent character moves from conversation to contracting external services, paying for APIs on demand over x402, or executing pre-authorized purchases under AP2 / Verifiable Intent, it needs an economic layer that radically separates model reasoning from financial signing and turns every payment into a verifiable memory within memoryOS. CharPay v0.1 extends the consent envelope of CharAuth v0.1 (Characteristic 02) through Graduated Economic Mandates (GEM), a deterministic Wallet Gate with strict budget conservation across sub-agents, a balance-aware purchasing policy, and an append-only economic ledger integrated into memoryOS. The architecture, experimental validation method, acceptance metrics, and regulatory and technical boundaries are detailed.",
+   "score": 10.0,
+   "matched": [
+    "x402",
+    "AP2",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "d432f73ef0aac9549d277e26d02ce186be2d1e91",
+   "title": "Mandatos financieros verificables, control de gasto autónomo y responsabilidad en pagos entre agentes. Agenda de investigación y tesis de posición",
+   "authors": [
+    "Cris Olmedo"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.5281/zenodo.25883563",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "[HIPÓTESIS] Este documento establece una agenda de investigación y una posición defendible sobre el núcleo no resuelto de la economía agéntica: cómo gobernar, limitar, auditar y atribuir responsabilidad a los pagos ejecutados por agentes de IA cuando el principal humano no está presente en el instante de la transacción. [HECHO] Aunque 2026 consolidó protocolos abiertos de liquidación y mandato —como AP2 v0.2 y Verifiable Intent en la FIDO Alliance, x402 en la Linux Foundation, ACP de Stripe/OpenAI y Mastercard AP4M—, las mediciones públicas de x402 muestran un ecosistema aún incipiente y altamente ruidoso (solo 88 carteras orgánicas entre 13.933 en diciembre de 2026), mientras persiste la incertidumbre sobre disputas, fraude y control de presupuesto. [HIPÓTESIS] Nuestra tesis central sostiene que un pago agéntico seguro exige separar estrictamente la inferencia económica del modelo de la autoridad de gasto, expresando el consentimiento como un mandato financiero graduado, revocable y auditable que vincula identidad delegada (característica 02) con un recibo inmutable de ejecución. Formulamos cinco preguntas de investigación abiertas, cuatro hipótesis falsables con sus métricas exactas y el banco de pruebas necesario para evaluarlas.",
+   "score": 9.5,
+   "matched": [
+    "x402",
+    "AP2"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "bb3630a42786873a9092019d056d35601d2a846c",
+   "title": "Mandatos de gasto graduados e historial económico verificable para Character OS. Propuesta de sistema CharPay v0.1 para Divina Machina",
+   "authors": [
+    "Cris Olmedo"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.5281/zenodo.25883567",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "[HIPÓTESIS] Este documento propone CharPay v0.1, una arquitectura de control de gasto, mandatos financieros verificables e historial económico auditable diseñada para Character OS y memoryOS (Divina Machina). [HECHO · autodescripción de Divina Machina, sin verificación externa] Divina Machina concibe sus personajes persistentes —como GAIA (1.600 llamadas en total) y el proyecto 2147— sobre un Character Design System de tres capas (identidad, comportamiento y memoria). [HIPÓTESIS] Si un personaje persistente pasa de conversar a contratar servicios externos, pagar APIs bajo demanda sobre x402 o ejecutar compras preautorizadas bajo AP2 / Verifiable Intent, necesita una capa económica que separe radicalmente el razonamiento del modelo de la firma financiera y que convierta cada pago en un recuerdo verificable dentro de memoryOS. CharPay v0.1 extiende el sobre de consentimiento de CharAuth v0.1 (característica 02) mediante Mandatos Económicos Graduados (MEG), un Wallet Gate determinista con conservación estricta de presupuesto entre subagentes, una política de compra consciente del saldo y un libro mayor económico append-only integrado en memoryOS. Se detallan la arquitectura, el método de validación experimental, las métricas de aceptación y los límites regulatorios y técnicos.",
+   "score": 9.5,
+   "matched": [
+    "x402",
+    "AP2"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "c3372352e3051f59ae94071724f6ed934cd46529",
+   "title": "Key facts: Sui offers over 50 AI-agent services; Sui explores agent payments and quantum security",
+   "authors": [],
+   "venue": "TradingView",
+   "tier": "news",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-02",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYUhLUkw0MVM0NXNSMkUtOHBJQzk1cWUwcHR3TGtYdjdJMWV5bzIxRGNvXzMxODFxelhFck1jZXU2dkpaQUl1NkNZSlpvQURaRG1YT196cmRfcVpObEF3TnAyTEJGenlaWUhCdFc4M09NUHNUblExbzh3SmtGbXFZN0piM1hvTUtuaEx3UWZIVnRTRUxHaktmNU5yd0RlMjM5Y0o2ckRxZEh5T3VRZFJFYUVnOVJLcWZMOGpXNHRBdWNITjhSai1hZFlRNUMtUXVRQmU4dFNRaFB6YWhnODJJT0llZ2ZlYzkzZVdOcDNB?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agent payments",
+    "AI agent",
+    "payments"
+   ],
+   "source": "google_news"
+  },
+  {
+   "id": "7576c44d0a56c876e9b01bc4b7d904a2e4402e97",
+   "title": "Verifiable Identity and Delegated Authority in AI Agents. State of the Art, Emerging Standards, and Bottlenecks",
+   "authors": [
+    "Cris Olmedo"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.5281/zenodo.25883545",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "[HYPOTHESIS] As of January 1, 2027, verifiable identity and delegated authority remain the main unfinished link for deploying artificial intelligence agents that operate across organizations with auditable accountability. This paper presents a critical state of the art covering standards, institutional initiatives, market dynamics, and academic proposals around agent identity. [FACT] Institutional formalization accelerated throughout 2026 through NIST's concept paper and ten design principles, the evolution of the IETF WIMSE and OAuth working groups—with at least four active drafts published between October and December 2026—A2A 1.0 Signed Agent Cards, and the inclusion of \"ASI03: Identity and Privilege Abuse\" in the 2026 OWASP Top 10 for Agentic Applications. [FACT] In parallel, nine agent and machine identity startups were acquired between January and early November 2026 according to CB Insights. [HYPOTHESIS] However, no deployed system yet interoperably resolves the full multi-hop delegation chain with monotonic attenuation and immediate revocation across independent domains.",
+   "score": 5.5,
+   "matched": [
+    "agent identity",
+    "delegated authority",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "ff2f0edcb61184d7c9b0585a5be80fa5428c2b42",
+   "title": "Privacy Act; Systems of Records",
+   "authors": [
+    "Treasury Department",
+    "Comptroller of the Currency"
+   ],
+   "venue": "Federal Register · Treasury Department",
+   "tier": "regulatory",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-01",
+   "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26672/privacy-act-systems-of-records",
+   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26672.pdf",
+   "html_url": null,
+   "embeddable": true,
+   "oa": true,
+   "abstract": "In accordance with the Privacy Act of 1974, the Department of the Treasury (\"Treasury\" or the \"Department\"), Office of the Comptroller of the Currency (OCC), proposes to modify a system of records currently titled, \"Treasury/OCC.220-. Processing, Tracking and Recordkeeping System: 914 and other Background Checks.\" The OCC proposes to modify the title to \"Treasury/OCC .220 Information About Individuals Obtained from OCC Regulated Entities Processing, Tracking, and Recordkeeping System.\" This electronic system is used to maintain the applications, background materials, and tracking information related to applications submitted by OCC-regulated institutions for approval of employees, proposed directors, or senior executive officers of a national bank, federal savings association, federal branches of foreign banks, permitted payment stablecoin issuers, or foreign payment stablecoin issuers; and requests from foreign banking supervisors for information about a former or existing employee of an OCC-regulated institution. Records in this system may be contained in an electronic system used by OCC examiners. Additional copies of information may be contained in paper working files.",
+   "score": 4.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "federal_register"
+  },
+  {
+   "id": "58029297d402f6cf5c173aa397333d8ab219dbb9",
+   "title": "Verifiable Delegation Chains, Monotonic Attenuation, and Revocation in Agentic Systems. Research Agenda and Position Thesis",
+   "authors": [
+    "Cris Olmedo"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.5281/zenodo.25883551",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "[HYPOTHESIS] This paper formulates a research agenda and a defensible position on the core problem of Characteristic 02: how to represent, verify, attenuate, and revoke delegated authority when an AI agent acts—and delegates onward to other agents—across independent organizational domains. [FACT] Although NIST proposed ten design principles for agentic identity management systems in October 2026 and the IETF maintains active WIMSE and OAuth drafts through December 2026, no deployed specification yet closes the triangle between multi-hop delegation, verifiable tool/argument-level attenuation, and rapid revocation without relying on a single corporate directory. [HYPOTHESIS] Our central thesis holds that agentic delegation must be treated as a cryptographic mandate-composition problem with auditable revocation state, decoupled from language model reasoning and bound to every persistent write in agent memory. We define five open research questions, four testable hypotheses with exact metrics, and the experimental design required to evaluate them without vendor bias.",
+   "score": 3.5,
+   "matched": [
+    "delegated authority",
+    "AI agent"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "4338443ed4cacf482306547b11ac784b42e94fed",
+   "title": "Pantera Partner Forecasts $900 Billion in Stablecoin Payments in 2027",
+   "authors": [],
+   "venue": "www.tokenpost.com",
+   "tier": "news",
+   "published": "2027-01-02",
+   "retrieved": "2027-01-02",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLZzRSV2JHTnlnVEJWUWNpUXBGRm1Ia2Z3X2t4aTRPSGpoSEcxZVM0MEx0azFVb0pZT1hSYktzUWp6UV9hTVEzY2hvTTdyQnk3U0ducnk0eFQ?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 3.5,
+   "matched": [
+    "stablecoin",
+    "payments"
+   ],
+   "source": "google_news"
+  },
   {
    "id": "2ab5be7ebbcd065d715cd015b73b6c458ef4529a",
    "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
@@ -33,6 +300,50 @@
    "source": "hacker_news"
   },
   {
+   "id": "f5a83d5a4c1ab386f75bf66505e3658576902676",
+   "title": "The Agentic Commerce Era: From Human Attention To Agent-Mediated Decision Markets",
+   "authors": [
+    "Damion Thomas Brown"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2027-01-01",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.5281/zenodo.25876456",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "The Agentic Commerce Era proposes a technical and operating thesis for a commercial environment in which human-directed intelligent agents increasingly discover products, assess competing offers and prepare purchase decisions. It examines how commercial relevance shifts from impressions and clicks toward machine-readable intent, transparent terms, verifiable evidence and authorization. The paper outlines a proposed research venture spanning machine-readable advertising, an agent-to-agent quote and procurement network, and a governed agent community. Independent recommendations, disclosed sponsored placements, interoperable offer structures and human approval are central design principles. The Public Research Edition v1.1 presents a limited fictional-data demonstration and a staged research roadmap. It is an independent professional technical report, not peer-reviewed empirical research, an operational certification, a product launch, an investment offer or evidence of live transactions. Author: Damion Thomas Brown, PgMP, PMP, MBATri-Executives · January 1, 2027Public Research Edition v1.1 · 20 pages Public venture overview: Tri-Executives research ventureProfessional publication page: Author’s white-paper library",
+   "score": 6.5,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "openalex"
+  },
+  {
+   "id": "14dbbf87e10d7396604ebfa7a2599cd3424abf53",
+   "title": "Beyond the Booking Funnel: Applying the Knowledge Structuring Model (KSM™) to AI-Mediated Discovery and Agentic Commerce in Hospitality",
+   "authors": [
+    "Anthony Q. Bowen"
+   ],
+   "venue": "SSRN",
+   "tier": "preprint",
+   "published": "2027-01-01",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.2139/ssrn.7841000",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Hotel groups increasingly need to manage how their properties, brands, and offers are represented in AI-generated travel answers. This conceptual paper applies the Knowledge Structuring Model (KSM™) to that managerial problem and illustrates its use with six existing enterprise-domain assessments: Accor, Hilton, Hyatt, IHG, Marriott, and Wyndham. The comparison shows why similar overall scores can warrant different actions. The reports for Accor and Wyndham point first to entity relationships and answer extractability, respectively. Four assessments contained limited or unverified page evidence, making verification a better first investment than remediation. The paper translates the existing diagnostics and their generated recommendations into joint CMO and CIO decisions about identity, content, and evidence, with product acceptance criteria for each. It distinguishes readiness from observed AI recommendations and booking performance, and briefly considers the additional controls required when a recommendation becomes a reservation. The contribution is a decision framework for hotel leaders, not a ranking of hotel groups or an empirical validation of KSM™.",
+   "score": 6.5,
+   "matched": [
+    "agentic commerce"
+   ],
+   "source": "crossref"
+  },
+  {
    "id": "7bf0bbd71922cb9aca78ca0bf7e6d65583f0f8b0",
    "title": "Agentic Commerce Gets Neutral Rails To Transact 12/15/2026",
    "authors": [],
@@ -53,28 +364,27 @@
    "source": "google_news"
   },
   {
-   "id": "ff2f0edcb61184d7c9b0585a5be80fa5428c2b42",
-   "title": "Privacy Act; Systems of Records",
+   "id": "b2158a056d8a9b59a2660e8a5cdf30b9373141ad",
+   "title": "Agentic Economy: Back to the Bazaar at Massive Scale",
    "authors": [
-    "Treasury Department",
-    "Comptroller of the Currency"
+    "Şükrü Alataş",
+    "Altan Koçyiğit"
    ],
-   "venue": "Federal Register · Treasury Department",
-   "tier": "regulatory",
+   "venue": "SSRN Electronic Journal",
+   "tier": "preprint",
    "published": "2027-01-01",
-   "retrieved": "2027-01-01",
-   "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26672/privacy-act-systems-of-records",
-   "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2027-01-04/pdf/2026-26672.pdf",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.2139/ssrn.7837358",
+   "pdf_url": null,
    "html_url": null,
-   "embeddable": true,
+   "embeddable": false,
    "oa": true,
-   "abstract": "In accordance with the Privacy Act of 1974, the Department of the Treasury (\"Treasury\" or the \"Department\"), Office of the Comptroller of the Currency (OCC), proposes to modify a system of records currently titled, \"Treasury/OCC.220-. Processing, Tracking and Recordkeeping System: 914 and other Background Checks.\" The OCC proposes to modify the title to \"Treasury/OCC .220 Information About Individuals Obtained from OCC Regulated Entities Processing, Tracking, and Recordkeeping System.\" This electronic system is used to maintain the applications, background materials, and tracking information related to applications submitted by OCC-regulated institutions for approval of employees, proposed directors, or senior executive officers of a national bank, federal savings association, federal branches of foreign banks, permitted payment stablecoin issuers, or foreign payment stablecoin issuers; and requests from foreign banking supervisors for information about a former or existing employee of an OCC-regulated institution. Records in this system may be contained in an electronic system used by OCC examiners. Additional copies of information may be contained in paper working files.",
+   "abstract": null,
    "score": 4.5,
    "matched": [
-    "stablecoin",
-    "payments"
+    "autonomous agents economics"
    ],
-   "source": "federal_register"
+   "source": "openalex"
   },
   {
    "id": "014e5ac75ec4fed6d8b0a73f840845f111d331d7",
@@ -172,6 +482,31 @@
    "source": "crossref"
   },
   {
+   "id": "b2db8fc7ea30fd0618caeb84169dec5f4617b429",
+   "title": "Agent-to-Agent Communication: How Autonomous Software Systems Talk, Coordinate, and Stay Safe",
+   "authors": [
+    "Sonu Kumar Singh"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "tier": "preprint",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-02",
+   "url": "https://doi.org/10.5281/zenodo.25856291",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Technical White Paper & Reference Architecture (December 2026 · Edition 2.0, Verified Publication Edition) — Protocols, Scaling Laws, Zero-Trust Security, and Production Architecture for the Internet of Agents (23 pages, 33 verified primary sources, 7 custom diagrams; published in both PDF and DOCX formats). Abstract: Most AI agent deployments today look the same under the hood: one model running in a loop, hooked up to local APIs and databases. That works well for a single team's copilot. It breaks the moment an agent in Finance needs to negotiate an invoice with a partner company's Logistics agent, or when an incident-response agent on AWS needs to hand off a root-cause investigation to a specialist agent running on Google Cloud. Between 2024 and late 2026, the software industry stopped debating whether agents needed shared communication protocols and converged on an open stack. The Linux Foundation's Agentic AI Foundation (AAIF) now stewards both halves of the picture: the Model Context Protocol (MCP) for connecting a single agent to its tools, and the Agent2Agent (A2A) Protocol v1.0—which absorbed IBM's Agent Communication Protocol in August 2025 and froze its stable release on March 12, 2026—for connecting independent, opaque agents across organizational boundaries. Around that core sit federated discovery systems (Cisco AGNTCY, MIT Project NANDA, and the Agent Network Protocol v1.2), formal standards efforts at NIST CAISI, the IETF, and the W3C, and machine-native payment rails (Google AP2 and x402). This paper cuts through the hype and lays out what actually works in production. It traces how today's protocols inherit forty years of multi-agent theory—from Speech Act Theory and the Contract Net Protocol to modern JSON-RPC and gRPC bindings—and organizes the landscape into a clean seven-layer stack. Architecture decisions are grounded in 2025–2026 empirical scaling data (centralized gains up to +80.9% on cleanly parallel tasks vs. 39%–70% degradation on sequential work and up to 17.2× error amplification), benchmark failure analysis (41%–86%+ trace failures), latent KV-cache sharing (2×–4.3× speedups and 70.8%–83.7% token reduction inside trusted GPU clusters), zero-trust security (SPIFFE/SPIRE, RFC 8693 nested delegation, JWS-signed Agent Cards, OPA taint tracking stopping the Agentic Confused Deputy), durable Saga rollbacks, OpenTelemetry GenAI tracing, and AP2/x402 settlement. Author: Sonu Kumar Singh (Senior Consultant, Cloud & AI Architecture, Capgemini America Inc.; Member, IEEE #102728576; ORCID: 0009-0002-9180-4946). Authored in an independent personal capacity.",
+   "score": 11.0,
+   "matched": [
+    "x402",
+    "AP2",
+    "AI agent",
+    "payments"
+   ],
+   "source": "openalex"
+  },
+  {
    "id": "86b3d1754ea77153ffafb0a0283e3a62c5b824b3",
    "title": "The Limits of Concurrent Delegation: Artificial Intelligence and the Cumulative Force of Provisional Commitments",
    "authors": [
@@ -182,7 +517,7 @@
    "published": "2026-12-31",
    "retrieved": "2027-01-01",
    "url": "https://doi.org/10.5281/zenodo.25828550",
-   "pdf_url": null,
+   "pdf_url": "https://zenodo.org/records/25828551/files/The%20Limits%20of%20Concurrent%20Delegation%20-%20Alexandra%20Cary.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -312,7 +647,7 @@
    "source": "crossref"
   },
   {
-   "id": "fe3f5bcc720fe90be29a5d141902347c956e11d2",
+   "id": "872fc617343f4e2fd3a5e10ca407f9ab32ab3908",
    "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
    "authors": [
     "Jeremy Blackburn",
@@ -325,7 +660,7 @@
    "tier": "preprint",
    "published": "2026-12-31",
    "retrieved": "2027-01-01",
-   "url": "https://arxiv.org/abs/2612.50030",
+   "url": "https://doi.org/10.48550/arxiv.2612.50030",
    "pdf_url": "https://arxiv.org/pdf/2612.50030",
    "html_url": null,
    "embeddable": true,
@@ -425,6 +760,26 @@
    "source": "google_news"
   },
   {
+   "id": "790daecb04fd71b46b1c898d0fa720382d1a89d8",
+   "title": "Sei Labs Proposes ACT Standard to Link Company Tokens to ERC-8004 Identities",
+   "authors": [],
+   "venue": "WEEX",
+   "tier": "news",
+   "published": "2026-12-31",
+   "retrieved": "2027-01-02",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUUpiTUlsbTlZU3BDbHRheDh4UXk0MG81U3Ntd2piNWVQQzAyeWIzdU1jOHdHcWRmN3ZQbG4tQW1EcjRMSWdOZzdXTk9CNmozZmI3MFlTRUhVSnVmYVFYSXJsc1M5YktaeDRnNUg3RW1hOUZTX1lRWWR3Y0hYSTREVGFPbzdBZjdKQWhqM3Z1RU9NRmV2TWxneHdjdGxzTGhHbnFkTWFYN1JCSjk5YXdRUmZtQzlhWVdMLWtuSDVNc1VWY01sZXBkVnQzYldvSU0?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.0,
+   "matched": [
+    "ERC-8004"
+   ],
+   "source": "google_news"
+  },
+  {
    "id": "fc48a44a0e36a366dd4b284300df37eaa1efbdda",
    "title": "RTIH adds Carrefour to Retailers of the Year series for QR codes, ESLs and agentic commerce initiatives",
    "authors": [],
@@ -506,14 +861,14 @@
    "source": "google_news"
   },
   {
-   "id": "9f8d8ff1c55f9827b5bee9460c4e9d1a1bd35cdc",
+   "id": "0732dc1ec1ddf5acd78e9e245f8625c4ce3c5d94",
    "title": "Agentic payments, quantum-safe cybersecurity, climate tech to shape innovation landscape in 2027: Industry leaders",
    "authors": [],
-   "venue": "India's News.Net",
+   "venue": "ANI News",
    "tier": "news",
    "published": "2026-12-31",
    "retrieved": "2026-12-31",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMFcwd29BYldMRWtSV0EtV1k2Y2xZTDFoYW13VUxBVWFHcWl6TXE4MHVCZzljbk94RzNiWGRmZHpBTXpaZ3dtQUJGb0hWdGxUS0ZkXzdFMnRxTU5sT3BQMmpwaF9sOHo2bTNsaDBlcUtXTmlyNFlTdmVxMjYwYlpMNzZ5QkxtbEc5b3VNYzlVdkVYVTZJam5QOXFKendPR1VUMjNDZmRndHFMckhSSnBLWjVBVHphWE5lRGw0TGJNNUdlZVk4U2FjNUF6QWNtRDUyTC1iQUZmdDMxMjNIcTR5RlJYZUVQc3J5?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWlZfMGdZRVRSbW9ZUUpiekFFcllVMnZ2dk1zOUFicFktcEZuY2xxUVVIbG1pYkMyZXdMa1cxcGdfTFlyaGFkT25Ra1cxSU5Gdm5FQ2pmeFhwa09fVHppQVBSQVY0d25iY213Y3FMcnpLS0dORlVTRnRJX3BuZ0JlSnVPUHVlQVJUdXZYWFM5WUsyaVZ2TFIzWDhzV1I5S0U0TmFqVmM5dUdieGpDeXRuSjVZTnB6bWFvbXJwMGVILWNvLUZiR0ZOeGhrSlFtbXRtcm5QVk1SaUdUTEV6a192bTRHY0dPYXpuZ3gxVi0zdlJjNWIwMXc?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -584,7 +939,7 @@
    "published": "2026-12-31",
    "retrieved": "2027-01-01",
    "url": "https://doi.org/10.51177/kayusosder.2012441",
-   "pdf_url": null,
+   "pdf_url": "https://dergipark.org.tr/tr/download/article-file/6308528",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -607,7 +962,7 @@
    "published": "2026-12-31",
    "retrieved": "2027-01-01",
    "url": "https://doi.org/10.3390/jrfm0004768864",
-   "pdf_url": null,
+   "pdf_url": "https://www.mdpi.com/1911-8074/20/1/38/pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
@@ -619,7 +974,7 @@
    "source": "openalex"
   },
   {
-   "id": "70253a1fc7b36f0c0794a2bb7e26cc0982f49652",
+   "id": "16f1ff9e3f6699e8e41f7de25646be3d703a026d",
    "title": "USDR: United Secure Data Routing",
    "authors": [
     "David Mastrianni"
@@ -628,12 +983,12 @@
    "tier": "preprint",
    "published": "2026-12-31",
    "retrieved": "2027-01-01",
-   "url": "https://doi.org/10.5281/zenodo.25832196",
-   "pdf_url": null,
+   "url": "https://doi.org/10.5281/zenodo.25832195",
+   "pdf_url": "https://zenodo.org/records/25832196/files/USDR_Research_v1.0.pdf",
    "html_url": null,
    "embeddable": false,
    "oa": true,
-   "abstract": "A proposed policy-aware on-chip data fabric for AI and advanced-intelligence processor systems. USDR separates a local transport plane from independently administered address-domain policy, scoped routing, resource allocation, and bounded congestion controls. A separate experimental USDR-specific XRP Ledger (XRPL) evidence exchange would correlate authenticated challenges and signed commitments with validated transaction outcomes for selected authorization events. The proposal reports no manufactured chip, measured benchmarks, certification, operational ledger integration, or stablecoin. Research access is independent of token ownership. Research hub: https://www.ripple.cafe/ . XRPL catalog: https://ripplecafexrpl.royallotus22.chatgpt.site/ . Token record: https://xrpscan.com/token/5553445200000000000000000000000000000000.rp7QWpEY7eHuJx6qBDPapzouhyfJTndLVP .",
+   "abstract": "A proposed policy-aware on-chip data fabric for AI and advanced-intelligence processor systems. USDR separates a local transport plane from independently administered address-domain policy, scoped routing, resource allocation, and bounded congestion controls. A separate experimental USDR-specific XRP Ledger (XRPL) evidence exchange would correlate authenticated challenges and signed commitments with validated transaction outcomes for selected authorization events. The proposal reports no manufactured chip, measured benchmarks, certification, operational ledger integration, or stablecoin. Research access is independent of token ownership. Research hub: https://xrpl.ripple.cafe/ . XRPL catalog: https://xrpl.ripple.cafe/ . Token record: https://xrpscan.com/token/5553445200000000000000000000000000000000.rp7QWpEY7eHuJx6qBDPapzouhyfJTndLVP .",
    "score": 3.5,
    "matched": [
     "stablecoin"
@@ -796,27 +1151,6 @@
    "published": "2026-12-30",
    "retrieved": "2026-12-30",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnFBcTRsM3F4SzVUX2tEeEhsNEJTUE5JdXRPLUtWUWpYeTZ4cXBFckh1MnpBbFdfV3JoWHBVRk5JV3ozU2U1SzZRNU5tLXZieGIwcEJJX0VaYzVJWDlOS3BvWVVmQ0dOWkM5R2ZVUzVGemp6N1NRSVU0dlVweEFYSXVxTGQ0cVVWcll6Z3dWQTEyZjNIV0ZyVWNSWEUtSEh0MFpOcmU5WlV1R2RkZ3RqNHJQUmVhRFpyci1JSHJQUHh4YUsxVDFqMg?oc=5",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": false,
-   "abstract": null,
-   "score": 6.5,
-   "matched": [
-    "agentic commerce",
-    "payments"
-   ],
-   "source": "google_news"
-  },
-  {
-   "id": "8428bb71751fe0410ade2c63dd82479edea202c6",
-   "title": "ABB and Mastercard introduce Azerbaijan’s first agentic shopping and payment service through AI-nur and AI-khan",
-   "authors": [],
-   "venue": "Trend News Agency",
-   "tier": "news",
-   "published": "2026-12-30",
-   "retrieved": "2026-12-31",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92TjMwMDg1Q05ST3l1eGoxenNpMUhLR2NucjBZNW5XQndrOHc2QTJVUl84TmF1ZjFMbW5Pb05BR0R1TzBEcUNjRkpOT1RJZ3R4RlB0Y0ZDRQ?oc=5",
    "pdf_url": null,
    "html_url": null,
    "embeddable": false,
@@ -1262,6 +1596,27 @@
     "agentic commerce"
    ],
    "source": "openalex"
+  },
+  {
+   "id": "057f48637949dc2200bd57429f42f7c102d061e2",
+   "title": "ABB and Mastercard introduce Azerbaijan’s first agentic shopping and payment service through AI-nur and AI-khan",
+   "authors": [],
+   "venue": "innews.az",
+   "tier": "news",
+   "published": "2026-12-29",
+   "retrieved": "2026-12-31",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oMHo2eDZvQ05OcEdsNXRNWVZ1ck9FN1ZTY3ZtY1hhRjNOdXUwRE1hR0oyTFRqNVFVeUtuY2F2X204SE9EaEV2T1dn?oc=5",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": false,
+   "abstract": null,
+   "score": 6.5,
+   "matched": [
+    "agentic commerce",
+    "payments"
+   ],
+   "source": "google_news"
   },
   {
    "id": "526187995474fe8bc3d51c38a252aa765586c0f0",
@@ -28135,30 +28490,6 @@
    "source": "federal_register"
   },
   {
-   "id": "f4c75ed84df9affd8fbcc06525ad5130e6f4f119",
-   "title": "When the customer is a machine: a systematic literature review and integrative framework of agentic commerce",
-   "authors": [
-    "Mahyar Tourchi Moghaddam",
-    "Mina Alipour",
-    "Klaus G Grunert"
-   ],
-   "venue": "In Review",
-   "tier": "preprint",
-   "published": "2026-10-22",
-   "retrieved": "2026-11-19",
-   "url": "https://doi.org/10.21203/rs.3.rs-11222729/v2",
-   "pdf_url": null,
-   "html_url": null,
-   "embeddable": false,
-   "oa": true,
-   "abstract": "Artificial intelligence agents now search, evaluate, negotiate, and pay on behalf of consumers, while firms deploy agents that create content, personalize offers, and complete transactions. Agentic commerce therefore weakens a foundational assumption of marketing thought and marketing measurement: that the recipient of marketing activity is a human being. The evidence is scattered across marketing, information systems, computer science, economics, and law, and it has a largely forgotten first act in the shopbot research of the late 1990s. Following the SPAR-4-SLR protocol with PRISMA 2020 reporting, we screen 5,157 records from Scopus, Web of Science, and EBSCO Business Source and add verified snowballing to assemble 140 primary studies spanning 1994 to 2026. Each study is coded on influence direction, customer journey stage, delegation depth, method, and research wave. The synthesis yields an actor taxonomy with a five-level delegation ladder, an influence triad that separates marketing to, through, and by agents, an integrated account of trust and governance infrastructure, and a market-level analysis connecting both research waves. The Agentic Commerce Reference Framework consolidates this evidence into four auditable layers with explicit cross-layer dynamics, a ten-proposition research agenda, and five measurement instruments for analytics practice. A complete replication package accompanies the article.",
-   "score": 6.5,
-   "matched": [
-    "agentic commerce"
-   ],
-   "source": "crossref"
-  },
-  {
    "id": "3356144195c38660fae29b5f87d35bc6b28deea2",
    "title": "Price insurance or cash-flow insurance? Energy subsidies and targeted transfers in a heterogeneous-agent economy",
    "authors": [
@@ -28712,6 +29043,30 @@
    "matched": [
     "stablecoin",
     "payments"
+   ],
+   "source": "crossref"
+  },
+  {
+   "id": "4554cf17997646caae1cf46ef181e1009a35b20e",
+   "title": "When the customer is a machine: a systematic literature review and integrative framework of agentic commerce",
+   "authors": [
+    "Mahyar Tourchi Moghaddam",
+    "Mina Alipour",
+    "Klaus G Grunert"
+   ],
+   "venue": "In Review",
+   "tier": "preprint",
+   "published": "2026-10-05",
+   "retrieved": "2026-11-19",
+   "url": "https://doi.org/10.21203/rs.3.rs-11222729/v1",
+   "pdf_url": null,
+   "html_url": null,
+   "embeddable": false,
+   "oa": true,
+   "abstract": "Artificial intelligence agents now search, evaluate, negotiate, and pay on behalf of consumers, while firms deploy agents that create content, personalize offers, and complete transactions. Agentic commerce therefore weakens a foundational assumption of marketing thought and marketing measurement: that the recipient of marketing activity is a human being. The evidence is scattered across marketing, information systems, computer science, economics, and law, and it has a largely forgotten first act in the shopbot research of the late 1990s. Following the SPAR-4-SLR protocol with PRISMA 2020 reporting, we screen 5,157 records from Scopus, Web of Science, and EBSCO Business Source and add verified snowballing to assemble 140 primary studies spanning 1994 to 2026. Each study is coded on influence direction, customer journey stage, delegation depth, method, and research wave. The synthesis yields an actor taxonomy with a five-level delegation ladder, an influence triad that separates marketing to, through, and by agents, an integrated account of trust and governance infrastructure, and a market-level analysis connecting both research waves. The Agentic Commerce Reference Framework consolidates this evidence into four auditable layers with explicit cross-layer dynamics, a ten-proposition research agenda, and five measurement instruments for analytics practice. A complete replication package accompanies the article.",
+   "score": 6.5,
+   "matched": [
+    "agentic commerce"
    ],
    "source": "crossref"
   },
